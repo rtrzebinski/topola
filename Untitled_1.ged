@@ -373,12 +373,17 @@
 1 SEX M
 1 BIRT
 2 DATE 9 JUL 1925
+2 PLAC Polka Raciąż
+2 SOUR @S0052@
+2 NOTE @N0043@
 1 DEAT
 2 DATE 29 NOV 1985
 2 PLAC Szczecin
 3 MAP
 4 LATI N53.4285
 4 LONG E14.5528
+2 SOUR @S0052@
+2 NOTE @N0035@
 1 FAMC @F0037@
 2 PEDI birth
 1 FAMS @F0008@
@@ -403,6 +408,8 @@
 3 MAP
 4 LATI N53.4285
 4 LONG E14.5528
+2 SOUR @S0054@
+2 NOTE @N0037@
 1 FAMC @F0009@
 2 PEDI birth
 1 FAMS @F0008@
@@ -418,12 +425,16 @@
 1 BIRT
 2 DATE 14 AUG 1914
 2 PLAC Konin
+2 SOUR @S0058@
+2 NOTE @N0041@
 1 DEAT
 2 DATE 15 MAY 1998
 2 PLAC Szczecin
 3 MAP
 4 LATI N53.4285
 4 LONG E14.5528
+2 SOUR @S0051@
+2 NOTE @N0034@
 1 FAMC @F0036@
 2 PEDI birth
 1 FAMS @F0009@
@@ -442,6 +453,8 @@
 1 DEAT
 2 DATE 11 MAY 1940
 2 PLAC Częstochowa
+2 SOUR @S0059@
+2 NOTE @N0042@
 1 FAMC @F0126@
 2 PEDI birth
 1 FAMS @F0009@
@@ -679,10 +692,14 @@
 1 SEX M
 1 BIRT
 2 DATE 28 JUN 1933
-2 PLAC Swadzim
+2 PLAC Konin
+2 SOUR @S0053@
+2 NOTE @N0044@
 1 DEAT
 2 DATE 13 JUL 1985
 2 PLAC Swadzim
+2 SOUR @S0053@
+2 NOTE @N0036@
 1 FAMC @F0009@
 2 PEDI birth
 1 FAMS @F0014@
@@ -1809,6 +1826,8 @@
 1 BIRT
 2 DATE 1 MAR 1962
 2 PLAC Swadzim
+2 SOUR @S0055@
+2 NOTE @N0038@
 1 FAMC @F0014@
 2 PEDI birth
 1 CHAN
@@ -1843,6 +1862,8 @@
 1 BIRT
 2 DATE 22 JAN 1954
 2 PLAC Swadzim
+2 SOUR @S0056@
+2 NOTE @N0039@
 1 FAMC @F0014@
 2 PEDI birth
 1 CHAN
@@ -1857,6 +1878,8 @@
 1 BIRT
 2 DATE 16 NOV 1957
 2 PLAC Swadzim
+2 SOUR @S0057@
+2 NOTE @N0040@
 1 FAMC @F0014@
 2 PEDI birth
 1 CHAN
@@ -6183,4 +6206,105 @@
 1 CONT Akt nr 15, księga zgonów 1887, str. 18-19, Archiwum Państwowe w Przemyślu (nazwa parafii niewidoczna
 1 CONT na skanie). Zmarł 4 kwietnia 1887, pogrzeb 5 kwietnia 1887, Huta nr 15. Wiek 40 lat, rolnik, mąż
 1 CONT Katarzyny Kucel [?], w małżeństwie 14 lat. Kolumna przyczyny zgonu pusta.
+0 @S0051@ SOUR
+1 TITL Odpis skrócony aktu zgonu, USC Szczecin, 1998 r., akt nr 1618/98
+1 OBJE @M0013@
+0 @M0013@ OBJE
+1 FILE doc/1998_05_15_lagutin_florentyna_akt_zgonu_1618.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu zgonu nr 1618/98, 1998 r., USC Szczecin
+0 @N0034@ NOTE Szczegóły odpisu skróconego aktu zgonu Florentyny Łagutin (1998)
+1 CONT Akt nr 1618/98, USC Szczecin, odpis wydany 1999-06-01. Zmarła 15 maja 1998 w Szczecinie, wdowa,
+1 CONT ostatnio zamieszkała Szczecin, ul. Em. Gierczak 40 m. 3. Urodzona 14 sierpnia 1914 w Koninie.
+1 CONT Rodzice: Józef Jaworski i Marianna (nazwisko rodowe: brak danych).
+0 @S0052@ SOUR
+1 TITL Odpis skrócony aktu zgonu, USC Szczecin, 1985 r., akt nr 3763/85
+1 OBJE @M0014@
+0 @M0014@ OBJE
+1 FILE doc/1985_11_29_noskiewicz_stanislaw_akt_zgonu_3763.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu zgonu nr 3763/85, 1985 r., USC Szczecin
+0 @N0035@ NOTE Szczegóły odpisu skróconego aktu zgonu Stanisława Noskiewicza (1985)
+1 CONT Akt nr 3763/85, USC Szczecin (odpis wydany 1986-04-09 [?]). Zmarł 29 listopada 1985 w Szczecinie, żonaty.
+1 CONT Urodzony 9 lipca 1925, miejsce urodzenia: Polka Raciąż [?] (odczyt niepewny). Małżonka: Józefa Klara
+1 CONT Noskiewicz z d. Piotrowska [?]. Rodzice: Franciszek i Marianna Noskiewicz.
+0 @S0053@ SOUR
+1 TITL Odpis skrócony aktu zgonu, USC Tarnowo Podgórne, 1985 r., akt nr 27/85
+1 OBJE @M0015@
+0 @M0015@ OBJE
+1 FILE doc/1985_07_13_lagutin_eugeniusz_akt_zgonu_27.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu zgonu nr 27/85, 1985 r., USC Tarnowo Podgórne
+0 @N0036@ NOTE Szczegóły odpisu skróconego aktu zgonu Eugeniusza Łagutina (1985)
+1 CONT Akt nr 27/85, USC Tarnowo Podgórne, odpis wydany 1998-11-16. Zmarł 13 lipca 1985 w Swadzimiu, żonaty,
+1 CONT zamieszkały Swadzim. Urodzony 28 czerwca 1933 w Koninie. Małżonka: Maria Łagutin z d. Ludek.
+1 CONT Rodzice: Piotr Łagutin i Florentyna z d. Jaworska.
+0 @S0054@ SOUR
+1 TITL Odpis skrócony aktu zgonu, USC Szczecin, 1991 r., akt nr 2768/91
+1 OBJE @M0016@
+0 @M0016@ OBJE
+1 FILE doc/1991_08_01_puchalska_jadwiga_akt_zgonu_2768.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu zgonu nr 2768/91, 1991 r., USC Szczecin
+0 @N0037@ NOTE Szczegóły odpisu skróconego aktu zgonu Jadwigi Puchalskiej z d. Łagutin (1991)
+1 CONT Akt nr 2768/91, USC Szczecin. Zmarła 1 sierpnia 1991 w Szczecinie jako Jadwiga Puchalska, stan cywilny:
+1 CONT rozwiedziona (brak danych o małżonku). Urodzona 23 stycznia 1931 w Koninie, zamieszkała Szczecin,
+1 CONT ul. Em. Gierczak 40/3. Rodzice: Piotr Łagutin i Florentyna z d. Jaworska.
+0 @S0055@ SOUR
+1 TITL Odpis skrócony aktu urodzenia, USC Tarnowo Podgórne, 1962 r., akt nr 6
+1 OBJE @M0017@
+0 @M0017@ OBJE
+1 FILE doc/1962_03_01_lagutin_piotr_akt_urodzenia_6.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu urodzenia nr 6, 1962 r., USC Tarnowo Podgórne
+0 @N0038@ NOTE Szczegóły odpisu skróconego aktu urodzenia Piotra Łagutina (1962)
+1 CONT Akt nr 6/[62?] (odczyt: 6/92), USC Tarnowo Podgórne, odpis wydany 1998-09-09. Urodzony 1 marca 1962
+1 CONT w Swadzimiu. Rodzice: Eugeniusz Łagutin i Maria Ludek.
+0 @S0056@ SOUR
+1 TITL Odpis skrócony aktu urodzenia, USC Tarnowo Podgórne, 1954 r., akt nr 8/54
+1 OBJE @M0018@
+0 @M0018@ OBJE
+1 FILE doc/1954_01_22_lagutin_krzysztof_akt_urodzenia_8.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu urodzenia nr 8/54, 1954 r., USC Tarnowo Podgórne
+0 @N0039@ NOTE Szczegóły odpisu skróconego aktu urodzenia Krzysztofa Łagutina (1954)
+1 CONT Akt nr 8/54, USC Tarnowo Podgórne, odpis wydany 1998-09-09. Urodzony 22 stycznia 1954 w Swadzimiu.
+1 CONT Rodzice: Eugeniusz Łagutin i Maria Ludek.
+0 @S0057@ SOUR
+1 TITL Odpis skrócony aktu urodzenia, USC Tarnowo Podgórne, 1957 r., akt nr 11/57
+1 OBJE @M0019@
+0 @M0019@ OBJE
+1 FILE doc/1957_11_16_lagutin_roman_akt_urodzenia_11.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu urodzenia nr 11/57, 1957 r., USC Tarnowo Podgórne
+0 @N0040@ NOTE Szczegóły odpisu skróconego aktu urodzenia Romana Łagutina (1957)
+1 CONT Akt nr 11/57 [?] (może 17/57), USC Tarnowo Podgórne, odpis wydany 1998-09-09. Urodzony 16 listopada
+1 CONT 1957 w Swadzimiu. Rodzice: Eugeniusz Łagutin i Maria Ludek.
+0 @S0058@ SOUR
+1 TITL Odpis skrócony aktu urodzenia, USC Konin, 1914 r., akt nr 178
+1 OBJE @M0020@
+0 @M0020@ OBJE
+1 FILE doc/1914_08_14_jaworska_florentyna_akt_urodzenia_178.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu urodzenia nr 178/1914, USC Konin
+0 @N0041@ NOTE Szczegóły odpisu skróconego aktu urodzenia Florentyny Jaworskiej (1914)
+1 CONT Akt nr 178/1914 [?], USC Konin, odpis wydany 1964-09-14. Urodzona 14 sierpnia 1914 w Koninie.
+1 CONT Ojciec: Józef Jaworski, robotnik. Matka: Marianna, nazwisko rodowe Orzewska [?] (odczyt niepewny).
+0 @S0059@ SOUR
+1 TITL Odpis skrócony aktu zgonu, USC Częstochowa, 1940 r.
+1 OBJE @M0021@
+0 @M0021@ OBJE
+1 FILE doc/1940_05_11_lagutin_piotr_akt_zgonu.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu zgonu, 1940 r., USC Częstochowa
+0 @N0042@ NOTE Szczegóły odpisu skróconego aktu zgonu Piotra Łagutina (1940)
+1 CONT USC Częstochowa (numer nieczytelny, ok. 150/1940/II [?]), odpis wydany 1951-05-27 [?]. Zmarł 11 maja
+1 CONT 1940 w Częstochowie, wiek 27 lat [?], urodzony w Koninie [?]. Rodzice: Michał Łagutin i Marianna z d.
+1 CONT Żuchel [?] (odczyt niepewny). Żonaty z Florentyną z d. Jaworska.
+0 @N0043@ NOTE Miejsce urodzenia Stanisława Noskiewicza
+1 CONT Odpis zgonu nr 3763/85 podaje miejsce urodzenia odręcznie: „Polka Raciąż" [?] (odczyt niepewny,
+1 CONT może inna forma nazwy miejscowości).
+0 @N0044@ NOTE Miejsce urodzenia Eugeniusza Łagutina
+1 CONT Odpis zgonu nr 27/85 podaje miejsce urodzenia Konin. Wcześniej w bazie: Swadzim [?] (Swadzim to
+1 CONT miejsce zamieszkania i zgonu wg odpisu; wcześniejsze źródło wpisu nieznane).
 0 TRLR
