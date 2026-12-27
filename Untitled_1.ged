@@ -157,6 +157,7 @@
 2 DATE 20 OCT 1904
 2 PLAC Drohobyczka
 2 SOUR @S0050@
+2 NOTE @N0031@
 1 DEAT
 2 DATE 29 APR 1992
 1 FAMC @F0010@
@@ -2290,6 +2291,7 @@
 2 DATE 4 SEP 1903
 2 PLAC Marianki
 2 SOUR @S0021@
+2 NOTE @N0029@
 1 DEAT
 2 DATE 26 OCT 1935
 1 FAMC @F0109@
@@ -4565,6 +4567,7 @@
 2 DATE 13 MAR 1910
 2 PLAC Marianki
 2 SOUR @S0038@
+2 NOTE @N0030@
 1 DEAT
 2 DATE 1986
 2 PLAC Włocławek
@@ -6130,4 +6133,28 @@
 1 FILE doc/1904_10_20_staniszewski_karol_akt_urodzenia_72.jpg
 2 FORM jpeg
 2 TITL Akt urodzenia nr 72, 1904 r., Archiwum Państwowe w Przemyślu
+0 @N0029@ NOTE Szczegóły aktu urodzenia (z chrztem) Stanisławy Fornalewicz (1903)
+1 CONT Akt nr 102, parafia Wieniec (miejscowość: Marianki), po rosyjsku. Data aktu: 24 sierpnia/6 września 1903,
+1 CONT godz. 16:00. Urodzenie: 22 sierpnia/4 września 1903 o godz. 14:00 w Mariankach.
+1 CONT Zgłaszający: Wawrzyniec Fornalewicz, chłop z Marianek, lat 54. Matka: Franciszka z Gąpińskich, lat 45.
+1 CONT Świadkowie: Jan Kapuściński, chłop, lat 41, oraz Mateusz Adamski/Adamecki [?], lat 56.
+1 CONT Chrzcił ks. Józef Rosiński. Chrzestni: Jan Kapuściński i Marianna Zgołkowska [?].
+1 CONT Akt odczytano niepiśmiennym obecnym, podpisał tylko ksiądz.
+0 @N0030@ NOTE Szczegóły aktu urodzenia (z chrztem) Franciszki Fornalewicz (1910)
+1 CONT Akt nr 38, parafia Wieniec (miejscowość: Marianki), po rosyjsku. Data aktu: 6/19 marca 1910, godz. 13:00.
+1 CONT Urodzenie: 28 lutego/13 marca 1910 o godz. 6:00 w Mariankach.
+1 CONT Zgłaszający: Wawrzyniec Fornalewicz, rolnik z Marianek, lat 60. Matka: Agnieszka z Podolskich, lat 35.
+1 CONT Świadkowie: Jan Kapuściński, lat 50, oraz Julian Trzemiakowski [?], lat 52, obaj rolnicy z Marianek.
+1 CONT Chrzcił ks. Józef Rosiński. Chrzestni: Jan Podolski i Marianna Sowińska [?].
+1 CONT Akt odczytano niepiśmiennym obecnym, podpisał tylko ksiądz.
+1 CONT Późniejsza adnotacja na marginesie [odczyt częściowo niepewny]: Franciszka Marusiak [?] z domu Fornalewicz
+1 CONT zmarła 10 listopada [?] 1956 [?] we Włocławku; akt sporządzono w USC Włocławek 12 listopada [?] 1956,
+1 CONT nr 624/1956 [?]. Data zgonu w rekordzie pochodzi z innego źródła (1986) i nie została zmieniona.
+0 @N0031@ NOTE Szczegóły aktu urodzenia (z chrztem) Karola Staniszewskiego (1904)
+1 CONT Akt nr 72 (numer wynika z liczenia wierszy), księga Liber natorum 1904, str. 164-165, Archiwum Państwowe
+1 CONT w Przemyślu (nazwa parafii niewidoczna na skanie). Dziecko płci męskiej, prawe, numer domu 17.
+1 CONT Urodzenie: dzień 20, miesiąc niewpisany (najpewniej październik [?]); data chrztu nieczytelna.
+1 CONT Ojciec: Jan Staniszewski, syn Tomasza i Zofii z Darażów. Matka: Anna Żurawska, córka Józefa i Katarzyny
+1 CONT Pichura [?]. Chrzestni: Andrzej Hendel i Maria Moryróg [?].
+1 CONT Późniejsza adnotacja na marginesie: zmarł 29.4.1992 w Drohobyczce, USC Dubiecko 32/92.
 0 TRLR

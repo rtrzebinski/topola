@@ -41,9 +41,13 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 - GED może zawierać dane z innych źródeł niż dokumenty w `doc/`. Zmieniaj istniejące dane tylko wtedy, gdy ewidentnie
   wynikają z dokumentu (np. data lub imię jednoznacznie odczytane); w razie niepewności zostaw GED bez zmian, a
   rozbieżność opisz w `historia_poszukiwan.txt`.
-- Każdy dokument z `doc/` musi mieć w GED odwołanie do pliku: rekord `SOUR` z linkiem do rekordu `OBJE` (`FILE` =
-  ścieżka `doc/<nazwa_skanu>`, `FORM`, `TITL`), cytowany (`SOUR`) przy zdarzeniach z dokumentu. Przy każdym nowym
-  dokumencie oraz przy przeglądzie sprawdź, czy brakujące odwołania są w GED, i zaproponuj ich dodanie.
+- Każdy materiał z `doc/` (akt, zdjęcie nagrobka, zrzut ekranu, inne źródło) musi mieć w GED komplet:
+  1. rekord `SOUR` (`TITL` z opisem źródła, bez ścieżek plików) cytowany (`SOUR`) przy zdarzeniach z dokumentu,
+  2. rekord `OBJE` (`FILE` = ścieżka względna `doc/<nazwa_pliku>`, `FORM`, `TITL`) podlinkowany z `SOUR` (`1 OBJE`),
+  3. `NOTE` ze szczegółami odczytu (streszczenie pliku analizy `.txt`, niepewności oznaczone `[?]`) podlinkowaną
+     przy zdarzeniu (`2 NOTE`), bez zmiany istniejących danych z innych źródeł.
+  Przy każdym nowym dokumencie, a także przy przeglądzie, sprawdź, czego brakuje, i zaproponuj uzupełnienie.
+  Dotyczy to też zdjęć nagrobków i innych typów źródeł (dla nagrobka: zdarzenie `BURI`/`DEAT`, `PLAC` cmentarza).
 - Przy niepewnym odczycie OCR (nazwiska, daty) nie pomijaj danych: wpisz formę z dokumentu jako podstawową, a
   wcześniejszy lub alternatywny wariant opisz w notatce z oznaczeniem niepewności (np. `[?]`), nie jako `aka`.
   Niczego nie usuwaj bez śladu.
