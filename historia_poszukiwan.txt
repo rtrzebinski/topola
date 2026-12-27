@@ -108,6 +108,14 @@ Skany: Archiwum Państwowe w Poznaniu, zespół 53/4931/0 (Bardo, pow. wrzesińs
 - Zgon Mateusza ustalony (3/33, 1843-01-26). Dalsze skany zgonów Barda nie są już potrzebne.
   Pozostaje szukanie rodziców: akt urodzenia ok. 1805 (kandydat Senczyk 1805), patrz wyżej.
 
+Geneteka, krok 17 (2026-12-27): urodzenia, wielkopolskie, bez parafii, 1800-1860, niedokładne
+- Sinczyk: brak wyników. Senczyk (wklejone dwa razy to samo): 4 wyniki: Mateusz Senczyk 1805 (nasz
+  kandydat, Zaniemyśl nr 71); Catharina Ogrodowski 1859 (Mosina, matka Marianna Senczyk, chrzestny
+  Casimirus Senczyk); Franciszek Szymczak 1834 (Umień, matka Syciak) i Wojciech Nowaczyk 1841
+  (Iłówiec, matka Saczyk?) – dwa ostatnie to inne nazwiska, bez związku.
+- Wniosek: w indeksie Geneteki nazwisko Senczyk/Sinczyk jest bardzo rzadkie i nie występuje wokół
+  Wrześni/Barda; nic nie potwierdza ani nie wyklucza kandydata. Nie ma nowych tropów.
+
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
   indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
