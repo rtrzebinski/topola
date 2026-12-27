@@ -1,0 +1,81 @@
+HISTORIA POSZUKIWAŃ (dziennik wyszukiwań, ślepe tropy, hipotezy)
+
+Cel pliku: nie szukać ponownie tego samego w nowych sesjach. Tu są wyniki wyszukiwań, także puste, oraz
+hipotezy. Hipotezy NIE trafiają do Untitled_1.ged (tam tylko twarde dane z dokumentów).
+Format wpisu: data sesji, narzędzie/zapytanie, wynik. Nowsze wpisy dopisujemy na końcu danego wątku.
+
+======================================================================================================
+WĄTEK: Mateusz Trzybiński / Sinczyk (@I0417@), ur. ok. 1805, zm. przed 1860-02-19 – rodzice
+======================================================================================================
+
+Znane z dokumentów (w GED)
+- Ślub 1834-10-05, Września, akt nr 28: Matheus Sinczyk alias Trzybiński, 29 lat, Chocicza. Rodziców
+  Mateusza akt NIE podaje.
+- Dzieci: Marcin (ur. 1834-10-31, Bardo), Apolonia (ur. 1840-02-06, Grzymysławice, akt Bardo nr 7).
+- Akt małżeństwa Marcina 1860 (Rdutów nr 4): ojciec „niegdyś Mateusz” (czyli zmarł przed 1860-02-19).
+
+Sesja 2026-12-27 (Geneteka: geneteka.genealodzy.pl, wielkopolskie, wyszukiwanie niedokładne)
+
+Urodzenia Mateusza (ok. 1805)
+- Nazwisko Trzybiński, urodzenia 1802-1808: brak Mateusza. Wyszły: Marianna (1802, nr 41) i Andreas
+  (1805, nr 55) Trzebinski, rodzice Mathias i Regina, par. Kaźmierz, Gorszewice; Ursula Trzybinska
+  (alias Cybinski), 1808 nr 89, rodzice Mathias i Regina, par. Września, Małe Gutowo, ojciec komornik.
+  Status: luźny trop, nie wiadomo czy to rodzina Mateusza. Nie zweryfikowane. Pozostałe wpisy (Pyzdry,
+  Kościan, Pniewy, Ołobok) to inne rodziny.
+- Nazwisko Sinczyk 1802-1808 (urodzenia): brak.
+- Nazwisko Synczyk 1802-1808 (urodzenia): jeden wpis, Mateusz Senczyk (patrz kandydat).
+
+KANDYDAT (niepotwierdzony): Mateusz Senczyk
+- Ur. 1805-09-05, par. Zaniemyśl, wieś Brzostek, akt nr 71, rodzice Piotr i Brygida („Brygoda” w
+  indeksie), ojciec „labor.” (robotnik). Źródło indeksu: Archiwum Archidiecezjalne w Poznaniu.
+- Za: wiek zgadza się dokładnie (29 lat w październiku 1834), nazwisko Senczyk to wariant Sinczyk,
+  Zaniemyśl leży ok. 25 km od Wrześni.
+- Przeciw / braki: brak potwierdzenia tożsamości. Zaniemyśl leży w pow. średzkim. Brak skanu.
+- Skan niedostępny: zespół 509/345/0 (Archiwum Archidiecezjalne w Poznaniu, urodzenia Zaniemyśl) ma
+  daty 1720-1804, 1806-1813, 1815-1894, 1902-1923, czyli bez 1805 r.; szukajwarchiwach nie pokazuje
+  skanów. Zespoły AP Poznań dla Zaniemyśla (53/3566/0, 53/3525/0, 53/3394/0) zaczynają się od 1814.
+- Do zrobienia: zapytanie do Archiwum Archidiecezjalnego w Poznaniu (ul. Posadzego 2) o odpis aktu
+  nr 71/1805 (czy jest wzmianka o nazwisku Trzybiński, w której księdze jest wpis); sprawdzenie
+  FamilySearch (katalog: Zaniemyśl) pod kątem ksiąg 1800-1815.
+
+Pozostałe wyszukiwania w Genetece (wszystkie puste lub bez związku)
+- Małżeństwa: Senczyk Piotr 1780-1805 – pusto. Sinczyk 1770-1810 (małżeństwa) – pusto. Synczyk 1780-1805
+  (małżeństwa) – tylko Joachim Sęczyk x Jadwiga Wyzlonka, 1796, Zaniemyśl (bez związku z Piotrem).
+  Wniosek: ślubu Piotra i Brygidy w indeksie nie ma.
+- Urodzenia: Sęczyk 1795-1820 – tylko Mateusz 1805. Rodzeństwa w indeksie brak.
+  Inni Sęczyk/Senczyk z Zaniemyśla w indeksie: Jan (1783, ojciec Franciszek, Krystyna), Bartłomiej
+  (1786, ojciec Franciszek, Helena), Krystyna (1788, ojciec Jakub, Katarzyna). Brak związku
+  potwierdzonego.
+- Zgony: Trzybiński 1834-1859 (całe wielkopolskie): brak naszego Mateusza. Wpisy Mateusz/Antonina
+  w Lubstowie, Błonawy (Mateusz zm. 1856, Michał zm. 1859, Józef zm. 1851) to INNA rodzina (żona
+  Antonina). Sinczyk (zgony) 1834-1859: pusto.
+- Zgony: Bardo (pow. wrzesiński), imię Mateusz, 1840-1859: tylko Mateusz Sobiegraj (65 l., 1852) i
+  Mateusz Krauze (31 l., 1855). Nie nasi. Indeks zgonów Barda jest szczątkowy.
+- Urodzenia: Trzybiński 1835-1850: Apolonia 1840 (w GED). NOWY, NIE W GED: Wiktoria Trzybińska, ur.
+  1844-12-11, Bardo, Grzymysławice, akt nr 32, matka Franciszka Trzybińska, ojciec „-”. Nie dodajemy
+  do GED bez skanu aktu (ojciec nie wymieniony).
+
+Hipoteza (nie do GED)
+- Apolonia ur. 1840 z ojcem Mateuszem, a Wiktoria 1844 bez ojca; w 1860 Franciszka jest wdową, a
+  Marcin pisze o ojcu „niegdyś Mateusz”. Mateusz mógł zmarć między lutym 1840 a końcem 1844,
+  prawdopodobnie w Bardzie. Do sprawdzenia w skanach.
+
+Skany: Archiwum Państwowe w Poznaniu, zespół 53/4931/0 (Bardo, pow. wrzesiński), szukajwarchiwach.gov.pl
+- Zgony za lata 1837-1838, 1842-1844, 1846-1853, 1856-1873 są w seriach 1-3; lata 1818-1819,
+  1821-1836, 1839-1842, 1845, 1854-1855 w księgach łącznych (seria 4: urodzenia, małżeństwa, zgony).
+- Księgi łączne (seria 4): 4/18 = 1834 (akt Marcina), 4/19 = 1835, 4/20 = 1836, 4/27 = 1839,
+  4/28 = 1840, 4/29 = 1841, 4/30 = 1842, 4/40 = 1845, 4/65 = 1854-1855.
+- Przejrzane (skany z Pulpitu użytkownika, nie zapisane w doc/): 4/28 (1840), skany z kartami 14-17:
+  zgony 1840-02-09 do 1840-12-24, wpisy nr 1-22 (skan kończy się podpisem z 1841-01-01). NIE MA
+  Mateusza Trzybińskiego/Sinczyka. Dorośli mężczyźni: Martin Nowakowski 34, Stephan Kwaśniewski 40,
+  Marcellus Płotkowski 36, Joannes Knaus 80. Skany z kartami 12-13 (styczeń 1840) nie były oglądane;
+  wpis nr 1 jest z 9 lutego, więc nie wiadomo, czy wcześniejsze karty nie mają stycznia.
+- Do sprawdzenia: 4/29 (1841), 4/30 (1842), 4/27 (1839, mało prawdopodobne), potem serie zgonów
+  1842-1844 (seria 3, sygnatury 53/4931/0/3/…), 4/40 (1845). Zgonów Mateusza dotąd nie znaleziono.
+
+Inne uwagi
+- Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
+  indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
+- Archiwum Archidiecezjalne w Gnieźnie: księgi urodzeń Barda (np. Apolonia 1840) są w indeksie
+  Geneteki, ale skanów na szukajwarchiwach nie ma (brak informacji, czy są).
+- Poznań Project (poznan-project.psnc.pl, małżeństwa) i FamilySearch: jeszcze nie przeszukane.

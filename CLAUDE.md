@@ -24,6 +24,10 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   szukajwarchiwach.gov.pl, FamilySearch), a dopiero po znalezieniu numeru/sygnatury aktu sięgamy do skanów. Nie
   przeglądamy skanów ksiąg ręcznie „na ślepo”. Użytkownik sam wpisuje zapytania w wyszukiwarkach, więc podawaj mu
   stronę i dokładne dane do wpisania.
+- Historia poszukiwań: `historia_poszukiwan.txt` (w katalogu głównym, nie w `doc/`) to dziennik wyszukiwań (zapytania, wyniki, także puste,
+  ślepe tropy, kandydaci, hipotezy, przejrzane sygnatury i skany). Na początku wątku poszukiwań przeczytaj go,
+  żeby nie powtarzać tych samych wyszukiwań. Po każdej serii wyszukiwań lub przejrzanych skanów zaktualizuj go
+  (zwykły tekst, myślniki, linie do 100 znaków). Hipotezy trzymaj tylko tam, nie w pliku GEDCOM.
 
 ## Zasady dotyczące `Untitled_1.ged`
 - Wpisujemy **wyłącznie twarde dane oparte na dokumentach**. Żadnych niepotwierdzonych hipotez, domysłów ani
@@ -55,7 +59,9 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   odpowiedź wpiszę sam.
 
 ## Git
-- Możesz robić `git commit` i `git push`.
-- **Przed każdą zmianą** (edycja pliku, commit, push) skonsultuj się ze mną i opisz dokładnie, co zmienisz
-  (które rekordy, jakie pola, z jakiego dokumentu).
-- Nie wprowadzaj zmian bez mojej akceptacji.
+- Zmiany w plikach innych niż `Untitled_1.ged` (np. `CLAUDE.md`, `historia_poszukiwan.txt`, `doc/analiza_dokumentow.txt`)
+  commituj i wypychaj (`git push`) samodzielnie, bez pytania, po każdej zakończonej zmianie.
+- Zmiany w `Untitled_1.ged`: **przed edycją** skonsultuj się ze mną i opisz dokładnie, co zmienisz (które rekordy,
+  jakie pola, z jakiego dokumentu). Po edycji **nie commituj i nie pushuj** tego pliku: sprawdzę zmiany i
+  zacommituję sam. Przy commitowaniu innych plików nie dodawaj `Untitled_1.ged` do commita.
+- Nie wprowadzaj zmian w `Untitled_1.ged` bez mojej akceptacji.
