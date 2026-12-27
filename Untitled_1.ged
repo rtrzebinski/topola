@@ -2168,7 +2168,7 @@
 1 DEAT
 2 DATE BEF 19 FEB 1860
 2 SOUR @S0039@
-1 OCCU Gospodarz
+1 NOTE @N0025@
 1 FAMS @F0107@
 1 CHAN
 2 DATE 27 DEC 2026
@@ -3527,6 +3527,9 @@
 2 SOUR @S0039@
 2 SOUR @S0047@
 2 NOTE @N0008@
+1 DEAT
+2 DATE AFT 27 OCT 1884
+2 SOUR @S0046@
 1 RESI
 2 DATE 19 FEB 1860
 2 PLAC Bowyczyny
@@ -3549,9 +3552,11 @@
 2 SURN Kowalczyk
 1 SEX F
 1 BIRT
-2 DATE 1864
+2 DATE BET 1863 AND 1864
 2 PLAC Dzierżbice
 3 NOTE @N0012@
+2 SOUR @S0046@
+2 NOTE @N0024@
 1 DEAT
 2 DATE 21 NOV 1936
 1 RESI
@@ -5817,6 +5822,7 @@
 2 TYPE birth
 2 GIVN Mateusz
 2 SURN Trzybiński
+2 SOUR @S0040@
 1 NAME Mateusz /Sinczyk/
 2 TYPE aka
 2 GIVN Mateusz
@@ -5849,6 +5855,7 @@
 2 TYPE birth
 2 GIVN Franciszka
 2 SURN Nadkowska
+2 SOUR @S0040@
 1 NAME Franciszka /Natkowska/
 2 TYPE aka
 2 GIVN Franciszka
@@ -6025,4 +6032,9 @@
 1 CONC  "Matuszowicz/Maturzowicz" [?] (w akcie małżeństwa 1860: Matusiak).
 1 CONT Chrzestni i świadkowie: zob. notatka N0003. Akt przeczytano niepiśmiennym obecnym.
 1 CONT Wcześniej w rekordzie (bez źródła): urodzenie 3 maja 1861 i chrzest 8 maja 1861 [niezgodne z aktem].
+0 @N0024@ NOTE Data urodzenia Antoniny: między 1863 a 1864 (wnioskowane z wieku).
+1 CONT Akt małżeństwa 1884 podaje "lat 20" i miejsce urodzenia Dzierżbice. Wcześniej w rekordzie: 1864 (bez źródła).
+0 @N0025@ NOTE Zawód Ignacego Matusiaka: brak potwierdzenia w dokumentach.
+1 CONT Wcześniej w rekordzie (bez źródła): zawód "Gospodarz" [?]. W akcie małżeństwa córki (1860) Ignacy jest
+1 CONC  wymieniony jako nieżyjący ("niegdyś"), a słowa po "Małżonków" nie udało się odczytać [?].
 0 TRLR
