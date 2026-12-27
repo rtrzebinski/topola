@@ -6,6 +6,9 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 ## Struktura
 - `Untitled_1.ged` – baza danych genealogicznych (GEDCOM 5.5.1, eksport z Gramps, UTF-8, język polski).
 - `doc/` – znalezione dokumenty (akty, księgi parafialne, skany itp.), czasem także zrzuty ekranu.
+- `doc/analiza_dokumentow.txt` – czytelne dla człowieka podsumowanie odczytu (OCR) dokumentów, tworzone obok bazy
+  `Untitled_1.ged`. Przy OCR nowych dokumentów lub poprawianiu istniejących odczytów **zawsze aktualizuj ten plik**
+  (zwykły tekst, punkty oznaczaj myślnikiem `-`, nie kropkami `•`).
 - Pozostałe pliki (`index.html`, `static/`, `asset-manifest.json`, `readme.MD`) to przeglądarkowy widok drzewa
   (Topola), nie edytuj ich bez potrzeby.
 
