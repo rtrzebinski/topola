@@ -262,3 +262,10 @@ Sesja 2026-12-27 (c.d. 2) - odpisy skrócone, rodzina Łagutin / Noskiewicz (zdj
   nr 60/1989), USC Dubiecko: daty zgodne z GED. Nowe informacje: miejsce zgonu obojga Drohobyczka
   (GED bez miejsca zgonu), zamieszkanie Drohobyczka 332, Karol zmarł jako wdowiec (zgon po Agnieszce).
   Miejsce urodzenia Agnieszki w odpisie: Drohobyczka, w akcie urodzenia 1909: Huta (GED: Huta, bez zmian).
+
+- Świadectwo ślubu Władysława Trzebińskiego i Bernadety Staniszewskiej (kościelny, Drohobyczka,
+  1957-10-27, księga 1957/15, odpis z 2007): daty urodzenia obojga (1937-06-04 Włocławek, 1937-01-30
+  Drohobyczka) zgodne z GED. Imię narzeczonej w dokumencie: Bernardetta (GED: Bernadeta).
+  W GED jest tylko ślub cywilny 1958-03-05 Wełtyń (@F0000@); ślub kościelny 1957-10-27 jest nową
+  informacją. W 1957 oboje zamieszkali w Wysokiej (parafia Gryfino). Świadkowie: Czesław i Stefan
+  Trzebiński (kandydaci: @I0127@ Czesław ur. 1929, @I0055@ Stefan ur. 1941 - tożsamość niepotwierdzona).
