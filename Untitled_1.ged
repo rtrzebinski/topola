@@ -5503,6 +5503,7 @@
 2 NOTE @N0019@
 1 CHIL @I0160@
 1 CHIL @I0419@
+1 CHIL @I0423@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 09:05:00
@@ -5832,8 +5833,10 @@
 2 DATE EST 1805
 2 SOUR @S0045@
 1 DEAT
-2 DATE BEF 19 FEB 1860
-2 SOUR @S0039@
+2 DATE 26 JAN 1843
+2 PLAC Grzymysławice
+2 SOUR @S0048@
+2 NOTE @N0026@
 1 OCCU komornik (1834)
 2 SOUR @S0040@
 1 RESI
@@ -5846,6 +5849,7 @@
 1 SOUR @S0039@
 1 SOUR @S0040@
 1 SOUR @S0045@
+1 SOUR @S0048@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 09:05:00
@@ -5901,6 +5905,16 @@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 00:35:00
+0 @I0423@ INDI
+1 NAME Jadwiga /Trzybińska/
+2 TYPE birth
+2 GIVN Jadwiga
+2 SURN Trzybińska
+1 SEX F
+1 FAMC @F0112@
+2 PEDI birth
+1 SOUR @S0048@
+1 NOTE @N0027@
 0 @I0420@ INDI
 1 NAME Bronisława /Trzybińska/
 2 TYPE birth
@@ -6020,6 +6034,8 @@
 1 CONT Wariant Domżał (także Dorożała) pochodził z wcześniejszego wpisu bez wskazanego źródła [?].
 0 @S0047@ SOUR
 1 TITL Akt urodzenia nr 31, parafia Rdutów, 18.04.1861 r. (Bowyczyny; Stanisław Trzybiński)
+0 @S0048@ SOUR
+1 TITL Akt zgonu nr 16, parafia Bardo, 26.01.1843 r. (Grzymysławice; Mateusz Trzybiński)
 0 @N0023@ NOTE Szczegóły aktu urodzenia (z chrztem) Stanisława Trzybińskiego (1861)
 1 CONT Akt nr 31, parafia Rdutów (miejscowość: Bowyczyny), po polsku, o godzinie pierwszej po południu.
 1 CONT Spisał ks. Walenty Świerski. Data aktu: 18 kwietnia 1861 ("Ośmnastego tego Kwietnia") [?];
@@ -6038,4 +6054,12 @@
 1 CONT Wcześniej w rekordzie (bez źródła): zawód "Gospodarz" [?] (także dwie usunięte notatki o "gospodarzu"
 1 CONC  w akcie 1860). W akcie małżeństwa córki (1860) Ignacy jest
 1 CONC  wymieniony jako nieżyjący ("niegdyś"), a słowa po "Małżonków" nie udało się odczytać [?].
+0 @N0026@ NOTE Zgon Mateusza Trzybińskiego: akt zgonu nr 16, parafia Bardo, 1843 r.
+1 CONT Zmarł 26 stycznia 1843 w Grzymysławicach ("Grzemisławie"), wiek podany w akcie: 40 lat (przy urodzeniu
+1 CONC  ok. 1805 wychodzi ok. 38). Stan: inquilinus uxoratus (komornik, żonaty). Przyczyna: paraliż (paralisis).
+1 CONT Zgłosiła żona Franciszka. Zostawił małoletnie dzieci Marcina, Jadwigę i Apolonię, majątku brak.
+1 CONT Rodzice zmarłego w akcie nie są podani. Wcześniej w rekordzie: zgon przed 19 lutego 1860 (z aktu
+1 CONC  małżeństwa Marcina, źródło S0039) - data ta pozostaje prawdziwa, ale została zastąpiona dokładną.
+0 @N0027@ NOTE Jadwiga Trzybińska: wymieniona wyłącznie w akcie zgonu ojca (1843) jako dziecko małoletnie.
+1 CONT Nazwisko przyjęte po ojcu; brak daty i miejsca urodzenia oraz dalszych losów.
 0 TRLR
