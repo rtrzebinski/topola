@@ -157,6 +157,14 @@ FamilySearch, krok 23 (2026-12-27): Mateusz Senczyk, ur. 1805, Zaniemyśl, wyszu
 - Wniosek: wyszukiwanie było zbyt szerokie; do powtórzenia dokładnie (nazwisko Senczyk, bez imienia,
   miejsce Zaniemyśl/Śrem).
 
+FamilySearch, krok 24 (2026-12-27): kolejne cztery wyniki (7058, 8811, 2121 trafień) – szum
+- Wyszukiwanie nadal przybliżone (bez „Show Exact Search”): wyniki to przypadkowe nazwiska
+  (Borowczyk, Szpaczyk, Senczek Adelnau 1789 itd.). Jedyne zbliżone: Marianna Seczyk 1829 Poznań
+  (rodzice Gasparus i Rosa), Simon Senczek 1789 Adelnau (rodzice Florian i Franciszka) – inne
+  rodziny/regiony, bez związku. Nic o Mateuszu, Piotrze i Brygidzie.
+- Wniosek: wyszukiwanie przez przybliżone formularze FamilySearch jest bezużyteczne; indeksów z
+  Zaniemyślu/Śremu tą drogą nie znaleziono.
+
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
   indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
