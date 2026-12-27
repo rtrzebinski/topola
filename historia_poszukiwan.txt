@@ -175,6 +175,17 @@ FamilySearch, krok 25 (2026-12-27): katalog – Zaniemyśl, parafia rzymskokatol
   wymieniona wprost – jest tylko „Indeks urodzeń 1804-1809” (może zawierać akt 71/1805).
 - Do sprawdzenia: czy rolka 8024968 ma obrazy online (ikona aparatu) i co zawiera indeks 1804-1809.
 
+FamilySearch, kroki 26-32 (2026-12-27): dostęp do skanów ograniczony
+- Zaniemyśl, DGS 8024968 (759 obrazów): „Limited Access Image” – dostęp tylko w bibliotece
+  partnerskiej, Centrum FamilySearch lub dla członków organizacji wspierających. DGS 8118488 – to
+  samo.
+- Śrem (parafia rzymskokatolicka, „Księgi metrykalne, 1606-1919”, 11 rolek; w katalogu pod miejscem
+  „Śrem, Poznań, Poland”; wpis „Schrimm, Birnbaum, Posen, Prussia” daje 0 wyników): w katalogu
+  NIE MA małżeństw z lat 1815-1840 (ślub Michaela Senczyka Śrem 31/1834 tu nie występuje). Są
+  urodzenia 1800-1835 (film 1194535, DGS 8024127) – też „no permissions”.
+- Wniosek: księgi Zaniemyśla i Śremu na FamilySearch dostępne tylko w Centrum FamilySearch/
+  bibliotece partnerskiej. Do sprawdzenia: wyszukiwarka Full Text (krok 33).
+
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
   indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
