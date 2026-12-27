@@ -156,6 +156,7 @@
 1 BIRT
 2 DATE 20 OCT 1904
 2 PLAC Drohobyczka
+2 SOUR @S0050@
 1 DEAT
 2 DATE 29 APR 1992
 1 FAMC @F0010@
@@ -5627,6 +5628,7 @@
 3 TIME 11:17:07
 0 @S0021@ SOUR
 1 TITL Akt urodzenia, parafia Wieniec, 1903 r., akt nr 102
+1 OBJE @M0007@
 1 CHAN
 2 DATE 4 OCT 2026
 3 TIME 11:17:07
@@ -5712,6 +5714,7 @@
 3 TIME 11:17:07
 0 @S0038@ SOUR
 1 TITL Akt urodzenia, parafia Wieniec, 1910 r., akt nr 38
+1 OBJE @M0008@
 1 CHAN
 2 DATE 4 OCT 2026
 3 TIME 11:17:07
@@ -5969,11 +5972,13 @@
 3 TIME 00:35:00
 0 @S0039@ SOUR
 1 TITL Akt małżeństwa nr 4, parafia Rdutów, 19.02.1860 r. (Marcin Trzybiński i Konstancja Matusiak)
+1 OBJE @M0004@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 00:35:00
 0 @S0040@ SOUR
 1 TITL Akt urodzenia nr 34, parafia Bardo (pow. wrzesiński), 1834 r. (Archiwum Państwowe w Poznaniu, zespół 53/4931/0, sygn. 53/4931/0/4/18)
+1 OBJE @M0002@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 01:15:00
@@ -6005,6 +6010,7 @@
 1 CONC  oboje ze wsi Chocicza.
 0 @S0045@ SOUR
 1 TITL Akt małżeństwa nr 28, parafia Września, 05.10.1834 r. (Archiwum Państwowe w Poznaniu, zespół 53/4920/0)
+1 OBJE @M0001@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 09:05:00
@@ -6020,6 +6026,7 @@
 1 CONT Świadkowie: Wojciech Gąsiorek (Adalb. Gąsiorek) i Piotr Pięt... [?].
 0 @S0046@ SOUR
 1 TITL Akt małżeństwa nr 14, parafia Dzierżbice, 15/27.10.1884 r. (Archiwum Państwowe w Poznaniu, s. 49)
+1 OBJE @M0006@
 0 @N0020@ NOTE Szczegóły ślubu Stanisława Trzybińskiego i Antoniny Kowalczyk (1884)
 1 CONT Ślub odbył się 15/27 października 1884 r. (podwójne datowanie, zob. notatka o datach)
 1 CONC  we wsi Dzierżbice (akt nr 14), o godzinie 9:00.
@@ -6041,8 +6048,10 @@
 1 CONT Wariant Domżał (także Dorożała) pochodził z wcześniejszego wpisu bez wskazanego źródła [?].
 0 @S0047@ SOUR
 1 TITL Akt urodzenia nr 31, parafia Rdutów, 18.04.1861 r. (Bowyczyny; Stanisław Trzybiński)
+1 OBJE @M0005@
 0 @S0048@ SOUR
 1 TITL Akt zgonu nr 16, parafia Bardo, 26.01.1843 r. (Grzymysławice; Mateusz Trzybiński)
+1 OBJE @M0003@
 0 @N0023@ NOTE Szczegóły aktu urodzenia (z chrztem) Stanisława Trzybińskiego (1861)
 1 CONT Akt nr 31, parafia Rdutów (miejscowość: Bowyczyny), po polsku, o godzinie pierwszej po południu.
 1 CONT Spisał ks. Walenty Świerski. Data aktu: 18 kwietnia 1861 ("Ośmnastego tego Kwietnia") [?];
@@ -6070,11 +6079,55 @@
 0 @N0027@ NOTE Jadwiga Trzybińska: wymieniona wyłącznie w akcie zgonu ojca (1843) jako dziecko małoletnie.
 1 CONT Nazwisko przyjęte po ojcu; brak daty i miejsca urodzenia oraz dalszych losów.
 0 @S0049@ SOUR
-1 TITL Akt zgonu nr 25, 21.08.1912 r. (Jan Staniszewski; Archiwum Państwowe w Przemyślu, doc/1912_08_21_staniszewski_jan_akt_zgonu_25.jpg)
+1 TITL Akt zgonu nr 25, 21.08.1912 r. (Jan Staniszewski; Archiwum Państwowe w Przemyślu)
+1 OBJE @M0009@
 0 @N0028@ NOTE Szczegóły aktu zgonu Jana Staniszewskiego (1912)
 1 CONT Akt nr 25, księga zgonów 1912, strona 148. Zmarł 21 sierpnia 1912, pogrzeb 26 sierpnia 1912.
 1 CONT Numer domu 18 (osada "Huta" [?]), katolik, wiek 57 lat. Mąż Anny z Józefa Żurawskiego, syn
 1 CONC  Tomasza Staniszewskiego i Zofii z Jana Daraż. Data urodzenia w akcie: 9/2 1855 (cyfra dnia
 1 CONC  mogłaby być 8) [?]; ślub: 1880. Przyczyna zgonu: odczyt niepewny (apoplexia?) [?].
 1 CONT Wcześniej w rekordzie (bez źródła): urodzenie 11 lutego 1855, zgon 24 sierpnia 1912.
+0 @S0050@ SOUR
+1 TITL Akt urodzenia nr 72, 1904 r. (Karol Staniszewski; Archiwum Państwowe w Przemyślu)
+1 OBJE @M0010@
+0 @M0001@ OBJE
+1 FILE doc/1834_10_05_trzybinski_mateusz_akt_malzenstwa_28.jpg
+2 FORM jpeg
+2 TITL Akt małżeństwa nr 28, Września, 1834 r.
+0 @M0002@ OBJE
+1 FILE doc/1834_11_09_trzybinski_marcin_akt_urodzenia_34.jpg
+2 FORM jpeg
+2 TITL Akt urodzenia nr 34, Bardo, 1834 r.
+0 @M0003@ OBJE
+1 FILE doc/1843_01_26_trzybinski_mateusz_akt_zgonu_16.jpg
+2 FORM jpeg
+2 TITL Akt zgonu nr 16, Bardo, 1843 r.
+0 @M0004@ OBJE
+1 FILE doc/1860_02_19_trzybinski_marcin_akt_malzenstwa_4.jpg
+2 FORM jpeg
+2 TITL Akt małżeństwa nr 4, Rdutów, 1860 r.
+0 @M0005@ OBJE
+1 FILE doc/1861_04_18_trzybinski_stanislaw_akt_urodzenia_31.jpg
+2 FORM jpeg
+2 TITL Akt urodzenia nr 31, Rdutów, 1861 r.
+0 @M0006@ OBJE
+1 FILE doc/1884_10_15_trzybinski_stanislaw_akt_malzenstwa_14.jpg
+2 FORM jpeg
+2 TITL Akt małżeństwa nr 14, Dzierżbice, 1884 r.
+0 @M0007@ OBJE
+1 FILE doc/1903_09_06_fornalewicz_stanislawa_akt_urodzenia_102.jpg
+2 FORM jpeg
+2 TITL Akt urodzenia nr 102, Wieniec, 1903 r.
+0 @M0008@ OBJE
+1 FILE doc/1910_03_19_fornalewicz_franciszka_akt_urodzenia_38.jpg
+2 FORM jpeg
+2 TITL Akt urodzenia nr 38, Wieniec, 1910 r.
+0 @M0009@ OBJE
+1 FILE doc/1912_08_21_staniszewski_jan_akt_zgonu_25.jpg
+2 FORM jpeg
+2 TITL Akt zgonu nr 25, Drohobyczka, 1912 r., Archiwum Państwowe w Przemyślu
+0 @M0010@ OBJE
+1 FILE doc/1904_10_20_staniszewski_karol_akt_urodzenia_72.jpg
+2 FORM jpeg
+2 TITL Akt urodzenia nr 72, 1904 r., Archiwum Państwowe w Przemyślu
 0 TRLR
