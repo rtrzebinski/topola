@@ -2313,13 +2313,16 @@
 2 SURN Trzybiński
 1 SEX M
 1 BIRT
-2 DATE 3 MAY 1861
+2 DATE 11 APR 1861
 2 PLAC Bowyczyny
+2 SOUR @S0047@
 1 DEAT
 2 DATE 26 OCT 1937
 1 BAPM
-2 DATE 8 MAY 1861
+2 DATE 18 APR 1861
 2 PLAC Rdutów
+2 SOUR @S0047@
+2 NOTE @N0023@
 2 NOTE @N0003@
 1 OCCU służący
 2 SOUR @S0046@
@@ -2354,10 +2357,16 @@
 1 OCCU parobek (1860), służący (1884)
 2 SOUR @S0039@
 2 SOUR @S0046@
+1 OCCU komornik (1861)
+2 SOUR @S0047@
 1 RESI
 2 DATE 19 FEB 1860
 2 PLAC Bowyczyny
 2 SOUR @S0039@
+1 RESI
+2 DATE 18 APR 1861
+2 PLAC Bowyczyny
+2 SOUR @S0047@
 1 RESI
 2 DATE 27 OCT 1884
 2 PLAC Kaleń
@@ -3516,6 +3525,7 @@
 2 DATE EST 1835
 2 PLAC Bowyczyny
 2 SOUR @S0039@
+2 SOUR @S0047@
 2 NOTE @N0008@
 1 RESI
 2 DATE 19 FEB 1860
@@ -5700,13 +5710,15 @@
 0 @N0001@ NOTE Data urodzenia i śnierci orientacyjne, na podstawie nagrania rozmow
 1 CONC y z jej siostrą, Bernadetą.
 0 @N0002@ NOTE Żył 9 miesięcy.
-0 @N0003@ NOTE Chrzestni: Józef Imaś i Urszula Imaś.
+0 @N0003@ NOTE Chrzestni: Józef Imaś [?] i Urszula Imaś [?] (akt 1861: odczyt nazwiska Imaś/Winas niepewny).
 1 CONT 
 1 CONT Świadkowie zgłoszenia:
 1 CONT 
-1 CONT Józef Imaś (lat 40) – komornik (lokator/najemca) w Boryszypach.
+1 CONT Józef Imaś [?] (lat 40) – komornik (lokator/najemca) w Bowyczynach.
 1 CONT 
-1 CONT Maciej Pawlak (lat 40) – komornik w Boryszypach.
+1 CONT Maciej Pawlak (lat 40) – komornik w Bowyczynach.
+1 CONT 
+1 CONT Wcześniej w tej notatce: miejscowość Boryszypach (nie zgadza się z aktem, który ma Bowyczyny).
 0 @N0004@ NOTE W aktach zapisywane jako Boryszyny
 0 @N0006@ NOTE W akcie z 1861 roku jest wpisany jako "Komornik w Boryszynach zamie
 1 CONC szkały". Oznacza to chłopa bezrolnego, wynajmującego izbę.
@@ -5721,7 +5733,7 @@
 1 CONT Nazwisko w akcie ślubu 1860 jest zapisane jako "Matusiak" ("Konstancyą Matusiak"),
 1 CONC  a w akcie ślubu syna z 1884 r. jako "z Matusiaków". Wariant "Matulska" nie występuje
 1 CONC  w skanie aktu z 1860 r.; Matusiak jest formą podstawową pasującą do ojca.
-0 @N0008@ NOTE Dlaczego?W akcie urodzenia Stanisława z 7 kwietnia 1861 roku ksiąd
+0 @N0008@ NOTE Dlaczego?W akcie urodzenia Stanisława z 18 kwietnia 1861 roku [odczyt niepewny, wcześniej: 7 kwietnia] ksiąd
 1 CONC z zapisał wyraźnie: "lat Dwadzieścia szesc mającej".Matematyka: $186
 1 CONC 1 - 26 = 1835$.Różnica 4 lat to bardzo dużo w poszukiwaniach! Szukając r
 1 CONC ocznika 1839, mogłeś przegapić jej metrykę z 1835.
@@ -6000,4 +6012,17 @@
 0 @N0022@ NOTE Nazwisko panieńskie Jadwigi: Dopieralenka (akt 1860, zapis "Dopieralenki"); wcześniej: Domżał.
 1 CONT Akt ślubu córki Konstancji (1860) zapisuje "Jadwigi Dopieralenki"; forma mianownika niepewna [?].
 1 CONT Wariant Domżał (także Dorożała) pochodził z wcześniejszego wpisu bez wskazanego źródła [?].
+0 @S0047@ SOUR
+1 TITL Akt urodzenia i chrztu nr 31, parafia Rdutów, 18.04.1861 r. (Bowyczyny; Stanisław Trzybiński)
+0 @N0023@ NOTE Szczegóły aktu urodzenia i chrztu Stanisława Trzybińskiego (1861)
+1 CONT Akt nr 31, parafia Rdutów (miejscowość: Bowyczyny), po polsku, o godzinie pierwszej po południu.
+1 CONT Spisał ks. Walenty Świerski. Data aktu: 18 kwietnia 1861 ("Ośmnastego tego Kwietnia") [?];
+1 CONC  możliwy odczyt: 8 kwietnia. Przyjęto 18 kwietnia, bo urodzenie jest 11 kwietnia, a chrzest
+1 CONC  odbył się w dniu spisania aktu ("dziś").
+1 CONT Urodzenie: 11 kwietnia 1861 o godzinie 9:00 przed południem w Bowyczynach.
+1 CONT Ojciec: Marcin Trzybiński, komornik, lat 28 [akt podaje 28 lat; z aktu chrztu 1834 wynikałoby 26],
+1 CONC  zamieszkały w Bowyczynach. Matka: Konstancja, lat 26, nazwisko panieńskie zapisane
+1 CONC  "Matuszowicz/Maturzowicz" [?] (w akcie ślubu 1860: Matusiak).
+1 CONT Chrzestni i świadkowie: zob. notatka N0003. Akt przeczytano niepiśmiennym obecnym.
+1 CONT Wcześniej w rekordzie (bez źródła): urodzenie 3 maja 1861 i chrzest 8 maja 1861 [niezgodne z aktem].
 0 TRLR

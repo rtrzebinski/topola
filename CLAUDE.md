@@ -28,6 +28,13 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   Niczego nie usuwaj bez śladu.
 - Zachowuj poprawność GEDCOM 5.5.1 (spójne linki FAMC/FAMS, unikalne ID, brak duplikatów osób).
 
+## Daty i kalendarze
+- W polu `DATE` w GEDCOM zawsze data w kalendarzu gregoriańskim (domyślny w GEDCOM), żeby sortowanie i wiek były
+  spójne. Jeśli akt podaje datę juliańską (np. akty rosyjskojęzyczne po 1868 r.), przeliczamy ją (+12 dni w XIX w.),
+  a oryginalny zapis z aktu opisujemy w notatce (np. „15/27 października 1884”).
+- W `doc/analiza_dokumentow.txt` zawsze podawaj obie daty (jak w akcie oraz gregoriańską), format `YYYY-MM-DD`,
+  np. `1884-10-15 / 1884-10-27`. Gdy akt ma tylko datę gregoriańską, podaj jedną.
+
 ## Sposób pracy
 - Jeden wątek naraz: w danym momencie jedno polecenie albo jedno pytanie. Gdy tematów jest więcej, pokaż je jako
   listę numerowaną, ale odpowiedzi oczekuj tylko na jeden z nich.
