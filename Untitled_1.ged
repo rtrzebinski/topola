@@ -2316,6 +2316,7 @@
 2 DATE 11 APR 1861
 2 PLAC Bowyczyny
 2 SOUR @S0047@
+2 NOTE @N0004@
 1 DEAT
 2 DATE 26 OCT 1937
 1 BAPM
@@ -2359,6 +2360,7 @@
 2 SOUR @S0046@
 1 OCCU komornik (1861)
 2 SOUR @S0047@
+2 NOTE @N0006@
 1 RESI
 2 DATE 19 FEB 1860
 2 PLAC Bowyczyny
@@ -5724,9 +5726,10 @@
 1 CONT Maciej Pawlak (lat 40) – komornik w Bowyczynach.
 1 CONT 
 1 CONT Wcześniej w tej notatce: miejscowość Boryszypach (nie zgadza się z aktem, który ma Bowyczyny).
-0 @N0004@ NOTE W aktach zapisywane jako Boryszyny
-0 @N0006@ NOTE W akcie z 1861 roku jest wpisany jako "Komornik w Boryszynach zamie
-1 CONC szkały". Oznacza to chłopa bezrolnego, wynajmującego izbę.
+0 @N0004@ NOTE Miejscowość zapisana w aktach 1860, 1861 i 1884 jako Bowyczyny (wcześniej błędnie
+1 CONC  odczytywana jako Boryszyny).
+0 @N0006@ NOTE W akcie z 1861 roku jest wpisany jako "Komornik w Bowyczynach zamieszkały". Oznacza to
+1 CONC  chłopa bezrolnego, wynajmującego izbę.
 0 @N0007@ NOTE Dlaczego Matusiak?
 1 CONT 
 1 CONT W akcie urodzenia syna (1861) jest zapisana jako "z Matuszczonków". Końc
@@ -5742,10 +5745,6 @@
 1 CONC z zapisał wyraźnie: "lat Dwadzieścia szesc mającej".Matematyka: $186
 1 CONC 1 - 26 = 1835$.Różnica 4 lat to bardzo dużo w poszukiwaniach! Szukając r
 1 CONC ocznika 1839, mogłeś przegapić jej metrykę z 1835.
-0 @N0010@ NOTE W akcie małżeństwa córki (1860) określony jako GOSPODARZ (lub Włościanin
-1 CONC ).
-0 @N0011@ NOTE W akcie małżeństwa córki (1860) określony jako GOSPODARZ (lub Włościanin
-1 CONC ).
 0 @N0012@ NOTE To wieś w województwie wielkopolskim, w powiecie kolskim, w gmini
 1 CONC e Chodów.
 0 @N0013@ NOTE Kaleń jako miejsce zamieszkania w dacie ślubu
@@ -6029,12 +6028,14 @@
 1 CONT Urodzenie: 11 kwietnia 1861 o godzinie 9:00 przed południem w Bowyczynach.
 1 CONT Ojciec: Marcin Trzybiński, komornik, lat 28 [akt podaje 28 lat; z aktu urodzenia 1834 wynikałoby 26],
 1 CONC  zamieszkały w Bowyczynach. Matka: Konstancja, lat 26, nazwisko panieńskie zapisane
-1 CONC  "Matuszowicz/Maturzowicz" [?] (w akcie małżeństwa 1860: Matusiak).
+1 CONC  "Matuszowicz/Maturzowicz" [?] (w akcie małżeństwa 1860: Matusiak; wcześniejszy odczyt w N0007:
+1 CONC  "z Matuszczonków").
 1 CONT Chrzestni i świadkowie: zob. notatka N0003. Akt przeczytano niepiśmiennym obecnym.
 1 CONT Wcześniej w rekordzie (bez źródła): urodzenie 3 maja 1861 i chrzest 8 maja 1861 [niezgodne z aktem].
 0 @N0024@ NOTE Data urodzenia Antoniny: między 1863 a 1864 (wnioskowane z wieku).
 1 CONT Akt małżeństwa 1884 podaje "lat 20" i miejsce urodzenia Dzierżbice. Wcześniej w rekordzie: 1864 (bez źródła).
 0 @N0025@ NOTE Zawód Ignacego Matusiaka: brak potwierdzenia w dokumentach.
-1 CONT Wcześniej w rekordzie (bez źródła): zawód "Gospodarz" [?]. W akcie małżeństwa córki (1860) Ignacy jest
+1 CONT Wcześniej w rekordzie (bez źródła): zawód "Gospodarz" [?] (także dwie usunięte notatki o "gospodarzu"
+1 CONC  w akcie 1860). W akcie małżeństwa córki (1860) Ignacy jest
 1 CONC  wymieniony jako nieżyjący ("niegdyś"), a słowa po "Małżonków" nie udało się odczytać [?].
 0 TRLR
