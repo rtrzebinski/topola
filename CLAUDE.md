@@ -12,6 +12,8 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   poprawianiu odczytów **zawsze twórz/aktualizuj odpowiedni plik** (zwykły tekst, punkty oznaczaj myślnikiem `-`, nie
   kropkami `•`, linie zawijaj na 100 znakach; pierwsza linia: data, miejsce, typ i numer aktu, druga: „dotyczy: ...”).
   Przy terminach łacińskich (np. *iuvenis*, *mediastinus*) zawsze podawaj w nawiasie znaczenie po polsku.
+  Pliki analizy opisują wyłącznie treść dokumentu, bez odniesień do `Untitled_1.ged`; rozbieżności z bazą GED
+  zapisuj w `historia_poszukiwan.txt`.
 - Nazewnictwo skanów w `doc/`: `YYYY_MM_DD_nazwisko_imie_typ_numer.jpg` (data jak w akcie), bez polskich znaków.
   Typy dokumentów (jednolicie w nazwach plików, analizie, tytułach `SOUR` i notatkach): `akt_urodzenia` (także gdy
   odnotowuje chrzest), `akt_malzenstwa`, `akt_zgonu`. W tekście: „akt urodzenia”, „akt małżeństwa”, „akt zgonu”.
