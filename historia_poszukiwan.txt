@@ -74,9 +74,14 @@ Skany: Archiwum Państwowe w Poznaniu, zespół 53/4931/0 (Bardo, pow. wrzesińs
   1841-01-07 do 1841-10-01, wpisy nr 1-20, zamknięte podpisem 1842-01-01. NIE MA Mateusza
   Trzybińskiego/Sinczyka. Dorośli mężczyźni: Joannes Kubath? 65 (inquilinus), Andreas Krotofil 34
   (inquilinus), Antonius Groczyk 70. Wniosek: Mateusz nie zmarł w Bardzie w 1840 ani w 1841 r.
-- Do sprawdzenia: 4/30 (1842), potem serie zgonów 1842-1844 (seria 3, sygnatury 53/4931/0/3/…), 4/40
-  (1845), 4/27 (1839, mało prawdopodobne, Apolonia ur. 1840 z ojcem Mateuszem). Zgonów Mateusza
-  dotąd nie znaleziono.
+- Przejrzane (skany z Pulpitu użytkownika, nie zapisane w doc/): 4/30 (1842), karty 12-13: zgony
+  1842-01-01 do 1842-12-29, wpisy nr 1-21, zamknięte podpisem 1843-01-02. NIE MA Mateusza
+  Trzybińskiego/Sinczyka. Dorośli mężczyźni: Nicolaus Sorgyński? 40, Antonius Gławski 36, Gregorius
+  Kaczmarek 40, Andreas Stanki? 60, Stanislaus Stachowiak 87, Vincentius Exsler 19, Valentinus
+  Ratajczak 18. Wniosek: Mateusz nie zmarł w Bardzie w latach 1840-1842.
+- Do sprawdzenia: zgony 1843 i 1844 (zespół 53/4931/0, serie 1-3; sygnatury jak „Duplicat zmarłych”,
+  trzeba je znaleźć na stronach 2-5 listy jednostek), 4/40 (1845), 4/27 (1839, mało prawdopodobne,
+  Apolonia ur. 1840 z ojcem Mateuszem). Zgonów Mateusza dotąd nie znaleziono.
 
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
