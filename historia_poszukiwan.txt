@@ -70,8 +70,13 @@ Skany: Archiwum Państwowe w Poznaniu, zespół 53/4931/0 (Bardo, pow. wrzesińs
   Mateusza Trzybińskiego/Sinczyka. Dorośli mężczyźni: Martin Nowakowski 34, Stephan Kwaśniewski 40,
   Marcellus Płotkowski 36, Joannes Knaus 80. Skany z kartami 12-13 (styczeń 1840) nie były oglądane;
   wpis nr 1 jest z 9 lutego, więc nie wiadomo, czy wcześniejsze karty nie mają stycznia.
-- Do sprawdzenia: 4/29 (1841), 4/30 (1842), 4/27 (1839, mało prawdopodobne), potem serie zgonów
-  1842-1844 (seria 3, sygnatury 53/4931/0/3/…), 4/40 (1845). Zgonów Mateusza dotąd nie znaleziono.
+- Przejrzane (skany z Pulpitu użytkownika, nie zapisane w doc/): 4/29 (1841), karty 10-15: zgony
+  1841-01-07 do 1841-10-01, wpisy nr 1-20, zamknięte podpisem 1842-01-01. NIE MA Mateusza
+  Trzybińskiego/Sinczyka. Dorośli mężczyźni: Joannes Kubath? 65 (inquilinus), Andreas Krotofil 34
+  (inquilinus), Antonius Groczyk 70. Wniosek: Mateusz nie zmarł w Bardzie w 1840 ani w 1841 r.
+- Do sprawdzenia: 4/30 (1842), potem serie zgonów 1842-1844 (seria 3, sygnatury 53/4931/0/3/…), 4/40
+  (1845), 4/27 (1839, mało prawdopodobne, Apolonia ur. 1840 z ojcem Mateuszem). Zgonów Mateusza
+  dotąd nie znaleziono.
 
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
