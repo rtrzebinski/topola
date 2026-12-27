@@ -131,6 +131,15 @@ Poznań Project (małżeństwa 1800-1899), krok 18 (2026-12-27)
 - Poznań Project: oryginał aktu Śrem 31/1834 jest w Archiwum Archidiecezjalnym w Poznaniu (ul. ks.
   Ignacego Posadzego 2, 61-108 Poznań, www.aap.poznan.pl); brak skanu online przez Poznań Project.
 
+szukajwarchiwach, krok 20 (2026-12-27): Śrem, akta parafii rzymskokatolickiej
+- AP Poznań ma dla Śremu tylko zespół 53/3526/0 (urodzenia 1811-1817, małżeństwa 1814-1815, zgony
+  1808-1810). Księgi z 1834 r. (ślub Michała Senczyka 31/1834) są tylko w Archiwum Archidiecezjalnym
+  w Poznaniu, zespół 509/305/0 (małżeństwa 1606-1687, 1738-1785, 1795-1811, 1841-1919; urodzenia
+  1677-1915; zgony 1738-1795, 1828-1841, 1847-1918). Nie ma więc skanów w AP Poznań; w wynikach
+  nie ma też informacji o skanach online dla 509/305/0.
+- Wniosek: akt Michała (Śrem 1834) oraz akt Mateusza (Zaniemyśl 71/1805) da się zdobyć przez pismo do
+  Archiwum Archidiecezjalnego w Poznaniu (ul. ks. Ignacego Posadzego 2) lub FamilySearch.
+
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
   indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
