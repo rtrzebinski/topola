@@ -20,6 +20,10 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 - OCR dokumentów z `doc/` i odczyt ich treści (polski, niemiecki, rosyjski, łacina kościelna).
 - Aktualizacja `Untitled_1.ged` na podstawie odczytanych dokumentów.
 - Szukanie przodków i dokumentów, które ich dotyczą; sugerowanie dalszych kroków poszukiwań.
+- Preferowana kolejność poszukiwań: najpierw wyszukiwarki indeksowe (Geneteka, indeks PSNC/Poznań Project,
+  szukajwarchiwach.gov.pl, FamilySearch), a dopiero po znalezieniu numeru/sygnatury aktu sięgamy do skanów. Nie
+  przeglądamy skanów ksiąg ręcznie „na ślepo”. Użytkownik sam wpisuje zapytania w wyszukiwarkach, więc podawaj mu
+  stronę i dokładne dane do wpisania.
 
 ## Zasady dotyczące `Untitled_1.ged`
 - Wpisujemy **wyłącznie twarde dane oparte na dokumentach**. Żadnych niepotwierdzonych hipotez, domysłów ani
