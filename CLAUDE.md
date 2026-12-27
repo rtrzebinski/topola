@@ -1,0 +1,29 @@
+# Genealogia rodziny Trzebińskich
+
+## Cel projektu
+Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert Trzebiński** (`@I0000@` w pliku GEDCOM).
+
+## Struktura
+- `Untitled_1.ged` – baza danych genealogicznych (GEDCOM 5.5.1, eksport z Gramps, UTF-8, język polski).
+- `doc/` – znalezione dokumenty (akty, księgi parafialne, skany itp.), czasem także zrzuty ekranu.
+- Pozostałe pliki (`index.html`, `static/`, `asset-manifest.json`, `readme.MD`) to przeglądarkowy widok drzewa
+  (Topola), nie edytuj ich bez potrzeby.
+
+## Typowe zadania
+- OCR dokumentów z `doc/` i odczyt ich treści (polski, niemiecki, rosyjski, łacina kościelna).
+- Aktualizacja `Untitled_1.ged` na podstawie odczytanych dokumentów.
+- Szukanie przodków i dokumentów, które ich dotyczą; sugerowanie dalszych kroków poszukiwań.
+
+## Zasady dotyczące `Untitled_1.ged`
+- Wpisujemy **wyłącznie twarde dane oparte na dokumentach**. Żadnych niepotwierdzonych hipotez, domysłów ani
+  „prawdopodobnych” powiązań.
+- Każdy wpis powinien wskazywać dokument źródłowy (rekord `SOUR` / cytowanie z odwołaniem do pliku w `doc/`).
+- Hipotezy, niepewne odczyty i sugestie podawaj w rozmowie, nie w pliku GEDCOM.
+- Przy niepewnym odczycie OCR (nazwiska, daty) zaznacz to i zapytaj, zanim cokolwiek zapiszesz.
+- Zachowuj poprawność GEDCOM 5.5.1 (spójne linki FAMC/FAMS, unikalne ID, brak duplikatów osób).
+
+## Git
+- Możesz robić `git commit` i `git push`.
+- **Przed każdą zmianą** (edycja pliku, commit, push) skonsultuj się ze mną i opisz dokładnie, co zmienisz
+  (które rekordy, jakie pola, z jakiego dokumentu).
+- Nie wprowadzaj zmian bez mojej akceptacji.
