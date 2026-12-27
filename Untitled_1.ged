@@ -2703,11 +2703,13 @@
 2 DATE 4 NOV 2023
 3 TIME 13:41:47
 0 @I0189@ INDI
-1 NAME Jadwiga /Domżał/
+1 NAME Jadwiga /Dopieralenka/
 2 TYPE birth
 2 GIVN Jadwiga
-2 SURN Domżał
+2 SURN Dopieralenka
+2 SOUR @S0039@
 1 SEX F
+1 NOTE @N0022@
 1 DEAT
 2 DATE AFT 19 FEB 1860
 2 SOUR @S0039@
@@ -4153,11 +4155,13 @@
 2 DATE 22 DEC 2025
 3 TIME 09:10:03
 0 @I0313@ INDI
-1 NAME Franciszka /Trzcińska/
+1 NAME Franciszka /Zielińska/
 2 TYPE birth
 2 GIVN Franciszka
-2 SURN Trzcińska
+2 SURN Zielińska
+2 SOUR @S0046@
 1 SEX F
+1 NOTE @N0021@
 1 RESI
 2 DATE 27 OCT 1884
 2 PLAC Wewierz
@@ -5714,9 +5718,9 @@
 1 CONT W Twoim drzewie jej ojciec to Ignacy Matusiak. Żeby program połączył ic
 1 CONC h jako rodzinę, ona też musi mieć nazwisko rodowe Matusiak.
 1 CONT 
-1 CONT Nazwisko Matulska (z aktu ślubu 1860) dodaj w zakładce "Names" (Nazwy) j
-1 CONC ako "Also Known As" (Znana również jako) lub w notatce. To częsta wariac
-1 CONC ja, ale Matusiak jest formą podstawową pasującą do ojca.
+1 CONT Nazwisko w akcie ślubu 1860 jest zapisane jako "Matusiak" ("Konstancyą Matusiak"),
+1 CONC  a w akcie ślubu syna z 1884 r. jako "z Matusiaków". Wariant "Matulska" nie występuje
+1 CONC  w skanie aktu z 1860 r.; Matusiak jest formą podstawową pasującą do ojca.
 0 @N0008@ NOTE Dlaczego?W akcie urodzenia Stanisława z 7 kwietnia 1861 roku ksiąd
 1 CONC z zapisał wyraźnie: "lat Dwadzieścia szesc mającej".Matematyka: $186
 1 CONC 1 - 26 = 1835$.Różnica 4 lat to bardzo dużo w poszukiwaniach! Szukając r
@@ -5735,7 +5739,8 @@
 1 CONC  parobek w Bowyczynach; syn nieżyjącego Mateusza i żyjącej Franciszki.
 1 CONT Panna Młoda: Konstancja Matusiak, panna, lat 25, urodzona w Bowyczynach,
 1 CONC  przy matce zostająca; córka nieżyjącego Ignacego Matusiaka i żyjącej
-1 CONC  Jadwigi z domu Domżał/Dorożała.
+1 CONC  Jadwigi z domu Dopieralenka (zapis w akcie: „Dopieralenki", forma mianownika
+1 CONC  niepewna; wcześniej podawano Domżał/Dorożała).
 1 CONT Świadkowie: Józef Braciszewski (parobek, lat 30) i Szczepan Kulas/Skulas
 1 CONC  (włodarz, lat 50).
 1 CONT Zapowiedzi: 15, 22 i 29 stycznia 1860 r.
@@ -5968,7 +5973,8 @@
 0 @N0019@ NOTE Szczegóły ślubu Mateusza Sinczyka alias Trzybińskiego i Franciszki Natkowskiej (1834)
 1 CONT Ślub odbył się 5 października 1834 r. w kościele parafialnym we Wrześni (akt nr 28),
 1 CONC  udzielił ks. J. Śmietowski.
-1 CONT Pan młody: Matheus Sinczyk alias Trzybiński, kawaler (iuvenis), komornik (inquilinus)
+1 CONT Pan młody: Matheus Sinczyk alias Trzybiński, kawaler (iuvenis), mediastinus (dosł. sługa,
+1 CONC  pachołek; zapewne robotnik najemny; w akcie chrztu syna: inquilinus, czyli komornik)
 1 CONC  z Chociczy, lat 29, wyznania katolickiego.
 1 CONT Panna młoda: Francisca Natkowska, panna (virgo) z Chociczki, lat 25, wyznania katolickiego.
 1 CONT Oboje stanu wiejskiego (ambo status ruralis).
@@ -5989,4 +5995,10 @@
 1 CONT Świadkowie: Józef Zieliński i Andrzej Oliński/Ożyński (drugie nazwisko niepewne),
 1 CONC  pełnoletni służący z Wewierza.
 1 CONT Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej. Akt odczytano obecnym niepiśmiennym.
+0 @N0021@ NOTE Nazwisko panieńskie Franciszki: Zielińska (akt 1884); wcześniej w tym rekordzie: Trzcińska.
+1 CONT Akt ślubu córki Antoniny (1884) zapisuje "z Zielińskich". Wariant Trzcińska pochodził z wcześniejszego
+1 CONC  wpisu bez wskazanego źródła [?].
+0 @N0022@ NOTE Nazwisko panieńskie Jadwigi: Dopieralenka (akt 1860, zapis "Dopieralenki"); wcześniej: Domżał.
+1 CONT Akt ślubu córki Konstancji (1860) zapisuje "Jadwigi Dopieralenki"; forma mianownika niepewna [?].
+1 CONT Wariant Domżał (także Dorożała) pochodził z wcześniejszego wpisu bez wskazanego źródła [?].
 0 TRLR

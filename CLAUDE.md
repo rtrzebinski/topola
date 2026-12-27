@@ -22,8 +22,10 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 - Wpisujemy **wyłącznie twarde dane oparte na dokumentach**. Żadnych niepotwierdzonych hipotez, domysłów ani
   „prawdopodobnych” powiązań.
 - Każdy wpis powinien wskazywać dokument źródłowy (rekord `SOUR` / cytowanie z odwołaniem do pliku w `doc/`).
-- Hipotezy, niepewne odczyty i sugestie podawaj w rozmowie, nie w pliku GEDCOM.
-- Przy niepewnym odczycie OCR (nazwiska, daty) zaznacz to i zapytaj, zanim cokolwiek zapiszesz.
+- Hipotezy i sugestie podawaj w rozmowie, nie w pliku GEDCOM.
+- Przy niepewnym odczycie OCR (nazwiska, daty) nie pomijaj danych: wpisz formę z dokumentu jako podstawową, a
+  wcześniejszy lub alternatywny wariant opisz w notatce z oznaczeniem niepewności (np. `[?]`), nie jako `aka`.
+  Niczego nie usuwaj bez śladu.
 - Zachowuj poprawność GEDCOM 5.5.1 (spójne linki FAMC/FAMS, unikalne ID, brak duplikatów osób).
 
 ## Sposób pracy
