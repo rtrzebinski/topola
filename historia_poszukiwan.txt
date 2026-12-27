@@ -148,6 +148,15 @@ Geneteka, krok 22 (2026-12-27): zgony, wielkopolskie, bez parafii, 1805-1900, ni
 - Wniosek: nic nowego dla rodziny Mateusza. Rodzina Sęczyk/Senczyk z Mosiny (pow. poznański) to
   osobna grupa; związek z Mateuszem niepotwierdzony.
 
+FamilySearch, krok 23 (2026-12-27): Mateusz Senczyk, ur. 1805, Zaniemyśl, wyszukiwanie przybliżone
+- 565 wyników, w większości szum (nazwiska typu Cwancyk, Szymczyczak, inne regiony). Nasz Mateusz
+  Senczyk 1805 Zaniemyśl nie występuje w indeksie FamilySearch.
+- Jedyny związany wpis: „Mathiae Senczyk”, ojciec, żona Mariannae Janicka, dziecko Joannes Senczyk
+  (kolekcja Germany, Prussia, Posen, Catholic and Lutheran Church Records 1430-1998); to inna rodzina
+  niż Piotr i Brygida (prawdopodobnie ten sam Jan Senczyk ur. 1783 Zaniemyśl z Geneteki – niepewne).
+- Wniosek: wyszukiwanie było zbyt szerokie; do powtórzenia dokładnie (nazwisko Senczyk, bez imienia,
+  miejsce Zaniemyśl/Śrem).
+
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
   indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
