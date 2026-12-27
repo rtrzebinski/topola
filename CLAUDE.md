@@ -6,10 +6,12 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 ## Struktura
 - `Untitled_1.ged` – baza danych genealogicznych (GEDCOM 5.5.1, eksport z Gramps, UTF-8, język polski).
 - `doc/` – znalezione dokumenty (akty, księgi parafialne, skany itp.), czasem także zrzuty ekranu.
-- `doc/analiza_dokumentow.txt` – czytelne dla człowieka podsumowanie odczytu (OCR) dokumentów, tworzone obok bazy
-  `Untitled_1.ged`. Przy OCR nowych dokumentów lub poprawianiu istniejących odczytów **zawsze aktualizuj ten plik**
-  (zwykły tekst, punkty oznaczaj myślnikiem `-`, nie kropkami `•`, linie zawijaj na 100 znakach). Przy terminach
-  łacińskich (np. *iuvenis*, *mediastinus*) zawsze podawaj w nawiasie znaczenie po polsku.
+- `doc/<nazwa_skanu>.txt` – analiza (OCR i odczyt) każdego dokumentu w osobnym pliku tekstowym o takiej samej nazwie
+  jak skan, np. `1834_10_05_trzybinski_mateusz_akt_malzenstwa_28.jpg` i `1834_10_05_trzybinski_mateusz_akt_malzenstwa_28.txt`
+  (także dla zrzutów ekranu, np. `..._indeks_psnc.png` i `..._indeks_psnc.txt`). Przy OCR nowych dokumentów lub
+  poprawianiu odczytów **zawsze twórz/aktualizuj odpowiedni plik** (zwykły tekst, punkty oznaczaj myślnikiem `-`, nie
+  kropkami `•`, linie zawijaj na 100 znakach; pierwsza linia: data, miejsce, typ i numer aktu, druga: „dotyczy: ...”).
+  Przy terminach łacińskich (np. *iuvenis*, *mediastinus*) zawsze podawaj w nawiasie znaczenie po polsku.
 - Nazewnictwo skanów w `doc/`: `YYYY_MM_DD_nazwisko_imie_typ_numer.jpg` (data jak w akcie), bez polskich znaków.
   Typy dokumentów (jednolicie w nazwach plików, analizie, tytułach `SOUR` i notatkach): `akt_urodzenia` (także gdy
   odnotowuje chrzest), `akt_malzenstwa`, `akt_zgonu`. W tekście: „akt urodzenia”, „akt małżeństwa”, „akt zgonu”.
@@ -43,7 +45,7 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 - W polu `DATE` w GEDCOM zawsze data w kalendarzu gregoriańskim (domyślny w GEDCOM), żeby sortowanie i wiek były
   spójne. Jeśli akt podaje datę juliańską (np. akty rosyjskojęzyczne po 1868 r.), przeliczamy ją (+12 dni w XIX w.),
   a oryginalny zapis z aktu opisujemy w notatce (np. „15/27 października 1884”).
-- W `doc/analiza_dokumentow.txt` zawsze podawaj obie daty (jak w akcie oraz gregoriańską), format `YYYY-MM-DD`,
+- W plikach analizy w `doc/` zawsze podawaj obie daty (jak w akcie oraz gregoriańską), format `YYYY-MM-DD`,
   np. `1884-10-15 / 1884-10-27`. Gdy akt ma tylko datę gregoriańską, podaj jedną.
 
 ## Sposób pracy
@@ -59,11 +61,11 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   odpowiedź wpiszę sam.
 
 ## Git
-- Zmiany w plikach innych niż `Untitled_1.ged` (np. `CLAUDE.md`, `historia_poszukiwan.txt`, `doc/analiza_dokumentow.txt`)
+- Zmiany w plikach innych niż `Untitled_1.ged` (np. `CLAUDE.md`, `historia_poszukiwan.txt`, pliki analizy w `doc/`)
   commituj i wypychaj (`git push`) samodzielnie, bez pytania, po każdej zakończonej zmianie.
 - Zmiany w `Untitled_1.ged`: **przed edycją** skonsultuj się ze mną i opisz dokładnie, co zmienisz (które rekordy,
-  jakie pola, z jakiego dokumentu). Po edycji **nie commituj i nie pushuj** tego pliku: sprawdzę zmiany i
-  zacommituję sam. Przy commitowaniu innych plików nie dodawaj `Untitled_1.ged` do commita.
-- Po każdej edycji `Untitled_1.ged` zaproponuj w odpowiedzi gotową, krótką (jednolinijkową) wiadomość commita po
+  jakie pola, z jakiego dokumentu). Po edycji pokaż podsumowanie zmian i **zawsze poproś o moje potwierdzenie**;
+  dopiero po nim sam zacommituj i wypchnij (`git push`) ten plik. Bez potwierdzenia nie commituj.
+- Po każdej edycji `Untitled_1.ged` podaj w odpowiedzi gotową, krótką (jednolinijkową) wiadomość commita po
   polsku, opisującą zmianę (np. „Mateusz Trzybiński: zgon 1843 (akt zgonu Bardo), dodana córka Jadwiga”).
 - Nie wprowadzaj zmian w `Untitled_1.ged` bez mojej akceptacji.
