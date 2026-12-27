@@ -186,6 +186,12 @@ FamilySearch, kroki 26-32 (2026-12-27): dostęp do skanów ograniczony
 - Wniosek: księgi Zaniemyśla i Śremu na FamilySearch dostępne tylko w Centrum FamilySearch/
   bibliotece partnerskiej. Do sprawdzenia: wyszukiwarka Full Text (krok 33).
 
+FamilySearch, kroki 33-34 (2026-12-27): wyszukiwarka Full Text
+- „Senczyk Zaniemyśl”: brak wyników. „Senczyk” (63) i „Sinczyk” (11): wyłącznie dokumenty z USA
+  (Pensylwania, Nowy Jork, Chicago, listy pasażerów, naturalizacje). Nic z Wielkopolski.
+- Wniosek: FamilySearch (rekordy, Full Text, katalog) nie daje drogi do rodziców Mateusza bez
+  wizyty w Centrum FamilySearch / bibliotece partnerskiej.
+
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
   indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
