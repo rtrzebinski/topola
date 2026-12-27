@@ -2322,6 +2322,11 @@
 2 PLAC Rdutów
 2 NOTE @N0003@
 1 OCCU służący
+2 SOUR @S0046@
+1 RESI
+2 DATE 27 OCT 1884
+2 PLAC Kaleń
+2 SOUR @S0046@
 1 FAMC @F0114@
 2 PEDI birth
 1 FAMS @F0055@
@@ -2345,7 +2350,18 @@
 2 NOTE @N0018@
 1 DEAT
 2 DATE AFT 27 OCT 1884
+2 SOUR @S0046@
 1 OCCU parobek (1860), służący (1884)
+2 SOUR @S0039@
+2 SOUR @S0046@
+1 RESI
+2 DATE 19 FEB 1860
+2 PLAC Bowyczyny
+2 SOUR @S0039@
+1 RESI
+2 DATE 27 OCT 1884
+2 PLAC Kaleń
+2 SOUR @S0046@
 1 FAMC @F0112@
 2 PEDI birth
 1 FAMS @F0114@
@@ -3499,6 +3515,14 @@
 2 PLAC Bowyczyny
 2 SOUR @S0039@
 2 NOTE @N0008@
+1 RESI
+2 DATE 19 FEB 1860
+2 PLAC Bowyczyny
+2 SOUR @S0039@
+1 RESI
+2 DATE 27 OCT 1884
+2 PLAC Kaleń
+2 SOUR @S0046@
 1 FAMC @F0107@
 2 PEDI birth
 1 FAMS @F0114@
@@ -3518,6 +3542,10 @@
 3 NOTE @N0012@
 1 DEAT
 2 DATE 21 NOV 1936
+1 RESI
+2 DATE 27 OCT 1884
+2 PLAC Wewierz
+2 SOUR @S0046@
 1 FAMC @F0116@
 2 PEDI birth
 1 FAMS @F0055@
@@ -4113,6 +4141,13 @@
 2 GIVN Mateusz
 2 SURN Kowalczyk
 1 SEX M
+1 OCCU służący
+2 DATE 27 OCT 1884
+2 SOUR @S0046@
+1 RESI
+2 DATE 27 OCT 1884
+2 PLAC Wewierz
+2 SOUR @S0046@
 1 FAMS @F0116@
 1 CHAN
 2 DATE 22 DEC 2025
@@ -4123,6 +4158,10 @@
 2 GIVN Franciszka
 2 SURN Trzcińska
 1 SEX F
+1 RESI
+2 DATE 27 OCT 1884
+2 PLAC Wewierz
+2 SOUR @S0046@
 1 FAMS @F0116@
 1 CHAN
 2 DATE 22 DEC 2025
@@ -5000,7 +5039,9 @@
 2 DATE 27 OCT 1884
 2 PLAC Dzierżbice
 3 NOTE @N0012@
+2 SOUR @S0046@
 2 NOTE @N0015@
+2 NOTE @N0020@
 1 CHIL @I0005@
 1 CHIL @I0161@
 1 CHIL @I0162@
@@ -5697,6 +5738,9 @@
 1 CONC  Jadwigi z domu Domżał/Dorożała.
 1 CONT Świadkowie: Józef Braciszewski (parobek, lat 30) i Szczepan Kulas/Skulas
 1 CONC  (włodarz, lat 50).
+1 CONT Zapowiedzi: 15, 22 i 29 stycznia 1860 r.
+1 CONT Zgodę na ślub wyrazili: za Pana Młodego Józef Braciszewski, za Pannę Młodą jej matka.
+1 CONT Ślubu udzielił ks. Michał Jabłoński, proboszcz parafii Rdutów.
 0 @N0015@ NOTE Notatka genealogiczna: Podwójne datowanie w akcie ślubu z 1884 r.
 1 CONT Temat: Wyjaśnienie zapisu daty "piętnastego / dwudziestego siódmego Paźd
 1 CONC ziernika" w akcie ślubu Stanisława Trzybińskiego i Antoniny Kowalczyk.
@@ -5930,4 +5974,19 @@
 1 CONT Oboje stanu wiejskiego (ambo status ruralis).
 1 CONT Zapowiedzi: 17., 18. i 19. niedziela po Zesłaniu Ducha Świętego.
 1 CONT Świadkowie: Wojciech Gąsiorek (Adalb. Gąsiorek) i Piotr Pięt... [?].
+0 @S0046@ SOUR
+1 TITL Akt małżeństwa nr 14, parafia Dzierżbice, 15/27.10.1884 r. (Archiwum Państwowe w Poznaniu, s. 49)
+0 @N0020@ NOTE Szczegóły ślubu Stanisława Trzybińskiego i Antoniny Kowalczyk (1884)
+1 CONT Ślub odbył się 15/27 października 1884 r. (podwójne datowanie, zob. notatka o datach)
+1 CONC  we wsi Dzierżbice (akt nr 14), o godzinie 9:00.
+1 CONT Ślubu udzielił i akt podpisał ks. Antoni Gończarowski, administrator parafii Dzierżbice.
+1 CONT Pan Młody: Stanisław Trzybiński (w zapisie łacińskim: Przybiński), kawaler, lat 23,
+1 CONC  służący zamieszkały w Kaleniu, urodzony w Bowyczynach (parafia Rdutów); syn służącego
+1 CONC  Marcina i Konstancji z Matusiaków, mieszkających w Kaleniu.
+1 CONT Panna Młoda: Antonina Kowalczyk, panna, lat 20, urodzona w Dzierżbicach, zamieszkała
+1 CONC  przy rodzicach w Wewierzu; córka służącego Mateusza Kowalczyka i Franciszki z Zielińskich.
+1 CONT Zapowiedzi: 30 września/12 października, 7/19 października i 14/26 października 1884 r.
+1 CONT Świadkowie: Józef Zieliński i Andrzej Oliński/Ożyński (drugie nazwisko niepewne),
+1 CONC  pełnoletni służący z Wewierza.
+1 CONT Nowożeńcy oświadczyli, że nie zawarli umowy przedślubnej. Akt odczytano obecnym niepiśmiennym.
 0 TRLR

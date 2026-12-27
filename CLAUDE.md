@@ -30,6 +30,10 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 - Jeden wątek naraz: w danym momencie jedno polecenie albo jedno pytanie. Gdy tematów jest więcej, pokaż je jako
   listę numerowaną, ale odpowiedzi oczekuj tylko na jeden z nich.
 - Pytania zawsze numeruj.
+- Numeracja ma być jednoznaczna: każda pozycja do omówienia (wątek, propozycja zmiany, niezgodność) dostaje
+  własny, unikalny numer w całej odpowiedzi (1, 2, 3, ... ciągiem). Nie zaczynaj numeracji od nowa w kolejnych
+  grupach i nie używaj powtarzających się numerów (np. kilku „1"), żebym mógł odnieść się do każdej pozycji
+  osobno. Grupy możesz oznaczać nagłówkami bez numerów.
 - Lista wątków jest dynamiczna: zakończone wątki usuwaj z listy, nowe dopisuj w trakcie pracy.
 - Listę wątków i pytania wypisuj zwykłym tekstem na ekranie. Nie używaj interaktywnych menu wyboru (formularzy);
   odpowiedź wpiszę sam.
