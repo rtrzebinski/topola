@@ -253,3 +253,7 @@ Sesja 2026-12-27 (c.d. 2) - odpisy skrócone, rodzina Łagutin / Noskiewicz (zdj
     [?] (GED: ur. 1913), małżonka Florentyna z d. Jaworska (zgodne).
   - Stanisław Noskiewicz: miejsce urodzenia „Polka Raciąż [?]" (GED bez miejsca).
   - Florentyna Jaworska: matka Marianna z d. Orzewska [?] (GED: Marianna bez nazwiska rodowego).
+- Decyzja: w GED wprowadzono źródła/skany/notatki dla 9 odpisów, miejsce urodzenia Eugeniusza Łagutina
+  zmieniono Swadzim -> Konin (wg odpisu), dopisano miejsce urodzenia Stanisława Noskiewicza (Polka
+  Raciąż [?]). Rodzice Florentyny (Marianna Olszewska) i Piotra (Marianna Kucel) już były w GED i
+  pokrywają się z odczytem (Orzewska [?], Żuchel [?]). Jadwiga/Józefa Klara: GED bez zmian.
