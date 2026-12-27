@@ -79,9 +79,17 @@ Skany: Archiwum Państwowe w Poznaniu, zespół 53/4931/0 (Bardo, pow. wrzesińs
   Trzybińskiego/Sinczyka. Dorośli mężczyźni: Nicolaus Sorgyński? 40, Antonius Gławski 36, Gregorius
   Kaczmarek 40, Andreas Stanki? 60, Stanislaus Stachowiak 87, Vincentius Exsler 19, Valentinus
   Ratajczak 18. Wniosek: Mateusz nie zmarł w Bardzie w latach 1840-1842.
-- Do sprawdzenia: zgony 1843 i 1844 (zespół 53/4931/0, serie 1-3; sygnatury jak „Duplicat zmarłych”,
-  trzeba je znaleźć na stronach 2-5 listy jednostek), 4/40 (1845), 4/27 (1839, mało prawdopodobne,
-  Apolonia ur. 1840 z ojcem Mateuszem). Zgonów Mateusza dotąd nie znaleziono.
+- Przejrzane (skany z Pulpitu użytkownika, nie zapisane w doc/): 3/36 (1843, „[Zgony]”, 2 strony):
+  zgony 1843-08-07 do 1843-12-23, wpisy nr 1-8, podpis 1844-01-01. NIE MA Mateusza
+  Trzybińskiego/Sinczyka. Mężczyźni: Franciscus Ryński? 44 (kucharz), Josephus Śniadecki? 24. Zgony
+  od stycznia do lipca 1843 prawdopodobnie w 3/33 (nie oglądane).
+- Struktura zespołu 53/4931/0 (lista jednostek, strona 3): seria 3 = zgony: 3/4 (1820), 3/23 (1837),
+  3/26 (1838), 3/33 (1842-1843 „Duplikat Pogrzebów”, 6 skanów), 3/36 (1843, 4 skany), 3/39 (1844
+  „Wyciąg Zmarłych”, 6 skanów), 3/43 (1846), 3/46 (1847), 3/49 (1848), 3/52 (1849), 3/55 (1850),
+  3/58 (1851), 3/61 (1852), 3/64 (1853), 3/68 (1856), 3/71 (1857), 3/74 (1858), 3/77 (1859), 3/80
+  (1860), 3/83 (1861). Seria 1 = urodzenia, seria 4 = księgi łączne.
+- Do sprawdzenia: 3/33 (styczeń-lipiec 1843), 3/39 (1844), potem 4/40 (1845), 3/43 (1846) i dalej do
+  1859, 4/27 (1839, mało prawdopodobne). Zgonów Mateusza dotąd nie znaleziono.
 
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
