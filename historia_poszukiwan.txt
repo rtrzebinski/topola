@@ -211,3 +211,17 @@ Inne uwagi
 - Archiwum Archidiecezjalne w Gnieźnie: księgi urodzeń Barda (np. Apolonia 1840) są w indeksie
   Geneteki, ale skanów na szukajwarchiwach nie ma (brak informacji, czy są).
 - Poznań Project (poznan-project.psnc.pl, małżeństwa) i FamilySearch: jeszcze nie przeszukane.
+
+WĄTEK: Weryfikacja dokumentów względem GED (rozbieżności wykryte przy odczycie aktów)
+
+Sesja 2026-12-27
+- Akt urodzenia Stanisława Trzybińskiego nr 31 (Rdutów 1861): GED miał urodzenie 1861-05-03 i chrzest
+  1861-05-08 (bez źródła), a notatka N0008 mówiła o akcie z 7 kwietnia 1861. Poprawione na podstawie aktu
+  (urodzenie 1861-04-11, chrzest 1861-04-18).
+- Akt zgonu Jana Staniszewskiego nr 25 (1912): GED miał zgon 1912-08-24 i urodzenie 1855-02-11 (bez
+  źródła); akt podaje zgon 1912-08-21, pogrzeb 1912-08-26 i urodzenie 1855-02-09 (dzień mógłby być też
+  8). Poprawione w GED. Pozostałe dane (rodzice Tomasz i Zofia Daraż, żona Anna Żurawska, ślub 1880,
+  wiek 57) zgodne.
+- Akt urodzenia Karola Staniszewskiego nr 72 (1904): zgodny z GED (urodzenie 20 października 1904,
+  Drohobyczka; zgon 1992-04-29 z późniejszej adnotacji w akcie). Miesiąc urodzenia wnioskowany z
+  kolejności wpisów, data chrztu nieczytelna; GED zostawiony bez zmian.
