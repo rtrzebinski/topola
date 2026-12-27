@@ -87,6 +87,19 @@ Skany: Archiwum Państwowe w Poznaniu, zespół 53/4931/0 (Bardo, pow. wrzesińs
   obrazy): zgony 1844-01-11 do 1844-12-24, wpisy nr 1-27, podpis 1845-01-01. NIE MA Mateusza
   Trzybińskiego/Sinczyka. Wniosek: Mateusz nie zmarł w Bardzie w latach 1840-1844 (poza lukami
   styczeń-lipiec 1843 w 3/33). Hipoteza zgonu 1840-1844 w Bardzie wygląda coraz słabiej.
+- **ZNALEZIONO ZGON MATEUSZA** (skany z Pulpitu użytkownika, nie zapisane w doc/; jednostka 3/33,
+  „Duplikat Pogrzebów” 1842-1843, 3 obrazy): wpis nr 16 w 1843: zgon 1843-01-26, miejsce
+  Grzemisławie (Grzymysławice). „Mathaeus Trybinski”, wiek 40 lat, „inquilinus uxoratus”
+  (komornik, żonaty), choroba „paralisis” (paraliż). Zgłosiła „a Francisca uxore defuncti” (żona
+  zmarłego, Franciszka). Adnotacja: „Reliquit Martinum, Hedvigem, Apoloniam liberos minorennes,
+  fortunam nullam” (zostawił Marcina, Jadwigę i Apolonię, dzieci małoletnie, majątku brak). Rodzice
+  w akcie nie podani (kolumny rodziców przekreślone). Zgadza się: żona Franciszka, dzieci Marcin
+  i Apolonia (+ Jadwiga, której nie ma w GED), Grzymysławice. Wiek 40 (przy ur. ok. 1805 byłoby
+  ok. 38) – rozbieżność do zapamiętania. Wniosek: akt zgonu NIE zawiera rodziców, więc nie
+  przybliża do ustalenia przodków; potwierdza tylko datę zgonu. Wiktoria Trzybińska ur. 1844-12-11
+  (matka Franciszka, ojciec „-”) urodziła się już po śmierci Mateusza.
+  Pozostałe obrazy z tej jednostki: wpisy 1843-03-05 do 1843-06-28 (nr 25-36, podpis 1843-07-21) i
+  1842-07-05 do 1842-12-19 (nr 1-11) – bez Mateusza.
 - Struktura zespołu 53/4931/0 (lista jednostek, strona 3): seria 3 = zgony: 3/4 (1820), 3/23 (1837),
   3/26 (1838), 3/33 (1842-1843 „Duplikat Pogrzebów”, 6 skanów), 3/36 (1843, 4 skany), 3/39 (1844
   „Wyciąg Zmarłych”, 6 skanów), 3/43 (1846), 3/46 (1847), 3/49 (1848), 3/52 (1849), 3/55 (1850),
