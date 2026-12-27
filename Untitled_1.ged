@@ -3,7 +3,7 @@
 2 VERS 6.0.8
 2 NAME Gramps
 1 DATE 27 DEC 2026
-2 TIME 00:35:00
+2 TIME 01:15:00
 1 SUBM @SUBM@
 1 FILE /Users/robert/projects/topola/Untitled_1.ged
 1 COPR Copyright (c) 2026 .
@@ -2338,6 +2338,11 @@
 2 DATE 31 OCT 1834
 2 PLAC Bardo, pow. wrzesiński
 2 SOUR @S0040@
+1 BAPM
+2 DATE 9 NOV 1834
+2 PLAC Bardo, pow. wrzesiński
+2 SOUR @S0040@
+2 NOTE @N0018@
 1 DEAT
 2 DATE AFT 27 OCT 1884
 1 OCCU parobek (1860), służący (1884)
@@ -2346,7 +2351,7 @@
 1 FAMS @F0114@
 1 CHAN
 2 DATE 27 DEC 2026
-3 TIME 00:35:00
+3 TIME 01:15:00
 0 @I0161@ INDI
 1 NAME Maria /Trzebińska/
 2 TYPE birth
@@ -5752,12 +5757,14 @@
 1 DEAT
 2 DATE BEF 19 FEB 1860
 2 SOUR @S0039@
+1 OCCU komornik (1834)
+2 SOUR @S0040@
 1 FAMS @F0112@
 1 SOUR @S0039@
 1 SOUR @S0040@
 1 CHAN
 2 DATE 27 DEC 2026
-3 TIME 00:35:00
+3 TIME 01:15:00
 0 @I0418@ INDI
 1 NAME Franciszka /Nadkowska/
 2 TYPE birth
@@ -5843,10 +5850,10 @@
 2 DATE 27 DEC 2026
 3 TIME 00:35:00
 0 @S0040@ SOUR
-1 TITL Indeks urodzeń Geneteka, parafia Bardo (pow. wrzesiński), 1834 r., akt nr 34 (Archiwum Archidiecezjalne w Gnieźnie)
+1 TITL Akt urodzenia i chrztu nr 34, parafia Bardo (pow. wrzesiński), 1834 r. (Archiwum Państwowe w Poznaniu, zespół 53/4931/0, sygn. 53/4931/0/4/18)
 1 CHAN
 2 DATE 27 DEC 2026
-3 TIME 00:35:00
+3 TIME 01:15:00
 0 @S0041@ SOUR
 1 TITL Indeks urodzeń Geneteka, parafia Bardo (pow. wrzesiński), 1840 r., akt nr 7 (Archiwum Archidiecezjalne w Gnieźnie)
 1 CHAN
@@ -5867,4 +5874,10 @@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 00:35:00
+0 @N0018@ NOTE Chrzest: 9 listopada 1834 r. w parafii Bardo (akt nr 34), chrzcił ks.
+1 CONC  Erazm Gayler. Urodzony 31 października 1834 r. wieczorem (Vesp.).
+1 CONT Ojciec: Mateusz Trzybiński, komornik wiejski (Ruralis Inquilinus).
+1 CONT Matka: Franciszka Nadkowska.
+1 CONT Chrzestni: Antoni (komornik wiejski) i Tekla (ze dworu w Chociczy),
+1 CONC  oboje ze wsi Chocicza.
 0 TRLR
