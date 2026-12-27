@@ -64,4 +64,6 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 - Zmiany w `Untitled_1.ged`: **przed edycją** skonsultuj się ze mną i opisz dokładnie, co zmienisz (które rekordy,
   jakie pola, z jakiego dokumentu). Po edycji **nie commituj i nie pushuj** tego pliku: sprawdzę zmiany i
   zacommituję sam. Przy commitowaniu innych plików nie dodawaj `Untitled_1.ged` do commita.
+- Po każdej edycji `Untitled_1.ged` zaproponuj w odpowiedzi gotową, krótką (jednolinijkową) wiadomość commita po
+  polsku, opisującą zmianę (np. „Mateusz Trzybiński: zgon 1843 (akt zgonu Bardo), dodana córka Jadwiga”).
 - Nie wprowadzaj zmian w `Untitled_1.ged` bez mojej akceptacji.
