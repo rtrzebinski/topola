@@ -160,6 +160,9 @@
 2 NOTE @N0031@
 1 DEAT
 2 DATE 29 APR 1992
+2 PLAC Drohobyczka
+2 SOUR @S0060@
+2 NOTE @N0045@
 1 FAMC @F0010@
 2 PEDI birth
 1 FAMS @F0004@
@@ -179,6 +182,9 @@
 2 NOTE @N0032@
 1 DEAT
 2 DATE 10 JUL 1989
+2 PLAC Drohobyczka
+2 SOUR @S0061@
+2 NOTE @N0046@
 1 FAMC @F0053@
 2 PEDI birth
 1 FAMS @F0004@
@@ -6210,7 +6216,7 @@
 1 TITL Odpis skrócony aktu zgonu, USC Szczecin, 1998 r., akt nr 1618/98
 1 OBJE @M0013@
 0 @M0013@ OBJE
-1 FILE doc/1998_05_15_lagutin_florentyna_akt_zgonu_1618.jpg
+1 FILE doc/1998_05_15_jaworska_florentyna_akt_zgonu_1618.jpg
 2 FORM jpeg
 2 TITL Odpis skrócony aktu zgonu nr 1618/98, 1998 r., USC Szczecin
 0 @N0034@ NOTE Szczegóły odpisu skróconego aktu zgonu Florentyny Łagutin (1998)
@@ -6243,7 +6249,7 @@
 1 TITL Odpis skrócony aktu zgonu, USC Szczecin, 1991 r., akt nr 2768/91
 1 OBJE @M0016@
 0 @M0016@ OBJE
-1 FILE doc/1991_08_01_puchalska_jadwiga_akt_zgonu_2768.jpg
+1 FILE doc/1991_08_01_lagutin_jadwiga_akt_zgonu_2768.jpg
 2 FORM jpeg
 2 TITL Odpis skrócony aktu zgonu nr 2768/91, 1991 r., USC Szczecin
 0 @N0037@ NOTE Szczegóły odpisu skróconego aktu zgonu Jadwigi Puchalskiej z d. Łagutin (1991)
@@ -6307,4 +6313,26 @@
 0 @N0044@ NOTE Miejsce urodzenia Eugeniusza Łagutina
 1 CONT Odpis zgonu nr 27/85 podaje miejsce urodzenia Konin. Wcześniej w bazie: Swadzim [?] (Swadzim to
 1 CONT miejsce zamieszkania i zgonu wg odpisu; wcześniejsze źródło wpisu nieznane).
+0 @S0060@ SOUR
+1 TITL Odpis skrócony aktu zgonu, USC Dubiecko, 1992 r., akt nr 32/92
+1 OBJE @M0022@
+0 @M0022@ OBJE
+1 FILE doc/1992_04_29_staniszewski_karol_akt_zgonu_32.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu zgonu nr 32/92, 1992 r., USC Dubiecko
+0 @N0045@ NOTE Szczegóły odpisu skróconego aktu zgonu Karola Staniszewskiego (1992)
+1 CONT Akt nr 32/92, USC Dubiecko, odpis wydany 1992-04-30. Zmarł 29 kwietnia 1992, miejsce zgonu: Drohobyczka [?],
+1 CONT wdowiec. Urodzony 20 października 1904 w Drohobyczce, zamieszkały Drohobyczka 332. Małżonka: Agnieszka
+1 CONT Staniszewska z d. Mendycka. Rodzice: Jan Staniszewski i Anna z d. Żurawska.
+0 @S0061@ SOUR
+1 TITL Odpis skrócony aktu zgonu, USC Dubiecko, 1989 r., akt nr 60/1989
+1 OBJE @M0023@
+0 @M0023@ OBJE
+1 FILE doc/1989_07_10_mendycka_agnieszka_akt_zgonu_60.jpg
+2 FORM jpeg
+2 TITL Odpis skrócony aktu zgonu nr 60/1989, 1989 r., USC Dubiecko
+0 @N0046@ NOTE Szczegóły odpisu skróconego aktu zgonu Agnieszki Staniszewskiej z d. Mendycka (1989)
+1 CONT Akt nr 60/1989, USC Dubiecko, odpis wydany 1989-07-13. Zmarła 10 lipca 1989 w Drohobyczce, zamężna.
+1 CONT Urodzona 15 sierpnia 1909 (w odpisie miejsce: Drohobyczka; w akcie urodzenia: Huta), zamieszkała
+1 CONT Drohobyczka 332. Małżonek: Karol Staniszewski. Rodzice: Karol Mendycki i Anna z d. Żurawska.
 0 TRLR
