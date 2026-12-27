@@ -10,6 +10,9 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   `Untitled_1.ged`. Przy OCR nowych dokumentów lub poprawianiu istniejących odczytów **zawsze aktualizuj ten plik**
   (zwykły tekst, punkty oznaczaj myślnikiem `-`, nie kropkami `•`, linie zawijaj na 100 znakach). Przy terminach
   łacińskich (np. *iuvenis*, *mediastinus*) zawsze podawaj w nawiasie znaczenie po polsku.
+- Nazewnictwo skanów w `doc/`: `YYYY_MM_DD_nazwisko_imie_typ_numer.jpg` (data jak w akcie), bez polskich znaków.
+  Typy dokumentów (jednolicie w nazwach plików, analizie, tytułach `SOUR` i notatkach): `akt_urodzenia` (także gdy
+  odnotowuje chrzest), `akt_malzenstwa`, `akt_zgonu`. W tekście: „akt urodzenia”, „akt małżeństwa”, „akt zgonu”.
 - Pozostałe pliki (`index.html`, `static/`, `asset-manifest.json`, `readme.MD`) to przeglądarkowy widok drzewa
   (Topola), nie edytuj ich bez potrzeby.
 
