@@ -468,8 +468,12 @@
 2 DATE 7 MAR 2023
 3 TIME 15:26:04
 0 @I0024@ INDI
-1 NAME Barbara /Polakiewicz/
+1 NAME Barbara /Łagutin/
 2 TYPE birth
+2 GIVN Barbara
+2 SURN Łagutin
+1 NAME Barbara /Polakiewicz/
+2 TYPE married
 2 GIVN Barbara
 2 SURN Polakiewicz
 1 SEX F
@@ -480,6 +484,7 @@
 1 FAMC @F0009@
 2 PEDI birth
 1 FAMS @F0011@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Polakiewicz); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 7 MAR 2023
 3 TIME 14:34:22
@@ -533,8 +538,12 @@
 2 DATE 4 MAR 2023
 3 TIME 18:14:45
 0 @I0028@ INDI
-1 NAME Elżbieta /Jaroszewicz/
+1 NAME Elżbieta /Polakiewicz/
 2 TYPE birth
+2 GIVN Elżbieta
+2 SURN Polakiewicz
+1 NAME Elżbieta /Jaroszewicz/
+2 TYPE married
 2 GIVN Elżbieta
 2 SURN Jaroszewicz
 1 SEX F
@@ -547,6 +556,7 @@
 1 FAMC @F0011@
 2 PEDI birth
 1 FAMS @F0012@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Jaroszewicz); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 7 MAR 2023
 3 TIME 14:36:42
@@ -608,8 +618,11 @@
 2 DATE 7 MAR 2023
 3 TIME 14:54:18
 0 @I0033@ INDI
-1 NAME Celina /Noga/
+1 NAME Celina //
 2 TYPE birth
+2 GIVN Celina
+1 NAME Celina /Noga/
+2 TYPE married
 2 GIVN Celina
 2 SURN Noga
 1 SEX F
@@ -617,6 +630,7 @@
 2 DATE 5 JUL 1963
 2 PLAC Dynów
 1 FAMS @F0046@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Noga); rodowe nieznane.
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 20:24:02
@@ -679,14 +693,19 @@
 2 DATE 31 OCT 2023
 3 TIME 12:02:47
 0 @I0038@ INDI
-1 NAME Maria (Mary) /Żurawska/
+1 NAME Maria (Mary) /Staniszewska/
 2 TYPE birth
+2 GIVN Maria (Mary)
+2 SURN Staniszewska
+1 NAME Maria (Mary) /Żurawska/
+2 TYPE married
 2 GIVN Maria (Mary)
 2 SURN Żurawska
 1 SEX F
 1 FAMC @F0010@
 2 PEDI birth
 1 FAMS @F0084@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Żurawska); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 14:19:53
@@ -773,8 +792,12 @@
 2 DATE 7 MAR 2023
 3 TIME 17:07:40
 0 @I0044@ INDI
-1 NAME Weronika /Sulak/
+1 NAME Weronika /Staniszewska/
 2 TYPE birth
+2 GIVN Weronika
+2 SURN Staniszewska
+1 NAME Weronika /Sulak/
+2 TYPE married
 2 GIVN Weronika
 2 SURN Sulak
 1 SEX F
@@ -784,12 +807,17 @@
 2 PEDI birth
 1 FAMS @F0030@
 1 FAMS @F0098@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Sulak); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 19 NOV 2023
 3 TIME 12:33:54
 0 @I0045@ INDI
-1 NAME Kazimiera /Noga/
+1 NAME Kazimiera /Staniszewska/
 2 TYPE birth
+2 GIVN Kazimiera
+2 SURN Staniszewska
+1 NAME Kazimiera /Noga/
+2 TYPE married
 2 GIVN Kazimiera
 2 SURN Noga
 1 SEX F
@@ -799,6 +827,7 @@
 1 FAMC @F0004@
 2 PEDI birth
 1 FAMS @F0015@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Noga); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 12:56:59
@@ -849,8 +878,12 @@
 2 DATE 11 MAR 2023
 3 TIME 09:24:32
 0 @I0049@ INDI
-1 NAME Franciszka /Murawska/
+1 NAME Franciszka /Staniszewska/
 2 TYPE birth
+2 GIVN Franciszka
+2 SURN Staniszewska
+1 NAME Franciszka /Murawska/
+2 TYPE married
 2 GIVN Franciszka
 2 SURN Murawska
 1 SEX F
@@ -860,6 +893,7 @@
 1 FAMC @F0004@
 2 PEDI birth
 1 FAMS @F0018@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Murawska); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 7 MAR 2023
 3 TIME 15:30:14
@@ -877,8 +911,12 @@
 2 DATE 4 NOV 2023
 3 TIME 20:29:31
 0 @I0051@ INDI
-1 NAME Elżbieta /Biernacka/
+1 NAME Elżbieta /Noga/
 2 TYPE birth
+2 GIVN Elżbieta
+2 SURN Noga
+1 NAME Elżbieta /Biernacka/
+2 TYPE married
 2 GIVN Elżbieta
 2 SURN Biernacka
 1 SEX F
@@ -887,6 +925,7 @@
 1 FAMC @F0015@
 2 PEDI birth
 1 FAMS @F0016@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Biernacka); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 12 NOV 2023
 3 TIME 09:33:10
@@ -903,8 +942,12 @@
 2 DATE 12 NOV 2023
 3 TIME 09:33:23
 0 @I0053@ INDI
-1 NAME Małgorzata /Rusinowicz/
+1 NAME Małgorzata /Biernacka/
 2 TYPE birth
+2 GIVN Małgorzata
+2 SURN Biernacka
+1 NAME Małgorzata /Rusinowicz/
+2 TYPE married
 2 GIVN Małgorzata
 2 SURN Rusinowicz
 1 SEX F
@@ -914,6 +957,7 @@
 1 FAMC @F0016@
 2 PEDI birth
 1 FAMS @F0020@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Rusinowicz); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 8 MAR 2023
 3 TIME 07:40:55
@@ -968,14 +1012,18 @@
 2 DATE 8 MAR 2023
 3 TIME 19:44:28
 0 @I0058@ INDI
-1 NAME Violetta /Trzebińska/
+1 NAME Violetta //
 2 TYPE birth
+2 GIVN Violetta
+1 NAME Violetta /Trzebińska/
+2 TYPE married
 2 GIVN Violetta
 2 SURN Trzebińska
 1 SEX F
 1 BIRT
 2 DATE 22 OCT 1952
 1 FAMS @F0017@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 CHAN
 2 DATE 6 MAR 2023
 3 TIME 17:57:33
@@ -995,8 +1043,11 @@
 2 DATE 8 MAR 2023
 3 TIME 19:50:44
 0 @I0060@ INDI
-1 NAME Anna /Jaroszewicz/
+1 NAME Anna //
 2 TYPE birth
+2 GIVN Anna
+1 NAME Anna /Jaroszewicz/
+2 TYPE married
 2 GIVN Anna
 2 SURN Jaroszewicz
 1 SEX F
@@ -1004,6 +1055,7 @@
 2 DATE 10 SEP 1980
 2 PLAC Kamień Pomorski
 1 FAMS @F0040@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Jaroszewicz); rodowe nieznane.
 1 CHAN
 2 DATE 7 MAR 2023
 3 TIME 14:47:19
@@ -1038,8 +1090,12 @@
 2 DATE 8 MAR 2023
 3 TIME 07:24:50
 0 @I0063@ INDI
-1 NAME Anna /Kurek/
+1 NAME Anna /Noga/
 2 TYPE birth
+2 GIVN Anna
+2 SURN Noga
+1 NAME Anna /Kurek/
+2 TYPE married
 2 GIVN Anna
 2 SURN Kurek
 1 SEX F
@@ -1052,18 +1108,24 @@
 1 FAMC @F0015@
 2 PEDI birth
 1 FAMS @F0048@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Kurek); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 10 MAR 2023
 3 TIME 16:43:11
 0 @I0064@ INDI
-1 NAME Joanna /Jarzębska/
+1 NAME Joanna /Noga/
 2 TYPE birth
+2 GIVN Joanna
+2 SURN Noga
+1 NAME Joanna /Jarzębska/
+2 TYPE married
 2 GIVN Joanna
 2 SURN Jarzębska
 1 SEX F
 1 FAMC @F0015@
 2 PEDI birth
 1 FAMS @F0050@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Jarzębska); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 8 MAR 2023
 3 TIME 07:29:27
@@ -1124,8 +1186,12 @@
 2 DATE 7 MAR 2023
 3 TIME 14:52:02
 0 @I0069@ INDI
-1 NAME Marta /Miszczak/
+1 NAME Marta /Jaroszewicz/
 2 TYPE birth
+2 GIVN Marta
+2 SURN Jaroszewicz
+1 NAME Marta /Miszczak/
+2 TYPE married
 2 GIVN Marta
 2 SURN Miszczak
 1 SEX F
@@ -1135,6 +1201,7 @@
 1 FAMC @F0012@
 2 PEDI birth
 1 FAMS @F0043@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Miszczak); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 7 MAR 2023
 3 TIME 14:55:23
@@ -1155,8 +1222,12 @@
 2 DATE 5 MAR 2023
 3 TIME 13:39:28
 0 @I0071@ INDI
-1 NAME Marzena /Murawska-Midowicz/
+1 NAME Marzena /Murawska/
 2 TYPE birth
+2 GIVN Marzena
+2 SURN Murawska
+1 NAME Marzena /Murawska-Midowicz/
+2 TYPE married
 2 GIVN Marzena
 2 SURN Murawska-Midowicz
 1 SEX F
@@ -1166,6 +1237,7 @@
 1 FAMC @F0018@
 2 PEDI birth
 1 FAMS @F0019@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Murawska-Midowicz); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 6 MAR 2023
 3 TIME 05:20:30
@@ -1224,8 +1296,11 @@
 2 DATE 8 MAR 2023
 3 TIME 07:42:30
 0 @I0076@ INDI
-1 NAME Monika /Trzebińska/
+1 NAME Monika //
 2 TYPE birth
+2 GIVN Monika
+1 NAME Monika /Trzebińska/
+2 TYPE married
 2 GIVN Monika
 2 SURN Trzebińska
 1 SEX F
@@ -1233,6 +1308,7 @@
 2 DATE 18 MAY 1983
 2 PLAC Włocławek
 1 FAMS @F0021@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 CHAN
 2 DATE 6 MAR 2023
 3 TIME 17:29:16
@@ -1294,18 +1370,26 @@
 2 DATE 6 MAR 2023
 3 TIME 05:20:03
 0 @I0081@ INDI
-1 NAME Danuta /Noga/
+1 NAME Danuta //
 2 TYPE birth
+2 GIVN Danuta
+1 NAME Danuta /Noga/
+2 TYPE married
 2 GIVN Danuta
 2 SURN Noga
 1 SEX F
 1 FAMS @F0022@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Noga); rodowe nieznane.
 1 CHAN
 2 DATE 5 MAR 2023
 3 TIME 11:05:56
 0 @I0082@ INDI
-1 NAME Wiktoria /Madsen/
+1 NAME Wiktoria /Staniszewska/
 2 TYPE birth
+2 GIVN Wiktoria
+2 SURN Staniszewska
+1 NAME Wiktoria /Madsen/
+2 TYPE married
 2 GIVN Wiktoria
 2 SURN Madsen
 1 SEX F
@@ -1316,6 +1400,7 @@
 1 FAMC @F0010@
 2 PEDI birth
 1 FAMS @F0083@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Madsen); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 14:26:48
@@ -1333,8 +1418,11 @@
 2 DATE 12 OCT 2024
 3 TIME 13:27:21
 0 @I0084@ INDI
-1 NAME Agata /Staniszewska/
+1 NAME Agata //
 2 TYPE birth
+2 GIVN Agata
+1 NAME Agata /Staniszewska/
+2 TYPE married
 2 GIVN Agata
 2 SURN Staniszewska
 1 SEX F
@@ -1347,15 +1435,19 @@
 4 LATI N42.69262
 4 LONG W71.349711
 1 FAMS @F0024@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Staniszewska); rodowe nieznane.
 1 CHAN
 2 DATE 31 OCT 2023
 3 TIME 12:39:37
 0 @I0085@ INDI
-1 NAME Zofia /Stefańczak/
+1 NAME Zofia /Staniszewska/
 2 TYPE birth
 2 GIVN Zofia
+2 SURN Staniszewska
+1 NAME Zofia /Stefańczak/
+2 TYPE married
+2 GIVN Zofia
 2 SURN Stefańczak
-2 NICK Sophie
 1 SEX F
 1 BIRT
 2 DATE 15 MAR 1920
@@ -1368,6 +1460,7 @@
 1 FAMC @F0024@
 2 PEDI birth
 1 FAMS @F0025@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Stefańczak); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 31 OCT 2023
 3 TIME 12:19:44
@@ -1415,18 +1508,26 @@
 2 DATE 30 OCT 2023
 3 TIME 10:50:20
 0 @I0089@ INDI
-1 NAME Diane /Stefańczak/
+1 NAME Diane //
 2 TYPE birth
+2 GIVN Diane
+1 NAME Diane /Stefańczak/
+2 TYPE married
 2 GIVN Diane
 2 SURN Stefańczak
 1 SEX F
 1 FAMS @F0026@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Stefańczak); rodowe nieznane.
 1 CHAN
 2 DATE 5 MAR 2023
 3 TIME 12:21:54
 0 @I0090@ INDI
-1 NAME Kerry /Schofield/
+1 NAME Kerry /Stefańczak/
 2 TYPE birth
+2 GIVN Kerry
+2 SURN Stefańczak
+1 NAME Kerry /Schofield/
+2 TYPE married
 2 GIVN Kerry
 2 SURN Schofield
 1 SEX F
@@ -1436,6 +1537,7 @@
 2 PEDI birth
 1 FAMS @F0082@
 1 WWW https://www.facebook.com/kerrycoldev
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Schofield); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 1 NOV 2023
 3 TIME 08:08:28
@@ -1466,8 +1568,12 @@
 2 DATE 11 MAR 2023
 3 TIME 19:00:16
 0 @I0093@ INDI
-1 NAME Mandy /Hoffman/
+1 NAME Mandy /Stefańczak/
 2 TYPE birth
+2 GIVN Mandy
+2 SURN Stefańczak
+1 NAME Mandy /Hoffman/
+2 TYPE married
 2 GIVN Mandy
 2 SURN Hoffman
 1 SEX F
@@ -1476,12 +1582,17 @@
 1 FAMC @F0027@
 2 PEDI birth
 1 FAMS @F0028@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Hoffman); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 31 OCT 2023
 3 TIME 12:14:49
 0 @I0094@ INDI
-1 NAME Jenny /Capistrano/
+1 NAME Jenny /Stefańczak/
 2 TYPE birth
+2 GIVN Jenny
+2 SURN Stefańczak
+1 NAME Jenny /Capistrano/
+2 TYPE married
 2 GIVN Jenny
 2 SURN Capistrano
 1 SEX F
@@ -1491,6 +1602,7 @@
 2 PEDI birth
 1 FAMS @F0029@
 1 WWW https://www.facebook.com/jenny.capistrano.58
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Capistrano); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 1 NOV 2023
 3 TIME 08:08:09
@@ -1573,8 +1685,12 @@
 2 DATE 30 OCT 2023
 3 TIME 10:48:18
 0 @I0101@ INDI
-1 NAME Marzena /Kmiecik/
+1 NAME Marzena /Czarnik/
 2 TYPE birth
+2 GIVN Marzena
+2 SURN Czarnik
+1 NAME Marzena /Kmiecik/
+2 TYPE married
 2 GIVN Marzena
 2 SURN Kmiecik
 1 SEX F
@@ -1583,6 +1699,7 @@
 1 FAMC @F0030@
 2 PEDI birth
 1 FAMS @F0031@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Kmiecik); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 5 MAR 2023
 3 TIME 14:45:26
@@ -1617,8 +1734,12 @@
 2 DATE 19 NOV 2023
 3 TIME 12:36:23
 0 @I0104@ INDI
-1 NAME Agnieszka /Górka/
+1 NAME Agnieszka /Czarnik/
 2 TYPE birth
+2 GIVN Agnieszka
+2 SURN Czarnik
+1 NAME Agnieszka /Górka/
+2 TYPE married
 2 GIVN Agnieszka
 2 SURN Górka
 1 SEX F
@@ -1629,12 +1750,17 @@
 1 FAMC @F0030@
 2 PEDI birth
 1 FAMS @F0032@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Górka); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 14:36:45
 0 @I0105@ INDI
-1 NAME Anna /Marszałek/
+1 NAME Anna /Górka/
 2 TYPE birth
+2 GIVN Anna
+2 SURN Górka
+1 NAME Anna /Marszałek/
+2 TYPE married
 2 GIVN Anna
 2 SURN Marszałek
 1 SEX F
@@ -1643,6 +1769,7 @@
 1 FAMC @F0032@
 2 PEDI birth
 1 FAMS @F0034@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Marszałek); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 14:37:00
@@ -1731,14 +1858,18 @@
 2 DATE 4 NOV 2023
 3 TIME 14:41:36
 0 @I0112@ INDI
-1 NAME Genowefa /Czarnik/
+1 NAME Genowefa //
 2 TYPE birth
+2 GIVN Genowefa
+1 NAME Genowefa /Czarnik/
+2 TYPE married
 2 GIVN Genowefa
 2 SURN Czarnik
 1 SEX F
 1 BIRT
 2 DATE 5 AUG 1967
 1 FAMS @F0033@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Czarnik); rodowe nieznane.
 1 CHAN
 2 DATE 12 NOV 2023
 3 TIME 09:30:55
@@ -1853,12 +1984,16 @@
 2 DATE 5 MAR 2023
 3 TIME 16:35:28
 0 @I0122@ INDI
-1 NAME Marianna /Noskiewicz/
+1 NAME Marianna //
 2 TYPE birth
+2 GIVN Marianna
+1 NAME Marianna /Noskiewicz/
+2 TYPE married
 2 GIVN Marianna
 2 SURN Noskiewicz
 1 SEX F
 1 FAMS @F0037@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Noskiewicz); rodowe nieznane.
 1 CHAN
 2 DATE 5 MAR 2023
 3 TIME 16:35:28
@@ -1992,8 +2127,12 @@
 2 DATE 4 NOV 2023
 3 TIME 20:27:38
 0 @I0131@ INDI
-1 NAME Magda /Zych/
+1 NAME Magda /Noga/
 2 TYPE birth
+2 GIVN Magda
+2 SURN Noga
+1 NAME Magda /Zych/
+2 TYPE married
 2 GIVN Magda
 2 SURN Zych
 1 SEX F
@@ -2006,6 +2145,7 @@
 1 FAMC @F0046@
 2 PEDI birth
 1 FAMS @F0094@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Zych); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 20:33:20
@@ -2143,12 +2283,16 @@
 2 DATE 8 MAR 2023
 3 TIME 07:43:16
 0 @I0144@ INDI
-1 NAME Katarzyna /Jarzębska/
+1 NAME Katarzyna //
 2 TYPE birth
+2 GIVN Katarzyna
+1 NAME Katarzyna /Jarzębska/
+2 TYPE married
 2 GIVN Katarzyna
 2 SURN Jarzębska
 1 SEX F
 1 FAMS @F0052@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Jarzębska); rodowe nieznane.
 1 CHAN
 2 DATE 8 MAR 2023
 3 TIME 07:31:58
@@ -2517,12 +2661,16 @@
 2 DATE 8 MAR 2023
 3 TIME 19:13:25
 0 @I0168@ INDI
-1 NAME Janina /Trzebińska/
+1 NAME Janina //
 2 TYPE birth
+2 GIVN Janina
+1 NAME Janina /Trzebińska/
+2 TYPE married
 2 GIVN Janina
 2 SURN Trzebińska
 1 SEX F
 1 FAMS @F0059@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 CHAN
 2 DATE 8 MAR 2023
 3 TIME 19:14:21
@@ -2575,8 +2723,11 @@
 2 DATE 4 NOV 2023
 3 TIME 13:34:23
 0 @I0173@ INDI
-1 NAME Violetta /Trzebińska/
+1 NAME Violetta //
 2 TYPE birth
+2 GIVN Violetta
+1 NAME Violetta /Trzebińska/
+2 TYPE married
 2 GIVN Violetta
 2 SURN Trzebińska
 1 SEX F
@@ -2585,6 +2736,7 @@
 1 DEAT
 2 DATE 3 JAN 2022
 1 FAMS @F0061@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 13:40:41
@@ -2622,8 +2774,11 @@
 2 DATE 4 NOV 2023
 3 TIME 13:35:05
 0 @I0177@ INDI
-1 NAME Maryla /Trzebińska/
+1 NAME Maryla //
 2 TYPE birth
+2 GIVN Maryla
+1 NAME Maryla /Trzebińska/
+2 TYPE married
 2 GIVN Maryla
 2 SURN Trzebińska
 1 SEX F
@@ -2632,6 +2787,7 @@
 1 DEAT
 2 DATE 16 OCT 1992
 1 FAMS @F0062@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 17:23:26
@@ -2660,24 +2816,33 @@
 2 DATE 8 MAR 2023
 3 TIME 19:34:20
 0 @I0180@ INDI
-1 NAME Anita /Pińkowska/
+1 NAME Anita /Trzebińska/
 2 TYPE birth
+2 GIVN Anita
+2 SURN Trzebińska
+1 NAME Anita /Pińkowska/
+2 TYPE married
 2 GIVN Anita
 2 SURN Pińkowska
 1 SEX F
 1 FAMC @F0062@
 2 PEDI birth
 1 FAMS @F0065@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Pińkowska); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 8 MAR 2023
 3 TIME 19:35:14
 0 @I0181@ INDI
-1 NAME Barbara /Trzebińska/
+1 NAME Barbara //
 2 TYPE birth
+2 GIVN Barbara
+1 NAME Barbara /Trzebińska/
+2 TYPE married
 2 GIVN Barbara
 2 SURN Trzebińska
 1 SEX F
 1 FAMS @F0063@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 CHAN
 2 DATE 8 MAR 2023
 3 TIME 19:37:15
@@ -2714,14 +2879,19 @@
 2 DATE 8 MAR 2023
 3 TIME 19:56:23
 0 @I0185@ INDI
-1 NAME Edyta /Rogiewicz/
+1 NAME Edyta /Muchowicz/
 2 TYPE birth
+2 GIVN Edyta
+2 SURN Muchowicz
+1 NAME Edyta /Rogiewicz/
+2 TYPE married
 2 GIVN Edyta
 2 SURN Rogiewicz
 1 SEX F
 1 FAMC @F0064@
 2 PEDI birth
 1 FAMS @F0095@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Rogiewicz); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 5 NOV 2023
 3 TIME 08:52:54
@@ -2736,18 +2906,25 @@
 2 DATE 8 MAR 2023
 3 TIME 19:35:14
 0 @I0187@ INDI
-1 NAME Anna /Trzebińska/
+1 NAME Anna //
 2 TYPE birth
+2 GIVN Anna
+1 NAME Anna /Trzebińska/
+2 TYPE married
 2 GIVN Anna
 2 SURN Trzebińska
 1 SEX F
 1 FAMS @F0066@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 CHAN
 2 DATE 8 MAR 2023
 3 TIME 19:42:50
 0 @I0188@ INDI
-1 NAME Stefania /Trzebińska/
+1 NAME Stefania //
 2 TYPE birth
+2 GIVN Stefania
+1 NAME Stefania /Trzebińska/
+2 TYPE married
 2 GIVN Stefania
 2 SURN Trzebińska
 1 SEX F
@@ -2756,6 +2933,7 @@
 1 DEAT
 2 DATE 9 APR 2015
 1 FAMS @F0067@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 13:41:47
@@ -2775,12 +2953,16 @@
 2 DATE 27 DEC 2026
 3 TIME 00:35:00
 0 @I0190@ INDI
-1 NAME Bronisława /Mendycka/
+1 NAME Bronisława //
 2 TYPE birth
+2 GIVN Bronisława
+1 NAME Bronisława /Mendycka/
+2 TYPE married
 2 GIVN Bronisława
 2 SURN Mendycka
 1 SEX F
 1 FAMS @F0060@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Mendycka); rodowe nieznane.
 1 CHAN
 2 DATE 10 MAR 2023
 3 TIME 17:15:47
@@ -2854,12 +3036,16 @@
 2 DATE 10 MAR 2023
 3 TIME 18:14:38
 0 @I0197@ INDI
-1 NAME Zofia /Mendycka/
+1 NAME Zofia //
 2 TYPE birth
+2 GIVN Zofia
+1 NAME Zofia /Mendycka/
+2 TYPE married
 2 GIVN Zofia
 2 SURN Mendycka
 1 SEX F
 1 FAMS @F0068@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Mendycka); rodowe nieznane.
 1 CHAN
 2 DATE 10 MAR 2023
 3 TIME 17:17:38
@@ -2922,12 +3108,16 @@
 2 DATE 10 MAR 2023
 3 TIME 17:18:39
 0 @I0203@ INDI
-1 NAME Zofia /Mendycka/
+1 NAME Zofia //
 2 TYPE birth
+2 GIVN Zofia
+1 NAME Zofia /Mendycka/
+2 TYPE married
 2 GIVN Zofia
 2 SURN Mendycka
 1 SEX F
 1 FAMS @F0069@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Mendycka); rodowe nieznane.
 1 CHAN
 2 DATE 10 MAR 2023
 3 TIME 17:20:25
@@ -2946,14 +3136,19 @@
 2 DATE 10 MAR 2023
 3 TIME 17:50:22
 0 @I0205@ INDI
-1 NAME Sylwia /Szybiak/
+1 NAME Sylwia /Mendycka/
 2 TYPE birth
+2 GIVN Sylwia
+2 SURN Mendycka
+1 NAME Sylwia /Szybiak/
+2 TYPE married
 2 GIVN Sylwia
 2 SURN Szybiak
 1 SEX F
 1 FAMC @F0069@
 2 PEDI birth
 1 FAMS @F0071@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Szybiak); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 10 MAR 2023
 3 TIME 17:35:47
@@ -2973,14 +3168,18 @@
 2 DATE 10 MAR 2023
 3 TIME 17:35:47
 0 @I0207@ INDI
-1 NAME Justyna /Mendycka/
+1 NAME Justyna //
 2 TYPE birth
+2 GIVN Justyna
+1 NAME Justyna /Mendycka/
+2 TYPE married
 2 GIVN Justyna
 2 SURN Mendycka
 1 SEX F
 1 BIRT
 2 DATE 1991
 1 FAMS @F0070@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Mendycka); rodowe nieznane.
 1 CHAN
 2 DATE 10 MAR 2023
 3 TIME 17:27:06
@@ -3070,18 +3269,25 @@
 2 DATE 11 MAR 2023
 3 TIME 09:26:51
 0 @I0215@ INDI
-1 NAME Grażyna /Noga/
+1 NAME Grażyna //
 2 TYPE birth
+2 GIVN Grażyna
+1 NAME Grażyna /Noga/
+2 TYPE married
 2 GIVN Grażyna
 2 SURN Noga
 1 SEX F
 1 FAMS @F0049@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Noga); rodowe nieznane.
 1 CHAN
 2 DATE 10 MAR 2023
 3 TIME 19:42:31
 0 @I0216@ INDI
-1 NAME Janina /Staniszewska/
+1 NAME Janina //
 2 TYPE birth
+2 GIVN Janina
+1 NAME Janina /Staniszewska/
+2 TYPE married
 2 GIVN Janina
 2 SURN Staniszewska
 1 SEX F
@@ -3089,6 +3295,7 @@
 2 DATE 24 AUG 1955
 2 PLAC Cybinka
 1 FAMS @F0073@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Staniszewska); rodowe nieznane.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 11:30:47
@@ -3164,12 +3371,16 @@
 2 DATE 4 NOV 2023
 3 TIME 20:15:53
 0 @I0222@ INDI
-1 NAME Edyta /Murawska/
+1 NAME Edyta //
 2 TYPE birth
+2 GIVN Edyta
+1 NAME Edyta /Murawska/
+2 TYPE married
 2 GIVN Edyta
 2 SURN Murawska
 1 SEX F
 1 FAMS @F0075@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Murawska); rodowe nieznane.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 09:21:49
@@ -3197,14 +3408,18 @@
 2 DATE 11 MAR 2023
 3 TIME 19:24:08
 0 @I0225@ INDI
-1 NAME Helena /Staniszewska/
+1 NAME Helena //
 2 TYPE birth
+2 GIVN Helena
+1 NAME Helena /Staniszewska/
+2 TYPE married
 2 GIVN Helena
 2 SURN Staniszewska
 1 SEX F
 1 BIRT
 2 DATE 2 APR 1945
 1 FAMS @F0072@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Staniszewska); rodowe nieznane.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 09:26:07
@@ -3233,14 +3448,18 @@
 2 DATE 11 MAR 2023
 3 TIME 09:27:35
 0 @I0228@ INDI
-1 NAME Anna /Staniszewska/
+1 NAME Anna //
 2 TYPE birth
+2 GIVN Anna
+1 NAME Anna /Staniszewska/
+2 TYPE married
 2 GIVN Anna
 2 SURN Staniszewska
 1 SEX F
 1 BIRT
 2 DATE 29 JUN 1977
 1 FAMS @F0077@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Staniszewska); rodowe nieznane.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 11:12:45
@@ -3260,8 +3479,12 @@
 2 DATE 4 NOV 2023
 3 TIME 19:50:16
 0 @I0230@ INDI
-1 NAME Paulina /Szatkowska/
+1 NAME Paulina /Staniszewska/
 2 TYPE birth
+2 GIVN Paulina
+2 SURN Staniszewska
+1 NAME Paulina /Szatkowska/
+2 TYPE married
 2 GIVN Paulina
 2 SURN Szatkowska
 1 SEX F
@@ -3271,6 +3494,7 @@
 1 FAMC @F0077@
 2 PEDI birth
 1 FAMS @F0078@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Szatkowska); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 11:06:22
@@ -3316,8 +3540,11 @@
 2 DATE 11 MAR 2023
 3 TIME 11:13:31
 0 @I0234@ INDI
-1 NAME Magdalena /Staniszewska/
+1 NAME Magdalena //
 2 TYPE birth
+2 GIVN Magdalena
+1 NAME Magdalena /Staniszewska/
+2 TYPE married
 2 GIVN Magdalena
 2 SURN Staniszewska
 1 SEX F
@@ -3325,6 +3552,7 @@
 2 DATE 12 DEC 1979
 2 PLAC Gubin
 1 FAMS @F0079@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Staniszewska); rodowe nieznane.
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 20:07:36
@@ -3683,14 +3911,18 @@
 2 DATE 1 NOV 2023
 3 TIME 07:58:37
 0 @I0261@ INDI
-1 NAME Samanta /Schofield/
+1 NAME Samanta //
 2 TYPE birth
+2 GIVN Samanta
+1 NAME Samanta /Schofield/
+2 TYPE married
 2 GIVN Samanta
 2 SURN Schofield
 1 SEX F
 1 BIRT
 2 DATE 30 MAY 2000
 1 FAMS @F0087@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Schofield); rodowe nieznane.
 1 CHAN
 2 DATE 1 NOV 2023
 3 TIME 07:59:01
@@ -3754,13 +3986,17 @@
 2 DATE 30 OCT 2023
 3 TIME 10:48:47
 0 @I0268@ INDI
-1 NAME Pamela /Stefańczak/
+1 NAME Pamela //
 2 TYPE birth
+2 GIVN Pamela
+1 NAME Pamela /Stefańczak/
+2 TYPE married
 2 GIVN Pamela
 2 SURN Stefańczak
 1 SEX F
 1 FAMS @F0090@
 1 WWW https://www.facebook.com/pamela.brostekstefanczak
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Stefańczak); rodowe nieznane.
 1 CHAN
 2 DATE 1 NOV 2023
 3 TIME 08:11:45
@@ -3925,14 +4161,18 @@
 2 DATE 5 NOV 2023
 3 TIME 08:52:54
 0 @I0282@ INDI
-1 NAME Ewelina /Kmiecik/
+1 NAME Ewelina //
 2 TYPE birth
+2 GIVN Ewelina
+1 NAME Ewelina /Kmiecik/
+2 TYPE married
 2 GIVN Ewelina
 2 SURN Kmiecik
 1 SEX F
 1 BIRT
 2 DATE 2 APR 1995
 1 FAMS @F0096@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Kmiecik); rodowe nieznane.
 1 CHAN
 2 DATE 19 NOV 2023
 3 TIME 12:35:06
@@ -3974,14 +4214,19 @@
 2 DATE 19 NOV 2023
 3 TIME 12:33:23
 0 @I0286@ INDI
-1 NAME Teresa /Mocha/
+1 NAME Teresa /Czarnik/
 2 TYPE birth
+2 GIVN Teresa
+2 SURN Czarnik
+1 NAME Teresa /Mocha/
+2 TYPE married
 2 GIVN Teresa
 2 SURN Mocha
 1 SEX F
 1 FAMC @F0099@
 2 PEDI birth
 1 FAMS @F0100@
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Mocha); rodowe wg nazwiska ojca.
 1 CHAN
 2 DATE 2 DEC 2023
 3 TIME 16:32:58

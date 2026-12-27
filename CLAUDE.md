@@ -80,6 +80,8 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 - Zmiany w `Untitled_1.ged`: **przed edycją** skonsultuj się ze mną i opisz dokładnie, co zmienisz (które rekordy,
   jakie pola, z jakiego dokumentu). Po edycji pokaż podsumowanie zmian i **zawsze poproś o moje potwierdzenie**;
   dopiero po nim sam zacommituj i wypchnij (`git push`) ten plik. Bez potwierdzenia nie commituj.
+  Wyjątek: gdy w czacie wprost potwierdzę (np. „tak", „wszystkie") listę zmian w GED, którą wcześniej
+  opisałeś, po edycji możesz od razu zacommitować i wypchnąć bez ponownego pytania.
 - Po każdej edycji `Untitled_1.ged` podaj w odpowiedzi gotową, krótką (jednolinijkową) wiadomość commita po
   polsku, opisującą zmianę (np. „Mateusz Trzybiński: zgon 1843 (akt zgonu Bardo), dodana córka Jadwiga”).
 - Nie wprowadzaj zmian w `Untitled_1.ged` bez mojej akceptacji.
