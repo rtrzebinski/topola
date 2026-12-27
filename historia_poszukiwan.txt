@@ -165,6 +165,16 @@ FamilySearch, krok 24 (2026-12-27): kolejne cztery wyniki (7058, 8811, 2121 traf
 - Wniosek: wyszukiwanie przez przybliżone formularze FamilySearch jest bezużyteczne; indeksów z
   Zaniemyślu/Śremu tą drogą nie znaleziono.
 
+FamilySearch, krok 25 (2026-12-27): katalog – Zaniemyśl, parafia rzymskokatolicka (Santomischel)
+- Pozycja „Księgi metrykalne, 1720-1923” (Parafja Zaniemyśl, Środa), 8 rolek mikrofilmu z AAP Poznań,
+  łacina/niemiecki/polski. Najważniejsza rolka dla rodziny Mateusza: film 1194639, DGS 8024968:
+  „Akta małżeństw 1795-1809, Indeks urodzeń 1804-1809, Akta małżeństw 1761-1797 i 1809-1813, Akta
+  zgonów 1761-1765, Bierzmowania 1806, Akta urodzeń 1806-1813, Akta zgonów 1766-1831, Akta urodzeń
+  1815-1818”. Urodzenia 1795-1804 są na filmie 1194859 (DGS 8024878); rolka 1194641 (DGS 8118489) ma
+  m.in. urodzenia 1799-1804, 1814-1815, 1832 (fragmenty). Księga urodzeń z 1805 r. NIE jest
+  wymieniona wprost – jest tylko „Indeks urodzeń 1804-1809” (może zawierać akt 71/1805).
+- Do sprawdzenia: czy rolka 8024968 ma obrazy online (ikona aparatu) i co zawiera indeks 1804-1809.
+
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
   indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
