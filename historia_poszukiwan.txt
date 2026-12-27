@@ -116,6 +116,19 @@ Geneteka, krok 17 (2026-12-27): urodzenia, wielkopolskie, bez parafii, 1800-1860
 - Wniosek: w indeksie Geneteki nazwisko Senczyk/Sinczyk jest bardzo rzadkie i nie występuje wokół
   Wrześni/Barda; nic nie potwierdza ani nie wyklucza kandydata. Nie ma nowych tropów.
 
+Poznań Project (małżeństwa 1800-1899), krok 18 (2026-12-27)
+- Szukano: Sinczyk oraz Senczyk (pan młody, wszystkie parafie). Sinczyk: jedyny wynik dokładny to nasz
+  ślub Września 28/1834 (Matthias Sinczyk alias Trzybiński, 29 l., x Francisca Natkowska, 25 l.;
+  Poznań Project nie podaje rodziców). Pozostałe to podobne nazwiska bez związku (Synowczyk,
+  Sińczak, Sinczynski Sulmierzyce 1840 i in.).
+- Senczyk, wyniki dokładne (obie wpisy bez rodziców w indeksie): Michael Senczyk, 30 l., wdowiec,
+  Śrem, wpis 31/1834, żona Marianna Woźniak (38 l., wdowa); Casimirus Senczyk, 30 l., wdowiec,
+  Mosina, wpis 13/1857, żona Marianna Szabelska (32 l.). Pozostałe (Senczuk/Senczak Świnice
+  Warckie, Senik Baranów itd.) to inne nazwiska/regiony.
+- Trop (HIPOTEZA, nie do GED): Michael Senczyk (ur. ok. 1804, Śrem 1834) może być bratem Mateusza
+  (ur. 1805 Zaniemyśl; Zaniemyśl leży w pow. śremskim). Casimirus Senczyk (ur. ok. 1827, Mosina 1857)
+  mógłby być z następnego pokolenia. Brak dowodu; sprawdzić rodziców Michała w akcie ślubu.
+
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
   indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
