@@ -482,11 +482,18 @@
 2 SURN Staniszewski
 1 SEX M
 1 BIRT
-2 DATE 11 FEB 1855
+2 DATE 9 FEB 1855
 2 PLAC Huta
+2 SOUR @S0049@
+2 NOTE @N0028@
 1 DEAT
-2 DATE 24 AUG 1912
+2 DATE 21 AUG 1912
 2 PLAC Drohobyczka
+2 SOUR @S0049@
+2 NOTE @N0028@
+1 BURI
+2 DATE 26 AUG 1912
+2 SOUR @S0049@
 1 FAMC @F0054@
 2 PEDI birth
 1 FAMS @F0010@
@@ -6062,4 +6069,12 @@
 1 CONC  małżeństwa Marcina, źródło S0039) - data ta pozostaje prawdziwa, ale została zastąpiona dokładną.
 0 @N0027@ NOTE Jadwiga Trzybińska: wymieniona wyłącznie w akcie zgonu ojca (1843) jako dziecko małoletnie.
 1 CONT Nazwisko przyjęte po ojcu; brak daty i miejsca urodzenia oraz dalszych losów.
+0 @S0049@ SOUR
+1 TITL Akt zgonu nr 25, 21.08.1912 r. (Jan Staniszewski; Archiwum Państwowe w Przemyślu, doc/1912_08_21_staniszewski_jan_akt_zgonu_25.jpg)
+0 @N0028@ NOTE Szczegóły aktu zgonu Jana Staniszewskiego (1912)
+1 CONT Akt nr 25, księga zgonów 1912, strona 148. Zmarł 21 sierpnia 1912, pogrzeb 26 sierpnia 1912.
+1 CONT Numer domu 18 (osada "Huta" [?]), katolik, wiek 57 lat. Mąż Anny z Józefa Żurawskiego, syn
+1 CONC  Tomasza Staniszewskiego i Zofii z Jana Daraż. Data urodzenia w akcie: 9/2 1855 (cyfra dnia
+1 CONC  mogłaby być 8) [?]; ślub: 1880. Przyczyna zgonu: odczyt niepewny (apoplexia?) [?].
+1 CONT Wcześniej w rekordzie (bez źródła): urodzenie 11 lutego 1855, zgon 24 sierpnia 1912.
 0 TRLR
