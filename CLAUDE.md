@@ -15,6 +15,8 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   Pliki analizy opisują wyłącznie treść dokumentu, bez odniesień do `Untitled_1.ged`; rozbieżności z bazą GED
   zapisuj w `historia_poszukiwan.txt`.
 - Nazewnictwo skanów w `doc/`: `YYYY_MM_DD_nazwisko_imie_typ_numer.jpg` (data jak w akcie), bez polskich znaków.
+  Nazwisko w nazwie pliku to zawsze nazwisko rodowe (panieńskie) osoby, której dotyczy akt, także dla zamężnych
+  kobiet (np. `mendycka_agnieszka`, nie `staniszewska_agnieszka`).
   Typy dokumentów (jednolicie w nazwach plików, analizie, tytułach `SOUR` i notatkach): `akt_urodzenia` (także gdy
   odnotowuje chrzest), `akt_malzenstwa`, `akt_zgonu`. W tekście: „akt urodzenia”, „akt małżeństwa”, „akt zgonu”.
 - Pozostałe pliki (`index.html`, `static/`, `asset-manifest.json`, `readme.MD`) to przeglądarkowy widok drzewa
