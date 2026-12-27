@@ -943,6 +943,9 @@
 2 PEDI birth
 1 FAMS @F0017@
 1 FAMS @F0085@
+1 ASSO @I0004@
+2 RELA Świadek na ślubie kościelnym (1957)
+2 SOUR @S0062@
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 16:56:09
@@ -1937,6 +1940,9 @@
 1 FAMC @F0038@
 2 PEDI birth
 1 FAMS @F0059@
+1 ASSO @I0004@
+2 RELA Świadek na ślubie kościelnym (1957)
+2 SOUR @S0062@
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 13:46:04
@@ -4657,6 +4663,12 @@
 2 TYPE Cywilny
 2 DATE 5 MAR 1958
 2 PLAC Wełtyń
+1 MARR
+2 TYPE Kościelny
+2 DATE 27 OCT 1957
+2 PLAC Drohobyczka
+2 SOUR @S0062@
+2 NOTE @N0047@
 1 CHIL @I0002@
 1 CHIL @I0010@
 1 CHIL @I0011@
@@ -6335,4 +6347,18 @@
 1 CONT Akt nr 60/1989, USC Dubiecko, odpis wydany 1989-07-13. Zmarła 10 lipca 1989 w Drohobyczce, zamężna.
 1 CONT Urodzona 15 sierpnia 1909 (w odpisie miejsce: Drohobyczka; w akcie urodzenia: Huta), zamieszkała
 1 CONT Drohobyczka 332. Małżonek: Karol Staniszewski. Rodzice: Karol Mendycki i Anna z d. Żurawska.
+0 @S0062@ SOUR
+1 TITL Świadectwo ślubu, parafia Drohobyczka, 1957 r., księga zaślubionych nr 15, odpis z 2007 r.
+1 OBJE @M0024@
+0 @M0024@ OBJE
+1 FILE doc/1957_10_27_trzebinski_wladyslaw_akt_malzenstwa_15.jpg
+2 FORM jpeg
+2 TITL Świadectwo ślubu nr 15, 1957 r., parafia Drohobyczka
+0 @N0047@ NOTE Szczegóły świadectwa ślubu Władysława Trzebińskiego i Bernadety Staniszewskiej (1957)
+1 CONT Parafia rzymskokatolicka p.w. M.B. Szkaplerznej w Drohobyczce, księga zaślubionych 1957 nr 15, odpis
+1 CONT wydany 24 września 2007. Ślub kościelny 27 października 1957 w Drohobyczce. Narzeczony: Władysław
+1 CONT Trzebiński, ur. 4 czerwca 1937 we Włocławku, zamieszkały Wysoka, parafia Gryfino. Narzeczona:
+1 CONT Bernardetta [pisownia z aktu] Staniszewska, ur. 30 stycznia 1937 w Drohobyczce (miesiąc [?]),
+1 CONT zamieszkała Wysoka, parafia Gryfino. Świadkowie: Czesław Trzebiński (@I0127@) i Stefan Trzebiński
+1 CONT (@I0055@); tożsamość świadków wskazana przez właściciela bazy.
 0 TRLR
