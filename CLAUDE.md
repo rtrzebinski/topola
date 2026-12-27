@@ -22,6 +22,14 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 - Przy niepewnym odczycie OCR (nazwiska, daty) zaznacz to i zapytaj, zanim cokolwiek zapiszesz.
 - Zachowuj poprawność GEDCOM 5.5.1 (spójne linki FAMC/FAMS, unikalne ID, brak duplikatów osób).
 
+## Sposób pracy
+- Jeden wątek naraz: w danym momencie jedno polecenie albo jedno pytanie. Gdy tematów jest więcej, pokaż je jako
+  listę numerowaną, ale odpowiedzi oczekuj tylko na jeden z nich.
+- Pytania zawsze numeruj.
+- Lista wątków jest dynamiczna: zakończone wątki usuwaj z listy, nowe dopisuj w trakcie pracy.
+- Listę wątków i pytania wypisuj zwykłym tekstem na ekranie. Nie używaj interaktywnych menu wyboru (formularzy);
+  odpowiedź wpiszę sam.
+
 ## Git
 - Możesz robić `git commit` i `git push`.
 - **Przed każdą zmianą** (edycja pliku, commit, push) skonsultuj się ze mną i opisz dokładnie, co zmienisz
