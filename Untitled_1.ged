@@ -176,6 +176,7 @@
 2 DATE 15 AUG 1909
 2 PLAC Huta
 2 SOUR @S0020@
+2 NOTE @N0032@
 1 DEAT
 2 DATE 10 JUL 1989
 1 FAMC @F0053@
@@ -4448,6 +4449,10 @@
 2 DATE 4 APR 1887
 2 PLAC Huta
 2 SOUR @S0035@
+2 NOTE @N0033@
+1 BURI
+2 DATE 5 APR 1887
+2 SOUR @S0035@
 1 OCCU rolnik
 1 FAMS @F0200@
 1 CHAN
@@ -5626,6 +5631,7 @@
 3 TIME 00:00:00
 0 @S0020@ SOUR
 1 TITL Akt urodzenia, parafia Dubiecko, 1909 r., akt nr 59
+1 OBJE @M0011@
 1 CHAN
 2 DATE 4 OCT 2026
 3 TIME 11:17:07
@@ -5702,6 +5708,7 @@
 3 TIME 11:17:07
 0 @S0035@ SOUR
 1 TITL Akt zgonu, parafia Dubiecko, 1887 r., akt nr 15 (dom nr 15)
+1 OBJE @M0012@
 1 CHAN
 2 DATE 4 OCT 2026
 3 TIME 11:17:07
@@ -6157,4 +6164,23 @@
 1 CONT Ojciec: Jan Staniszewski, syn Tomasza i Zofii z Darażów. Matka: Anna Żurawska, córka Józefa i Katarzyny
 1 CONT Pichura [?]. Chrzestni: Andrzej Hendel i Maria Moryróg [?].
 1 CONT Późniejsza adnotacja na marginesie: zmarł 29.4.1992 w Drohobyczce, USC Dubiecko 32/92.
+0 @M0011@ OBJE
+1 FILE doc/1909_08_15_mendycka_agnieszka_akt_urodzenia_59.jpg
+2 FORM jpeg
+2 TITL Akt urodzenia nr 59, 1909 r., Archiwum Państwowe w Przemyślu
+0 @M0012@ OBJE
+1 FILE doc/1887_04_04_mendycki_michal_akt_zgonu_15.jpg
+2 FORM jpeg
+2 TITL Akt zgonu nr 15, 1887 r., Archiwum Państwowe w Przemyślu
+0 @N0032@ NOTE Szczegóły aktu urodzenia (z chrztem) Agnieszki Mendyckiej (1909)
+1 CONT Akt nr 59, księga Liber natorum 1909, str. 224-225, Archiwum Państwowe w Przemyślu (nazwa parafii
+1 CONT niewidoczna na skanie). Urodzona i ochrzczona 15 sierpnia 1909, Huta nr 35. Dziecko prawe, katoliczka.
+1 CONT Ojciec: Karol Mendycki, rolnik, syn Michała i Katarzyny Kucel, ur. 16.8.1875 [?], ślub 22.9.1898.
+1 CONT Matka: Anna, córka Marcina Żurawskiego i Katarzyny z Brzezowskich, ur. 31.1.1871 [?].
+1 CONT Chrzestni: Michał Żurawski i Agnieszka Piejło (wdowa).
+1 CONT Adnotacja na marginesie: zmarła 10.07.1989, Drohobyczka, USC Dubiecko 60/89.
+0 @N0033@ NOTE Szczegóły aktu zgonu Michała Mendyckiego (1887)
+1 CONT Akt nr 15, księga zgonów 1887, str. 18-19, Archiwum Państwowe w Przemyślu (nazwa parafii niewidoczna
+1 CONT na skanie). Zmarł 4 kwietnia 1887, pogrzeb 5 kwietnia 1887, Huta nr 15. Wiek 40 lat, rolnik, mąż
+1 CONT Katarzyny Kucel [?], w małżeństwie 14 lat. Kolumna przyczyny zgonu pusta.
 0 TRLR
