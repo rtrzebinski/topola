@@ -8,7 +8,8 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
 - `doc/` – znalezione dokumenty (akty, księgi parafialne, skany itp.), czasem także zrzuty ekranu.
 - `doc/analiza_dokumentow.txt` – czytelne dla człowieka podsumowanie odczytu (OCR) dokumentów, tworzone obok bazy
   `Untitled_1.ged`. Przy OCR nowych dokumentów lub poprawianiu istniejących odczytów **zawsze aktualizuj ten plik**
-  (zwykły tekst, punkty oznaczaj myślnikiem `-`, nie kropkami `•`).
+  (zwykły tekst, punkty oznaczaj myślnikiem `-`, nie kropkami `•`, linie zawijaj na 120 znakach). Przy terminach
+  łacińskich (np. *iuvenis*, *mediastinus*) zawsze podawaj w nawiasie znaczenie po polsku.
 - Pozostałe pliki (`index.html`, `static/`, `asset-manifest.json`, `readme.MD`) to przeglądarkowy widok drzewa
   (Topola), nie edytuj ich bez potrzeby.
 

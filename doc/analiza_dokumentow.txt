@@ -2,8 +2,9 @@
 dotyczy: Mateusz Sinczyk alias Trzybiński i Franciszka Nathkowska (rodzice Marcina)
 
 - Ślub 5 X 1834 we Wrześni, udzielał ks. J. Śmietowski.
-- Pan młody: Matheus Sinczyk alias Trzybiński, iuvenis, mediastinus z Chociczy, 29 lat. Panna młoda: Francisca
-  Nathkowska, virgo z Chociczki, 25 lat. Oboje katolicy.
+- Pan młody: Matheus Sinczyk alias (inaczej) Trzybiński, iuvenis (kawaler), mediastinus (dosł. sługa/pachołek, tu
+  najpewniej robotnik najemny) z Chociczy, 29 lat. Panna młoda: Francisca Nathkowska, virgo (panna) z Chociczki, 25 lat.
+  Oboje katolicy.
 - Zapowiedzi: 17, 18 i 19 niedziela po Zesłaniu Ducha Świętego. Świadkowie: Adalb. Gąsiorek i Petr. Pieręta/Kierata
   (drugie nazwisko niepewne).
 - Zrzut ekranu to indeks PSNC tego samego wpisu 28/1834 (zgodność 100%).
@@ -11,10 +12,10 @@ dotyczy: Mateusz Sinczyk alias Trzybiński i Franciszka Nathkowska (rodzice Marc
 9 XI 1834, Bardo, akt chrztu nr 34
 dotyczy: Marcin Trzybiński (dziecko), rodzice Mateusz Trzybiński i Franciszka Nadkowska
 
-- Marcin urodził się 31 X 1834 wieczorem (Vesp.) w Bardzie. Chrzest 9 XI 1834 (miesiąc zapisany skrótem „9bris", czyli
-  listopad).
-- Ojciec: Mateusz Trzybiński, Ruralis Inquilinus (komornik wiejski). Matka: Franciszka Nadkowska. Dziecko oznaczone jako
-  prawe.
+- Marcin urodził się 31 X 1834 wieczorem (Vesp. = vespere, wieczorem) w Bardzie. Chrzest 9 XI 1834 (miesiąc zapisany
+  skrótem „9bris", czyli listopad).
+- Ojciec: Mateusz Trzybiński, Ruralis Inquilinus (wiejski komornik, czyli lokator bez własnej ziemi). Matka: Franciszka
+  Nadkowska. Dziecko oznaczone jako prawe.
 - Wpis zawiera adnotację o wsi Chocicza. Chrzcił ks. L. E. Gayler, wpis podpisany 11 I 1835.
 - Imiona rodziców i data chrztu są pewne. Nazwiska chrzestnych (Antoni B…, Tekla) są słabo czytelne.
 
