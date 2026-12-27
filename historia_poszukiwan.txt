@@ -233,3 +233,9 @@ Sesja 2026-12-27 (c.d.)
   Marianki; rodzice Wawrzyniec i Agnieszka Podolska). Adnotacja zgonowa w akcie: Franciszka (po mężu
   Marusiak? [?]) zmarła 10 listopada [?] 1956 [?] we Włocławku, akt zgonu USC Włocławek 624/1956 [?];
   GED ma zgon 1986. Do potwierdzenia (odczyt roku 1956 vs 1986 niepewny).
+- Akt urodzenia Agnieszki Mendyckiej nr 59 (1909): urodzenie 1909-08-15, Huta, zgodne z GED; adnotacja
+  o zgonie 1989-07-10 (USC Dubiecko 60/89) zgodna z GED. Akt podaje daty urodzenia rodziców: ojciec Karol
+  Mendycki „n: 16/8 1875" [?] (GED 1875-08-15), matka Anna Żurawska „n: 31/1 1871" [?] (GED
+  1871-01-21); odczyt dnia niepewny, GED bez zmian. Ślub rodziców 1898-09-22 zgodny.
+- Akt zgonu Michała Mendyckiego nr 15 (1887): zgon 1887-04-04, Huta, wiek 40 lat, żona Katarzyna Kucel,
+  zgodne z GED (zgon 4.04.1887; ur. ok. 1847). Pogrzeb 1887-04-05 (nowa informacja).
