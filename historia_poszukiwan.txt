@@ -192,6 +192,19 @@ FamilySearch, kroki 33-34 (2026-12-27): wyszukiwarka Full Text
 - Wniosek: FamilySearch (rekordy, Full Text, katalog) nie daje drogi do rodziców Mateusza bez
   wizyty w Centrum FamilySearch / bibliotece partnerskiej.
 
+Archiwum Archidiecezjalne w Poznaniu (AAP), krok 35 (2026-12-27): wniosek o akt chrztu
+- AAP nie robi skanów ksiąg metrykalnych, tylko odpisy. Poszukiwanie w zakresie rok przed/rok
+  zapisu/rok po. Procedura: formularz FMR (PDF na aap.poznan.pl/formularze/) wysłany przez
+  formularz kontaktowy lub e-mail (sekretariat@aap.poznan.pl); wstępna odpowiedź do 30 dni
+  roboczych z numerem sprawy MR; opłata za wyszukanie 25 zł (bezzwrotna, w tytule „AAPoz MR
+  000/2026”), potem odpis hobbystyczny 50 zł + ewentualna przesyłka 15 zł.
+- Wniosek wypełniony (poza repo): akt chrztu Mateusz Senczyk, rodzice Piotr i Brygida, 05.09.1805,
+  parafia Zaniemyśl, Brzostek, nr 71; uwaga: także Sinczyk/Trzybiński, lata 1804-1806.
+- Ryzyko: luka 1805 w zasobie AAP (509/345) – wtedy 25 zł za samo sprawdzenie.
+- Dodatkowo (na później): AAP ma bazę metrykalną z XIX w. dla Śremu (wyciąg/wypis 25 zł) – ślub
+  Michaela Senczyka Śrem 31/1834.
+- Status: wniosek do wysłania przez Roberta.
+
 Inne uwagi
 - Geneteka indeksuje Zaniemyśl głównie jako urodzenia do ok. 1805 oraz kilka ślubów z 1796 r.;
   indeks zgonów Barda jest niemal pusty, więc puste wyniki zgonów nie dowodzą braku aktu.
