@@ -2656,11 +2656,13 @@
 2 SURN Trzebińska
 1 SEX F
 1 BIRT
-2 DATE 1941
+2 DATE BET 1960 AND 1961
 1 DEAT
 2 DATE 3 JAN 2022
 1 FAMS @F0061@
 1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
+1 NOTE Data urodzenia z wieku na nagrobku (żyła lat 61, zm. 03.01.2022); wcześniej wpisany rok 1941 [?] (prawdopodobnie
+2 CONT literówka).
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 13:40:41
@@ -2857,9 +2859,10 @@
 1 BIRT
 2 DATE 1928
 1 DEAT
-2 DATE 9 APR 2015
+2 DATE 9 MAR 2015
 1 FAMS @F0067@
 1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
+1 NOTE Data zgonu 9 III 2015 z nagrobka (żyła lat 87); wcześniej wpisana 9 IV 2015 [?].
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 13:41:47
