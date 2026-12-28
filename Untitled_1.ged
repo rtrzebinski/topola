@@ -536,6 +536,8 @@
 2 PLAC Huta
 2 SOUR @S0029@
 2 NOTE @N0024@
+2 SOUR @S0058@
+2 NOTE @N0081@
 1 DEAT
 2 DATE 21 AUG 1912
 2 PLAC Drohobyczka
@@ -7285,4 +7287,13 @@
 1 CONT Staniszewscy, Czarnikowie, Nogowie, Trzebińscy, Murawscy oraz rodziny Midowicz, Kmiecik i Bronczyk. Część wpisów
 1 CONT ołówkiem, dopisana później. Pełna transkrypcja w pliku .txt. Rodziny Bronczyk nie wprowadzono do bazy (powiązanie
 1 CONT niejasne).
+0 @S0058@ SOUR
+1 TITL Indeks aktu urodzenia nr 6, Dubiecko, 1855 r. (Jan Staniszewski; Geneteka)
+1 OBJE @M0039@
+0 @M0039@ OBJE
+1 FILE doc/1855_02_09_staniszewski_jan_indeks_geneteka.png
+2 FORM png
+2 TITL Indeks aktu urodzenia nr 6, Dubiecko, 1855 r. (Geneteka)
+0 @N0081@ NOTE Indeks Geneteka (parafia Dubiecko): 1855, akt nr 6, Jan Staniszewski, ojciec Tomasz, matka Zofia Daraż,
+1 CONT miejscowość Huta. Indeks nie podaje dnia ani miesiąca urodzenia; skan aktu nie został jeszcze znaleziony.
 0 TRLR
