@@ -5448,7 +5448,22 @@
 1 MARR
 2 DATE 1842
 2 PLAC Dubiecko
+2 SOUR @S0060@
+3 PAGE akt nr 9
+2 NOTE @N0082@
+1 CHIL @I0371@
+1 CHIL @I0372@
+1 CHIL @I0373@
+1 CHIL @I0374@
+1 CHIL @I0375@
 1 CHIL @I0026@
+1 CHIL @I0376@
+1 CHIL @I0377@
+1 CHIL @I0378@
+1 CHIL @I0379@
+1 CHIL @I0380@
+1 CHIL @I0381@
+1 CHIL @I0382@
 1 CHAN
 2 DATE 30 SEP 2026
 3 TIME 00:00:00
@@ -7296,4 +7311,193 @@
 2 TITL Indeks aktu urodzenia nr 6, Dubiecko, 1855 r. (Geneteka)
 0 @N0081@ NOTE Indeks Geneteka (parafia Dubiecko): 1855, akt nr 6, Jan Staniszewski, ojciec Tomasz, matka Zofia Daraż,
 1 CONT miejscowość Huta. Indeks nie podaje dnia ani miesiąca urodzenia; skan aktu nie został jeszcze znaleziony.
+0 @I0371@ INDI
+1 NAME Maria /Staniszewska/
+2 TYPE birth
+2 GIVN Maria
+2 SURN Staniszewska
+1 SEX F
+1 BIRT
+2 DATE 1844
+2 PLAC Huta
+2 SOUR @S0059@
+3 PAGE akt nr 1
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0372@ INDI
+1 NAME Anna /Staniszewska/
+2 TYPE birth
+2 GIVN Anna
+2 SURN Staniszewska
+1 SEX F
+1 BIRT
+2 DATE 1846
+2 PLAC Huta
+2 SOUR @S0059@
+3 PAGE akt nr 8
+1 DEAT
+2 DATE 1846
+2 PLAC Huta
+2 SOUR @S0061@
+3 PAGE akt nr 14
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0373@ INDI
+1 NAME Rozalia /Staniszewska/
+2 TYPE birth
+2 GIVN Rozalia
+2 SURN Staniszewska
+1 SEX F
+1 BIRT
+2 DATE 1847
+2 PLAC Huta
+2 SOUR @S0059@
+3 PAGE akt nr 28
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0374@ INDI
+1 NAME Katarzyna /Staniszewska/
+2 TYPE birth
+2 GIVN Katarzyna
+2 SURN Staniszewska
+1 SEX F
+1 BIRT
+2 DATE 1850
+2 PLAC Huta
+2 SOUR @S0059@
+3 PAGE akt nr 6
+1 DEAT
+2 DATE 1851
+2 PLAC Drohobyczka
+2 SOUR @S0061@
+3 PAGE akt nr 17
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0375@ INDI
+1 NAME Józef /Staniszewski/
+2 TYPE birth
+2 GIVN Józef
+2 SURN Staniszewski
+1 SEX M
+1 BIRT
+2 DATE 1852
+2 PLAC Drohobyczka
+2 SOUR @S0059@
+3 PAGE akt nr 9
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0376@ INDI
+1 NAME Wincenty /Staniszewski/
+2 TYPE birth
+2 GIVN Wincenty
+2 SURN Staniszewski
+1 SEX M
+1 BIRT
+2 DATE 1858
+2 PLAC Huta
+2 SOUR @S0059@
+3 PAGE akt nr 4
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0377@ INDI
+1 NAME Justyna /Staniszewska/
+2 TYPE birth
+2 GIVN Justyna
+2 SURN Staniszewska
+1 SEX F
+1 BIRT
+2 DATE 1860
+2 PLAC Huta
+2 SOUR @S0059@
+3 PAGE akt nr 14
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0378@ INDI
+1 NAME Katarzyna /Staniszewska/
+2 TYPE birth
+2 GIVN Katarzyna
+2 SURN Staniszewska
+1 SEX F
+1 BIRT
+2 DATE 1862
+2 PLAC Drohobyczka
+2 SOUR @S0059@
+3 PAGE akt nr 31
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0379@ INDI
+1 NAME Karol /Staniszewski/
+2 TYPE birth
+2 GIVN Karol
+2 SURN Staniszewski
+1 SEX M
+1 BIRT
+2 DATE 1863
+2 PLAC Drohobyczka
+2 SOUR @S0059@
+3 PAGE akt nr 51
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0380@ INDI
+1 NAME Maria /Staniszewska/
+2 TYPE birth
+2 GIVN Maria
+2 SURN Staniszewska
+1 SEX F
+1 BIRT
+2 DATE 1866
+2 PLAC Huta
+2 SOUR @S0059@
+3 PAGE akt nr 20
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0381@ INDI
+1 NAME Katarzyna /Staniszewska/
+2 TYPE birth
+2 GIVN Katarzyna
+2 SURN Staniszewska
+1 SEX F
+1 BIRT
+2 DATE 1867
+2 PLAC Huta
+2 SOUR @S0059@
+3 PAGE akt nr 54
+1 FAMC @F0045@
+2 PEDI birth
+0 @I0382@ INDI
+1 NAME Agnieszka /Staniszewska/
+2 TYPE birth
+2 GIVN Agnieszka
+2 SURN Staniszewska
+1 SEX F
+1 BIRT
+2 DATE 1870
+2 PLAC Drohobyczka
+2 SOUR @S0059@
+3 PAGE akt nr 7
+1 FAMC @F0045@
+2 PEDI birth
+0 @S0059@ SOUR
+1 TITL Indeks urodzeń, parafia Dubiecko (Geneteka), zapytanie: staniszewski tomasz
+1 OBJE @M0040@
+0 @M0040@ OBJE
+1 FILE doc/1821_staniszewski_tomasz_indeks_geneteka_urodzenia.png
+2 FORM png
+2 TITL Indeks urodzeń, Dubiecko (Geneteka), staniszewski tomasz
+0 @S0060@ SOUR
+1 TITL Indeks aktu małżeństwa nr 9, Dubiecko, 1842 r. (Tomasz Staniszewski i Zofia Darasz; Geneteka)
+1 OBJE @M0041@
+0 @M0041@ OBJE
+1 FILE doc/1842_staniszewski_tomasz_indeks_geneteka_malzenstwa.png
+2 FORM png
+2 TITL Indeks aktu małżeństwa nr 9, Dubiecko, 1842 r. (Geneteka)
+0 @S0061@ SOUR
+1 TITL Indeks zgonów, parafia Dubiecko (Geneteka), zapytanie: staniszewski tomasz
+1 OBJE @M0042@
+0 @M0042@ OBJE
+1 FILE doc/1885_staniszewski_tomasz_indeks_geneteka_zgony.png
+2 FORM png
+2 TITL Indeks zgonów, Dubiecko (Geneteka), staniszewski tomasz
+0 @N0082@ NOTE Indeks Geneteka (Dubiecko): akt nr 9 z 1842 r. Tomasz Staniszewski (rodzice Bartłomiej i Katarzyna Hendzel)
+1 CONT i Zofia Darasz (rodzice Jan i Barbara Pinkowicz). W indeksie nazwisko Zofii zapisane Darasz (w innych wpisach Daraż).
 0 TRLR
