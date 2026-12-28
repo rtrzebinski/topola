@@ -2593,7 +2593,8 @@
 2 SOUR @S0050@
 2 NOTE @N0054@
 1 BURI
-2 PLAC Cmentarz, Włocławek
+2 PLAC Cmentarz Komunalny, Włocławek
+2 NOTE @N0108@
 2 SOUR @S0050@
 1 FAMC @F0034@
 2 PEDI birth
@@ -2617,7 +2618,8 @@
 2 SOUR @S0053@
 2 NOTE @N0057@
 1 BURI
-2 PLAC Cmentarz, Włocławek
+2 PLAC Cmentarz Komunalny, Włocławek
+2 NOTE @N0108@
 2 SOUR @S0053@
 1 BAPM
 2 DATE 18 APR 1861
@@ -2697,7 +2699,8 @@
 2 SOUR @S0053@
 2 NOTE @N0057@
 1 BURI
-2 PLAC Cmentarz, Włocławek
+2 PLAC Cmentarz Komunalny, Włocławek
+2 NOTE @N0108@
 2 SOUR @S0053@
 1 FAMC @F0046@
 2 PEDI birth
@@ -3973,7 +3976,8 @@
 2 SOUR @S0050@
 2 NOTE @N0054@
 1 BURI
-2 PLAC Cmentarz, Włocławek
+2 PLAC Cmentarz Komunalny, Włocławek
+2 NOTE @N0108@
 2 SOUR @S0050@
 1 RESI
 2 DATE 27 OCT 1884
@@ -7879,4 +7883,6 @@
 0 @N0107@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie Leonarda Trzebińskiego, 1908, Włocławek, parafia św. Jana
 1 CONT Chrzciciela, akt 1135; dane ze skorowidza rocznego, bez imion rodziców. Archiwum Państwowe w Toruniu Oddział we
 1 CONT Włocławku. Przypisanie do rodziny Stanisława i Antoniny nie wynika z indeksu, tylko z imienia, roku i miejsca [?].
+0 @N0108@ NOTE Nazwa cmentarza (Cmentarz Komunalny we Włocławku) wg indeksu Find a Grave w FamilySearch (wpis Stanisława
+1 CONT Trzebińskiego, bez zdjęcia, memorial 263950825); nie wynika z napisów na nagrobku [?].
 0 TRLR
