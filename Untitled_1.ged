@@ -1418,9 +1418,10 @@
 2 DATE 12 OCT 2024
 3 TIME 13:27:21
 0 @I0084@ INDI
-1 NAME Agata //
+1 NAME Agata /Nicpon/
 2 TYPE birth
 2 GIVN Agata
+2 SURN Nicpon
 1 NAME Agata /Staniszewska/
 2 TYPE married
 2 GIVN Agata
@@ -1435,7 +1436,7 @@
 4 LATI N42.69262
 4 LONG W71.349711
 1 FAMS @F0024@
-1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Staniszewska); rodowe nieznane.
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Staniszewska); rodowe Nicpon [?].
 1 CHAN
 2 DATE 31 OCT 2023
 3 TIME 12:39:37
@@ -1444,6 +1445,7 @@
 2 TYPE birth
 2 GIVN Zofia
 2 SURN Staniszewska
+2 NICK Sophie
 1 NAME Zofia /Stefańczak/
 2 TYPE married
 2 GIVN Zofia
