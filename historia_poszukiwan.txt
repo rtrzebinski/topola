@@ -353,3 +353,14 @@ Nagrobki Staniszewskich (2026-12-28)
 - nagrobki/1954_03_12_staniszewska_stefania_1: Stefania Staniszewska ur. 14.11.1929, zm. 12.03.1954.
   Rozbieżność z GED: wcześniej ur. 1929, zm. 1951 (orientacyjnie, z nagrania rozmów z Bernadetą);
   GED poprawiony wg nagrobka. Cmentarz w Drohobyczce (wg informacji użytkownika).
+
+Nagrobki Trzebińskich (2026-12-28)
+- nagrobki/1936_01_22_trzebinski_waclaw_1: Kazimiera, Antoni, Wacuś, Antonina; wiek i zgony zgodne z GED.
+- nagrobki/1956_06_19_jezierski_tadeusz_1: Tadeusz Jezierski (brak w GED, pokrewieństwo nieznane), Jerzy,
+  Ryszard, Stefania, Violetta Trzebińscy; zgodne z GED.
+- nagrobki/1935_fornalewicz_stanislawa_1: Stanisława 1899-1935 i Czesław 1929-1970. Rozbieżność: GED ma
+  Stanisławę ur. 4 IX 1903 (akt nr 102, Wieniec). Ponowny odczyt aktu: urodzona 22.08/04.09.1903,
+  rok „tysiacza dewiatsot trietiego goda" wyraźny, rodzice Wawrzyniec Fornalewicz i Franciszka z
+  Gąpińskich, więc rok 1903 pewny. Błąd (lub inna osoba) na nagrobku; w GED zostaje 1903.
+- nagrobki/1936_05_31_trzebinski_leonard_1: Leonard, Stanisław, Barbara, Maria, Henryk; zgodne z GED.
+- Cmentarz tych czterech grobów: do ustalenia.
