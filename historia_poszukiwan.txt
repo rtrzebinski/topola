@@ -449,3 +449,13 @@ Zrzuty ekranu "Bartłomiej Staniszewski" (Geneteka, parafia Dubiecko; pliki z 20
     Żurawska; możliwe powiązania rodzinne, do sprawdzenia w aktach 1851/11 i ślubu 1880.
   - Wawrzyniec Jasiewicz (rodzice Marcin i Agnieszka Kustra), żona Maria: potomkowie nieznani, kuzyni.
   - Zgon Tomasza Staniszewskiego 1826/43 (matka Anna Staniszewska) to inna rodzina; nie dotyczy.
+- Uwaga: zrzut "Screenshot 2026-09-30 at 09.50.17" to tekst wygenerowany przez AI (wnioski, nie źródło).
+  Wiarygodne są tylko wiersze indeksu Geneteka (5 pozostałych zrzutów). Wnioski AI niepotwierdzone w aktach:
+  - "Tomasz 1821 to bezpośredni przodek": powiązanie Tomasz 1821/46 -> Tomasz + Zofia Daraż (1842/9) ->
+    Jan (zm. 1912) wynika tylko z zbieżności imion i nazwisk w indeksie; do potwierdzenia aktem ślubu 1842/9
+    (czy podaje rodziców Bartłomiej i Katarzyna Hendzel - indeks to podaje) oraz aktem urodzenia Jana 1855.
+  - "Zgon 1833/17 to ojciec Tomasza": tylko eliminacja zgonu 1819/4; indeks 1833/17 nie podaje wieku ani
+    rodziców. Do sprawdzenia w skanie aktu (str. 624, sygn. 71/T. 7).
+  - Dopasowanie zgonów Marcina 1810/27 i Anny 1853/87 do dzieci Bartłomieja opiera się na imionach
+    rodziców w indeksie (Bartłomiej, Katarzyna); rozsądne, ale bez skanu nie pewne.
+  - Hipotezy o rodzicach Bartłomieja i powiązaniach przez nazwisko Żurawska to moje przypuszczenia.
