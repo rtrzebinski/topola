@@ -19,6 +19,16 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   kobiet (np. `mendycka_agnieszka`, nie `staniszewska_agnieszka`).
   Typy dokumentów (jednolicie w nazwach plików, analizie, tytułach `SOUR` i notatkach): `akt_urodzenia` (także gdy
   odnotowuje chrzest), `akt_malzenstwa`, `akt_zgonu`. W tekście: „akt urodzenia”, „akt małżeństwa”, „akt zgonu”.
+- `nagrobki/` – zdjęcia nagrobków, jedno zdjęcie = jeden grób (osobno od `doc/`). Nazwa pliku:
+  `YYYY_MM_DD_nazwisko_imie_N.jpg`, gdzie data, nazwisko (rodowe) i imię dotyczą najstarszej osoby na grobie
+  (o najwcześniejszym zgonie; data zgonu z nagrobka), a `N` to kolejny numer zdjęcia tego samego grobu (1, 2, ...).
+  Gdy znamy tylko rok lub miesiąc, skracamy datę (`YYYY` lub `YYYY_MM`). Bez polskich znaków, małe litery.
+  Każde zdjęcie ma plik `.txt` o tej samej nazwie (formatowanie jak w `doc/`): pierwsza linia – miejscowość,
+  cmentarz, ewentualnie kwatera/rząd/numer grobu (jeśli znane); druga – „dotyczy: ...” ze wszystkimi osobami na
+  grobie; dalej dla każdej osoby imię, nazwisko, daty jak na nagrobku (niepewności `[?]`), na końcu dosłowny tekst
+  napisów i data zdjęcia, jeśli znana. W GED obowiązuje ten sam komplet `SOUR`/`OBJE`/`NOTE` co dla dokumentów
+  (`BURI`/`DEAT` z `PLAC` cmentarza). Nagrobek jest mniej wiarygodny niż akt: rozbieżności z GED opisuj w
+  `historia_poszukiwan.txt`.
 - Pozostałe pliki (`index.html`, `static/`, `asset-manifest.json`, `readme.MD`) to przeglądarkowy widok drzewa
   (Topola), nie edytuj ich bez potrzeby.
 
