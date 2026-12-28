@@ -1,0 +1,20 @@
+1820-1914, indeks urodzeń, parafia Dubiecko (Geneteka), zapytanie: mendycki
+dotyczy: Karol Mendycki (ur. 1875, akt 31, Huta) i jego dzieci z Anną Żurawską; inni Mendyccy z indeksu
+
+- Zrzut ekranu wyszukiwarki Geneteka (zakładka Urodzenia, 12 pozycji). To indeks, nie skan aktu.
+- Wiersze (rok, akt, imię, nazwisko w indeksie, ojciec, matka z nazwiskiem, miejscowość):
+  - 1820, 17, Wojciech Medyński, ojciec Teodor, matka Franciszka Sopel, Drohobyczka
+  - 1847, 12, Jan Medycki, ojciec Wojciech, matka Katarzyna Żurawska, Drohobyczka
+  - 1870, 16, Józef Mędecki, brak ojca, matka Agnieszka Mędecka, Huta
+  - 1872, 39, NN Mendycka, ojciec Michał, matka Katarzyna Kucel, Drohobyczka
+  - 1873, 38, Marianna Mendycka, ojciec Michał, matka Katarzyna Kocela, Drohobyczka
+  - 1875, 31, Karol Mendycki, ojciec Michał, matka Katarzyna Kucel, Huta
+  - 1899, 62, Aniela Mendycka, ojciec Karol, matka Anna Żurawska, Drohobyczka
+  - 1901, 9, Wiktoria Mendycka, ojciec Karol, matka Anna Żurawska, Drohobyczka
+  - 1903, 57, Andrzej Mendycki, ojciec Karol, matka Anna Żurawska, Drohobyczka
+  - 1906, 69, Michał Mendycki, ojciec Karol, matka Anna Żurawska, Drohobyczka
+  - 1909, 59, Agnieszka Mendycka, ojciec Karol, matka Anna Żurawska, Drohobyczka
+  - 1914, 50, Marianna Mendycka, ojciec Karol, matka Anna Żurawska, Drohobyczka
+- Przy wpisach z lat 1899-1914 w indeksie jest przycisk SKAN (dostępny skan aktu).
+- Parafia we wszystkich wierszach: Dubiecko. Miejscowość w kolumnie wg indeksu (Drohobyczka/Huta).
+- Data zrzutu: 2026-09-30.

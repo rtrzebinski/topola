@@ -1,0 +1,16 @@
+1847-1909, indeks zgonów, parafia Dubiecko (Geneteka), zapytanie: mendycki
+dotyczy: Michał Mendycki (zm. 1887, akt 15) i inni Mendyccy z indeksu
+
+- Zrzut ekranu wyszukiwarki Geneteka (zakładka Zgony, 7 pozycji, zakres ksiąg zgonów 1784-1920).
+  To indeks, nie skan aktu.
+- Wiersze (rok, akt, imię, nazwisko w indeksie, rodzice, miejscowość):
+  - 1847, 90, Jan Medycki, ojciec Wojciech, matka Katarzyna Żurawska, Drohobyczka
+  - 1855, 42, Jan Mędycki, ojciec Wojciech, matka Katarzyna Żurawska, Drohobyczka
+  - 1883, 17, Wojciech Medycki, bez rodziców, Drohobyczka (SKAN)
+  - 1887, 15, Michał Mendycki, bez rodziców, Drohobyczka (SKAN)
+  - 1899, 25, Aniela Mendycka, ojciec Karol, matka Anna Żurawska, Drohobyczka (SKAN)
+  - 1907, 20, Katarzyna Mendycka, bez rodziców, Drohobyczka (SKAN, przy wpisie przycisk uwag)
+  - 1909, 39, Andrzej Mendycki, ojciec Karol, matka Anna Żurawska, Drohobyczka (SKAN)
+- Akt 15/1887 (Michał) to akt zgonu z doc/1887_04_04_mendycki_michal_akt_zgonu_15.jpg (w księdze
+  miejscowość Huta, indeks podaje Drohobyczka).
+- Data zrzutu: 2026-09-30.

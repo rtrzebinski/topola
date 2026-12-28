@@ -574,3 +574,23 @@ Folder Hanna Trzebińska (Desktop/Różne, 2026-12-28) - przegląd 19 plików
   110P/6/23): inna osoba, bez związku z GED.
 - Do zrobienia: Find a Grave / Westlawn Cemetery Lowell (Andrew Stanaski, Agata, Paul); Lowell Sun
   nekrolog; zgon Andrew w Massachusetts (data ok. 1961); naturalizacja/lista pasażerów ok. 1901.
+
+Folder Karol Mendycki (Desktop/Różne, 2026-12-28)
+- 2 skany (akt urodzenia Agnieszki 59/1909, akt zgonu Michała 15/1887) identyczne z doc/ (md5), bez zmian.
+- 4 zrzuty Geneteki (Dubiecko, zapytanie „mendycki", 2026-09-30) skopiowane do doc/: urodzenia,
+  małżeństwa (1898/7, 22.09.1898, Drohobyczka) i zgony, z plikami .txt.
+- Karol Mendycki: urodzenie 1875/31, Huta, rodzice Michał i Katarzyna Kucel (zgodne z GED; GED ma
+  dzień 15.08.1875 z adnotacji w akcie 59/1909, indeks podaje tylko rok).
+- Dzieci Karola i Anny Żurawskiej wg indeksu: Aniela 1899/62 (zm. 1899/25), Wiktoria 1901/9,
+  Andrzej 1903/57 (zm. 1909/39), Michał 1906/69, Agnieszka 1909/59, Marianna 1914/50. Daty roczne w
+  GED zgodne. Przy wpisach 1899-1914 jest SKAN w Genetece.
+- Rodzeństwo Karola wg indeksu: NN 1872/39 i Marianna 1873/38 (matka Kocela [sic]), zgodne z GED.
+- Hipotezy/tropy (niepotwierdzone):
+  - Katarzyna Mendycka, zgon 1907/20 (bez rodziców): możliwe, że wdowa po Michale (Katarzyna Kucel),
+    matka Karola; do sprawdzenia na skanie (wiek, stan cywilny).
+  - Wojciech Medycki zm. 1883/17 (bez rodziców) oraz Wojciech Medyński ur. 1820/17 (Teodor, Franciszka
+    Sopel) i Jan Medycki ur. 1847/12 (Wojciech i Katarzyna Żurawska): możliwi przodkowie/krewni Michała
+    (ur. ok. 1847), ale brak dowodu; Michał nie występuje w indeksie urodzeń pod „mendycki".
+  - Do sprawdzenia warianty pisowni: Medycki, Medyński, Mędecki, Mędycki, Mendecki, Mędzki.
+- Do zrobienia: skany 1883/17, 1907/20 (zgony), 1898/7 (małżeństwo, bez skanu w indeksie), 1875/31
+  (urodzenie Karola); wyszukanie urodzenia Michała (ok. 1846-1847) pod wariantami nazwiska.
