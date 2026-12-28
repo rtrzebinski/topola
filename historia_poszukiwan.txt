@@ -283,3 +283,7 @@ Maria/Maryla Trzebińska (2026-12-28)
 - Usunięty błędny rekord @I0161@ Maria Trzebińska (ur. 1971, zm. 16.10.1992, jako dziecko Stanisława i
   Antoniny): duplikat @I0177@ z błędnym rokiem i rodzicami. Imię @I0177@ zmienione na Maria, Maryla
   zachowana w notatce [?].
+
+Stanisław Sulak (2026-12-28)
+- Nagrobek Stanisława Sulaka (09.05.1921 - 02.10.1982) potwierdził, że @I0285@ (bez imienia) to ten sam
+  człowiek co @I0284@ (mąż Weroniki, @F0098@). Rekordy scalone w @I0284@ (dodana data zgonu).
