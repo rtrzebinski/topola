@@ -380,3 +380,11 @@ Nagrobek Noskiewiczów, Mroza (2026-12-28)
   Stanisław Noskiewicz (żył 85 lat, zm. 02.10.2009), Cmentarz Parafialny w Mrozach. Zdjęcie ekranu
   (EXIF 2023-03-04). W GED brak tych osób; Stanisław Noskiewicz @I0020@ (ur. 1925 Polka Raciąż,
   zm. 29.11.1985 Szczecin) to inna osoba. Pokrewieństwo nieznane, GED bez zmian.
+
+Nagrobki Czarników i Sulaka (2026-12-28)
+- nagrobki/2004_03_18_czarnik_grzegorz_1: Grzegorz (1988-2004), Łukasz (1990-2005), Franciszek (1963-2014)
+  Czarnikowie; daty zgodne z GED (@I0105@, @I0107@, @I0101@). Cmentarz nieznany.
+- nagrobki/1982_10_02_sulak_stanislaw_1: Stanisław Sulak 09.05.1921 - 02.10.1982; zgodne z GED (@I0274@).
+- nagrobki/1981_02_18_czarnik_andrzej_1: Andrzej Czarnik 25.11.1911 - 18.02.1981; zgodne z GED (@I0114@).
+- Zdjęcia z Facebooka, bez EXIF. Odręczne drzewo (IMG_20231103_170218.jpg, Xiaomi, 2023-11-03) nie jest
+  nagrobkiem; do osobnego omówienia.
