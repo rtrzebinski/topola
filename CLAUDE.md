@@ -29,6 +29,9 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   napisów i data zdjęcia, jeśli znana. W GED obowiązuje ten sam komplet `SOUR`/`OBJE`/`NOTE` co dla dokumentów
   (`BURI`/`DEAT` z `PLAC` cmentarza). Nagrobek jest mniej wiarygodny niż akt: rozbieżności z GED opisuj w
   `historia_poszukiwan.txt`.
+  Workflow: użytkownik podaje ścieżkę do zdjęcia nagrobka. Dla każdej: skopiuj do `nagrobki/` pod właściwą nazwą
+  (oryginał zostaw), odczytaj napisy i utwórz `.txt`, porównaj z `Untitled_1.ged`, zaproponuj zmiany w GED
+  (zgodnie z zasadami GED poniżej, przed edycją), a po akceptacji dodaj `SOUR`/`OBJE`/`NOTE` tam, gdzie ma to sens.
 - Pozostałe pliki (`index.html`, `static/`, `asset-manifest.json`, `readme.MD`) to przeglądarkowy widok drzewa
   (Topola), nie edytuj ich bez potrzeby.
 
