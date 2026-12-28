@@ -655,9 +655,13 @@
 2 GIVN Genowefa
 2 SURN Łagutin
 1 SEX F
+1 FAMC @F0111@
+2 PEDI birth
+1 NOTE „Ciocia Gienia” (relacja ustna, Hanna Trzebińska): siostra Piotra Łagutina,
+2 CONT męża Florentyny („babci Helci”) [?]. Daty i dalsze dane nieznane.
 1 CHAN
-2 DATE 7 MAR 2023
-3 TIME 15:26:04
+2 DATE 28 DEC 2026
+3 TIME 09:30:00
 0 @I0036@ INDI
 1 NAME Wojciech /Staniszewski/
 2 TYPE birth
@@ -6072,6 +6076,7 @@
 1 HUSB @I0330@
 1 WIFE @I0331@
 1 CHIL @I0023@
+1 CHIL @I0035@
 1 CHAN
 2 DATE 4 OCT 2026
 3 TIME 12:00:00

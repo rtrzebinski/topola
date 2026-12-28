@@ -338,8 +338,12 @@ Otwarte po sesji cleanup GED (2026-12-28)
 - Ślub Stefana i Violetty (@F0015@): 7 VI 1975 w GED vs 07.06.79 w odręcznej notatce - do
   rozstrzygnięcia później.
 - Agata (@I0082@): urodzenie 1881 w GED vs wiek 70 lat w akcie zgonu 1960 (ok. 1890).
-- Genowefa Łagutin (@I0035@) zostawiona celowo bez powiązań; @I0231@, @I0242@ celowo bez imion.
+- @I0231@, @I0242@ celowo bez imion.
 
 Przenumerowanie ID (2026-12-28)
 - Wszystkie ID w GED przenumerowane bez luk, w kolejności z pliku: INDI I0000-I0342, FAM F0000-F0113,
   SOUR S0000-S0047, OBJE M0000-M0028, NOTE N0000-N0051. Odwołania w tym pliku zaktualizowane.
+
+Genowefa Łagutin (2026-12-28)
+- Wg Hanny Trzebińskiej (relacja ustna) „ciocia Gienia" to siostra Piotra Łagutina, męża Florentyny
+  („babci Helci"). W GED @I0035@ dopisana jako córka Michała i Marianny (@F0111@) [?].
