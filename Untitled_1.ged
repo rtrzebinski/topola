@@ -3623,12 +3623,14 @@
 2 DATE 11 MAR 2023
 3 TIME 14:06:17
 0 @I0241@ INDI
-1 NAME Staniszewska /Wiktoria/
+1 NAME Wiktoria /Staniszewska/
 2 TYPE birth
-2 GIVN Staniszewska
-2 SURN Wiktoria
+2 GIVN Wiktoria
+2 SURN Staniszewska
 1 SEX F
 1 FAMS @F0081@
+1 NOTE Imię i nazwisko były zamienione miejscami (Staniszewska /Wiktoria/); poprawione. Staniszewska to prawdopodobnie
+2 CONT nazwisko po mężu Wojciechu [?]; rodowe nieznane.
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 14:08:35
