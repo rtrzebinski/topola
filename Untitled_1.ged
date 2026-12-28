@@ -4459,10 +4459,9 @@
 2 DATE 22 DEC 2025
 3 TIME 09:10:03
 0 @I0314@ INDI
-1 NAME Patrycja /Siejka Siejka/
+1 NAME Patrycja /Siejka/
 2 TYPE birth
 2 GIVN Patrycja
-2 SPFX Siejka
 2 SURN Siejka
 1 SEX F
 1 BIRT
