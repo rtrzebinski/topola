@@ -543,3 +543,10 @@ Folder "Buga" (Desktop/Różne/Buga; 6 plików) (2026-12-28)
   - Kazimiera Fornalewicz: szkic wloclawek1 "Kazimiera ur. 23.02.1914 ur. m. Marianki" - zgodne z GED.
 - Pytania: autor szkicu wloclawek1 (Stefan? Władysław?), data powstania; czy Wiesław i Aniceta to rodzeństwo
   Macieja/Anity; rodowe nazwisko Marii i Violetty (żon Jerzego i Stefana).
+
+Szkice Trzebińskich w inne/ (2026-12-28)
+- Skopiowane do inne/: 2023_03_11_trzebinski_bogumil_drzewo_rodzinne (autor prawdopodobnie Bogumił
+  Trzebiński [?], wg użytkownika) i 2023_03_11_trzebinska_violetta_drzewo_rodzinne (zrzut z Messengera),
+  z transkrypcją .txt. Data 2023-03-11 to data plików. Do GED jeszcze nie dodane jako źródła.
+- Odpowiedzi użytkownika: nie wiadomo, czy Wiesław i Aniceta to rodzeństwo Macieja i Anity; nazwisk
+  rodowych żon Jerzego i Stefana (Violetta) nie zna.
