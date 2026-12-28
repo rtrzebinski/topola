@@ -459,3 +459,22 @@ Zrzuty ekranu "Bartłomiej Staniszewski" (Geneteka, parafia Dubiecko; pliki z 20
   - Dopasowanie zgonów Marcina 1810/27 i Anny 1853/87 do dzieci Bartłomieja opiera się na imionach
     rodziców w indeksie (Bartłomiej, Katarzyna); rozsądne, ale bez skanu nie pewne.
   - Hipotezy o rodzicach Bartłomieja i powiązaniach przez nazwisko Żurawska to moje przypuszczenia.
+
+Folder "Jan Staniszewski" (Geneteka Dubiecko, akt zgonu 25/1912, 2 zrzuty tekstu AI) (2026-12-28)
+- Zapytanie Geneteka: staniszewski jan, Dubiecko, urodzenia. Wiersze: 1801/43 Jan (Andrzej + Magdalena
+  Stadnik, Drohobyczka); 1819/9 Jan (Bartłomiej + Katarzyna Hendzel); 1855/6 Jan (Tomasz + Zofia Daraż,
+  Huta) - to nasz Jan, potwierdza akt zgonu 25/1912; 1884/32 Andrzej (Huta), 1887/36 Wojciech, 1893/66
+  Karol, 1900/7 Paweł, 1904/72 Karol (wszyscy Jan + Anna Żurawska; od 1887 Drohobyczka); 1896/64 Jan
+  (Wincenty + Marianna Kolano) - inna rodzina.
+- Nowe względem GED: numer aktu urodzenia Jana = 6/1855, Dubiecko (do wyszukania skanu; dokładna data
+  urodzenia 9 lub 8 lutego 1855 do potwierdzenia, miejsce Huta). Indeksu 1855/6 nie ma w GED jako źródła.
+- 1801/43: Jan, syn Andrzeja i Magdaleny Stadnik, to najpewniej brat Wojciecha (zgon 1804/27) i być może
+  Bartłomieja; wzmacnia hipotezę z notatki N0000 (Andrzej + Magdalena Stadnik jako rodzice Bartłomieja).
+  Do sprawdzenia: akty urodzenia dzieci Andrzeja i Magdaleny (Drohobyczka, 1785-1798) - czy jest wśród nich
+  Bartłomiej (ur. ok. 1780-1785) oraz numer domu; akt ślubu 5/1809 (rodzice Bartłomieja).
+- Zrzut AI (Jan_Staniszewski_zgon_akt_25) zawiera błędy względem skanu: podaje zgon 24 sierpnia
+  (skan: 21 sierpnia, pogrzeb 26), dom nr 17 (skan: 18, Huta), urodzenie 11/2 1855 (skan: 9/2),
+  przyczynę "zapalenie" (to dopisek przy wpisie nr 28, nie 25). Zrzuty AI pomijam; skan zgodny z
+  doc/1912_08_21_staniszewski_jan_akt_zgonu_25.txt (to ten sam plik jpg).
+- Dom 18 (Huta) w 1912 vs 17 (Drohobyczka) w 1904 w akcie Karola: miejsce zamieszkania mogło się zmienić
+  lub numeracja różni się między Hutą a Drohobyczką; do sprawdzenia (AI twierdziło, że to ten sam numer).
