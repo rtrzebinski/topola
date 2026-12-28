@@ -594,3 +594,45 @@ Folder Karol Mendycki (Desktop/Różne, 2026-12-28)
   - Do sprawdzenia warianty pisowni: Medycki, Medyński, Mędecki, Mędycki, Mendecki, Mędzki.
 - Do zrobienia: skany 1883/17, 1907/20 (zgony), 1898/7 (małżeństwo, bez skanu w indeksie), 1875/31
   (urodzenie Karola); wyszukanie urodzenia Michała (ok. 1846-1847) pod wariantami nazwiska.
+
+Folder Krzysztof Trzebiński (Desktop/Różne, 2026-12-28) - 19 plików (rodzina Andrew Stanaskiego i Stefańczaków)
+- Skopiowane do inne/ (z .txt): książeczka wojskowa Andreasa Staniszewskiego (okładka, s. 3, s. 4,
+  s. 5-6), zawiadomienia podatkowe Dracut (1928, 1932, 1938, 1945, 1954), zaproszenie i karta
+  pamiątkowa ślubu Sophie Blanche Stanaski i Chestera Stefanczaka (13.06.1943), zdjęcie ślubne
+  (przypuszczalnie to wesele [?]), odręczna kartka z datami potomków Stefańczaków.
+- Skopiowane do nagrobki/ (z .txt): 2 zdjęcia nagrobka Stefanczak (Mary 1895-1978, Chester
+  1915-2000, Sophie 1920-1989), cmentarz nieznany.
+- Pominięte duplikaty: 2. zdjęcie okładki książeczki, 2. zdjęcie podatku 1928, 2. zdjęcie podatku
+  1954, ucięte zdjęcie kartki z datami (IMG_6997).
+- Książeczka wojskowa (Militärpass): Andreas Staniszewski, ur. 1884 Drohobyczka (pow. Przemyśl),
+  przynależny do gminy Drohobyczka, rocznik poboru 1905, c. i k. pułk piechoty nr 10 (Przemyśl),
+  wzrost 168 cm, mówi i pisze po polsku. Wpisy z 24.04.1909 i polski wpis wójta z 8.05.1909 (powrót
+  do gminy po służbie). Potwierdza rok urodzenia 1884 i miejsce.
+- Hipoteza (tylko tu): nekrolog Andrew mówi „60 lat w USA" (zgon ok. 1961 -> emigracja ok. 1901), ale
+  książeczka dowodzi służby wojskowej w Przemyślu 1905-1909 i pobytu w Drohobyczce w maju 1909.
+  Emigracja najwcześniej po maju 1909, prawdopodobnie 1909-1913. Lista pasażerów / naturalizacja
+  szukać w latach 1909-1914, nie ok. 1901.
+- Podatki Dracut: Andrew płaci poll tax od 1928 (najwcześniejszy zachowany) pod adresem Primrose Hill,
+  Collinsville/Dracut (301 Primrose Hill od 1938). W 1954 gospodarstwo 11 akrów z domem i 2
+  stodołami (wartość 1800 USD) na „Andrez & Agata Stanasewski". Pisownie: Stanaski, Stanasewski,
+  Staniszewski.
+- Zaproszenie 1943: rodzice panny młodej to Andrew z żoną, a matka pana młodego „Mrs. Mary
+  Stefanczak" występuje sama (bez męża Ludwika), co sugeruje wdowieństwo [?]. Wesele w domu panny
+  młodej, 301 Primrose Hill. Kościół St. Mary's, Lakeview Avenue, Collinsville.
+- Karta ślubu: świadkowie Alice Garbaski [?] i Eddie Nichas [?]; celebrans Rev. Gallagher (zgodne z
+  aktem małżeństwa nr 766).
+- Nagrobek Stefanczak: Mary 1895-1978 („mother of Chester"), Chester 1915-2000, Sophie 1920-1989
+  (zgodne z GED: Chester ur. 30.11.1915, zm. 22.05.2000; Sophie ur. 15.03.1920, zm. 1989). Mary
+  Stefanczak (1895-1978) to matka Chestera; w GED @I0340@ Mary Wróblewska [?] bez dat.
+- Kartka z datami (daty amerykańskie MM.DD.RR): zgodna z GED co do Kerry (1974), Devin 29.04.1998,
+  Bredy 27.11.2007, Brody 03.08.2009, Samanta 30.05.2000, Jaxson 31.12.2017, Willow 23.11.2020,
+  Matthew 16.01.1979, Becki 23.11.1982. Rozbieżności/wątpliwości:
+  - Scott: kartka 03.04.72 (odczyt niepewny), GED 9 MAR 1972.
+  - Collin: na kartce brak daty, w GED 29 APR 1998 (taka sama jak Devin; może to bliźniacy albo
+    przepisana data [?]).
+  - Kerry: ostatnia cyfra roku nadpisana (4 lub 6), GED 1974.
+  - Daty żyjących osób, nie zmieniamy GED bez potwierdzenia.
+- Do zrobienia: lista pasażerów/Ellis Island Andrew Stanaski/Staniszewski 1909-1914; naturalizacja
+  (Middlesex County, Massachusetts); spis ludności 1920/1930/1940 (Dracut, Primrose Hill) z żoną i
+  dziećmi (Paul, Sophie); zgon Mary Stefanczak 1978 i cmentarz (Find a Grave); księgi parafii St.
+  Mary's Collinsville.
