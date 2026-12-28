@@ -197,6 +197,7 @@
 2 PLAC Huta
 2 SOUR @S0000@
 2 SOUR @S0048@
+2 SOUR @S0070@
 2 NOTE @N0028@
 1 DEAT
 2 DATE 10 JUL 1989
@@ -2399,6 +2400,8 @@
 1 BIRT
 2 DATE 15 AUG 1875
 2 PLAC Huta
+2 SOUR @S0070@
+2 NOTE @N0095@
 1 OCCU rolnik
 1 FAMC @F0107@
 2 PEDI birth
@@ -2471,8 +2474,11 @@
 1 SEX F
 1 BIRT
 2 DATE 1899
+2 SOUR @S0070@
 1 DEAT
 2 DATE 1899
+2 SOUR @S0072@
+2 NOTE @N0097@
 1 FAMC @F0044@
 2 PEDI birth
 1 CHAN
@@ -2486,6 +2492,7 @@
 1 SEX F
 1 BIRT
 2 DATE 1901
+2 SOUR @S0070@
 1 FAMC @F0044@
 2 PEDI birth
 1 CHAN
@@ -2499,8 +2506,10 @@
 1 SEX M
 1 BIRT
 2 DATE 1903
+2 SOUR @S0070@
 1 DEAT
 2 DATE 1909
+2 SOUR @S0072@
 1 FAMC @F0044@
 2 PEDI birth
 1 CHAN
@@ -2514,6 +2523,7 @@
 1 SEX M
 1 BIRT
 2 DATE 1906
+2 SOUR @S0070@
 1 FAMC @F0044@
 2 PEDI birth
 1 FAMS @F0050@
@@ -2528,6 +2538,7 @@
 1 SEX F
 1 BIRT
 2 DATE 1914
+2 SOUR @S0070@
 1 FAMC @F0044@
 2 PEDI birth
 1 FAMS @F0081@
@@ -4846,6 +4857,7 @@
 2 DATE 4 APR 1887
 2 PLAC Huta
 2 SOUR @S0015@
+2 SOUR @S0072@
 2 NOTE @N0029@
 1 BURI
 2 DATE 5 APR 1887
@@ -5458,6 +5470,8 @@
 2 DATE 22 SEP 1898
 2 PLAC Dubiecko
 2 SOUR @S0002@
+2 SOUR @S0071@
+2 NOTE @N0096@
 1 CHIL @I0008@
 1 CHIL @I0145@
 1 CHIL @I0146@
@@ -7637,4 +7651,37 @@
 1 CONT rząd 8, grób 18 (dane z wyszukiwarki grobów).
 0 @N0094@ NOTE Paul Stanaski, Dracut: syn Andrew Stanaskiego (nekrolog Andrew). Wg notatki rodzinnej z 2022-09-02
 1 CONT syn z pierwszej żony Andrew (nazwisko pierwszej żony nieznane [?]). Daty życia nieznane.
+0 @S0070@ SOUR
+1 TITL Indeks urodzeń, parafia Dubiecko (Geneteka), zapytanie: mendycki
+1 OBJE @M0052@
+1 NOTE @N0095@
+0 @M0052@ OBJE
+1 FILE doc/1875_mendycki_karol_indeks_geneteka_urodzenia.png
+2 FORM png
+2 TITL Indeks urodzeń, Dubiecko (Geneteka), mendycki
+0 @S0071@ SOUR
+1 TITL Indeks aktu małżeństwa nr 7, Dubiecko, 1898 r. (Karol Mendycki i Anna Żurawska; Geneteka)
+1 OBJE @M0053@
+1 NOTE @N0096@
+0 @M0053@ OBJE
+1 FILE doc/1898_09_22_mendycki_karol_indeks_geneteka_malzenstwa_7.png
+2 FORM png
+2 TITL Indeks małżeństw, Dubiecko (Geneteka), 1898/7 Mendycki - Żurawska
+0 @S0072@ SOUR
+1 TITL Indeks zgonów, parafia Dubiecko (Geneteka), zapytanie: mendycki
+1 OBJE @M0054@
+1 NOTE @N0097@
+0 @M0054@ OBJE
+1 FILE doc/1887_mendycki_indeks_geneteka_zgony.png
+2 FORM png
+2 TITL Indeks zgonów, Dubiecko (Geneteka), mendycki
+0 @N0095@ NOTE Indeks Geneteka (Dubiecko): Karol Mendycki, akt 31/1875, Huta, rodzice Michał i Katarzyna Kucel (indeks
+1 CONT podaje tylko rok; dzień w GED z adnotacji w akcie 59/1909). Dzieci Karola i Anny Żurawskiej wg indeksu:
+1 CONT Aniela 1899/62, Wiktoria 1901/9, Andrzej 1903/57, Michał 1906/69, Agnieszka 1909/59, Marianna 1914/50 (przy
+1 CONT tych wpisach dostępne skany).
+0 @N0096@ NOTE Indeks Geneteka (Dubiecko): akt nr 7 z 1898 r., Karol Mendycki (rodzice Michał i Katarzyna Kucel) i Anna
+1 CONT Żurawska (rodzice Marcin i Katarzyna Brzezowska), Drohobyczka, data ślubu 22.09.1898 (dymek indeksu).
+0 @N0097@ NOTE Indeks Geneteka (Dubiecko): zgon Anieli Mendyckiej akt 25/1899 (rodzice Karol i Anna Żurawska), Andrzeja
+1 CONT Mendyckiego akt 39/1909 (rodzice Karol i Anna Żurawska) oraz Michała Mendyckiego akt 15/1887. W indeksie także
+1 CONT Katarzyna Mendycka 1907/20 i Wojciech Medycki 1883/17 (bez rodziców; pokrewieństwo nieustalone).
 0 TRLR
