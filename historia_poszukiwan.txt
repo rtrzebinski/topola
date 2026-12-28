@@ -5,7 +5,7 @@ hipotezy. Hipotezy NIE trafiają do Untitled_1.ged (tam tylko twarde dane z doku
 Format wpisu: data sesji, narzędzie/zapytanie, wynik. Nowsze wpisy dopisujemy na końcu danego wątku.
 
 ======================================================================================================
-WĄTEK: Mateusz Trzybiński / Sinczyk (@I0417@), ur. ok. 1805, zm. przed 1860-02-19 – rodzice
+WĄTEK: Mateusz Trzybiński / Sinczyk (@I0332@), ur. ok. 1805, zm. przed 1860-02-19 – rodzice
 ======================================================================================================
 
 Znane z dokumentów (w GED)
@@ -216,7 +216,7 @@ WĄTEK: Weryfikacja dokumentów względem GED (rozbieżności wykryte przy odczy
 
 Sesja 2026-12-27
 - Akt urodzenia Stanisława Trzybińskiego nr 31 (Rdutów 1861): GED miał urodzenie 1861-05-03 i chrzest
-  1861-05-08 (bez źródła), a notatka N0008 mówiła o akcie z 7 kwietnia 1861. Poprawione na podstawie aktu
+  1861-05-08 (bez źródła), a notatka N0007 mówiła o akcie z 7 kwietnia 1861. Poprawione na podstawie aktu
   (urodzenie 1861-04-11, chrzest 1861-04-18).
 - Akt zgonu Jana Staniszewskiego nr 25 (1912): GED miał zgon 1912-08-24 i urodzenie 1855-02-11 (bez
   źródła); akt podaje zgon 1912-08-21, pogrzeb 1912-08-26 i urodzenie 1855-02-09 (dzień mógłby być też
@@ -248,7 +248,7 @@ Sesja 2026-12-27 (c.d. 2) - odpisy skrócone, rodzina Łagutin / Noskiewicz (zdj
 - Do omówienia (GED bez zmian):
   - Eugeniusz Łagutin: odpis zgonu podaje miejsce urodzenia Konin, GED ma Swadzim.
   - Jadwiga: w odpisie zgonu występuje jako Puchalska, rozwiedziona; GED ma ją jako żonę Stanisława
-    Noskiewicza (@F0008@), a odpis zgonu Stanisława podaje żonę Józefę Klarę z d. Piotrowska [?].
+    Noskiewicza (@F0007@), a odpis zgonu Stanisława podaje żonę Józefę Klarę z d. Piotrowska [?].
   - Piotr Łagutin (zm. 1940): odpis podaje rodziców Michał Łagutin i Marianna Żuchel [?], wiek 27 lat
     [?] (GED: ur. 1913), małżonka Florentyna z d. Jaworska (zgodne).
   - Stanisław Noskiewicz: miejsce urodzenia „Polka Raciąż [?]" (GED bez miejsca).
@@ -268,47 +268,47 @@ Sesja 2026-12-27 (c.d. 2) - odpisy skrócone, rodzina Łagutin / Noskiewicz (zdj
   Drohobyczka) zgodne z GED. Imię narzeczonej w dokumencie: Bernardetta (GED: Bernadeta).
   W GED jest tylko ślub cywilny 1958-03-05 Wełtyń (@F0000@); ślub kościelny 1957-10-27 jest nową
   informacją. W 1957 oboje zamieszkali w Wysokiej (parafia Gryfino). Świadkowie: Czesław i Stefan
-  Trzebiński (@I0127@ Czesław ur. 1929, @I0055@ Stefan ur. 1941 - tożsamość potwierdzona przez właściciela bazy).
+  Trzebiński (@I0125@ Czesław ur. 1929, @I0055@ Stefan ur. 1941 - tożsamość potwierdzona przez właściciela bazy).
 
 Porządek nazwisk kobiet w GED (2026-12-27)
 - Poprawiono 55 kobiet, którym błędnie wpisano nazwisko męża jako urodzeniowe: 26 z ojcem w GED
   (rodowe = nazwisko ojca), 29 bez ojca (nazwisko urodzeniowe puste). Dotychczasowe nazwisko zachowane jako
   NAME typu married + notatka przy osobie.
-- Pominięte: @I0019@ Nika Adamska, @I0161@ Maria Trzebińska (Trzybiński), @I0217@ Marzena Staniszewska.
+- Pominięte: @I0019@ Nika Adamska, Maria Trzebińska (Trzybiński), @I0208@ Marzena Staniszewska.
 
 Maria/Maryla Trzebińska (2026-12-28)
 - Nagrobek rodziny Trzebińskich (Leonard zm. 31.05.1936, Stanisław zm. 26.10.1937, Barbara zm. 23.05.1955,
-  Maria zm. 16.10.1992 w wieku 70 lat, Henryk zm. 27.12.2000 w wieku 76 lat): Maria = @I0177@ (dawniej
+  Maria zm. 16.10.1992 w wieku 70 lat, Henryk zm. 27.12.2000 w wieku 76 lat): Maria = @I0168@ (dawniej
   Maryla, ur. 1922). Zdjęcie nagrobka jeszcze nie skatalogowane w doc/ ani w GED.
-- Usunięty błędny rekord @I0161@ Maria Trzebińska (ur. 1971, zm. 16.10.1992, jako dziecko Stanisława i
-  Antoniny): duplikat @I0177@ z błędnym rokiem i rodzicami. Imię @I0177@ zmienione na Maria, Maryla
+- Usunięty błędny rekord Maria Trzebińska (ur. 1971, zm. 16.10.1992, jako dziecko Stanisława i
+  Antoniny): duplikat @I0168@ z błędnym rokiem i rodzicami. Imię @I0168@ zmienione na Maria, Maryla
   zachowana w notatce [?].
 
 Stanisław Sulak (2026-12-28)
-- Nagrobek Stanisława Sulaka (09.05.1921 - 02.10.1982) potwierdził, że @I0285@ (bez imienia) to ten sam
-  człowiek co @I0284@ (mąż Weroniki, @F0098@). Rekordy scalone w @I0284@ (dodana data zgonu).
+- Nagrobek Stanisława Sulaka (09.05.1921 - 02.10.1982) potwierdził, że rekord bez imienia to ten sam
+  człowiek co @I0274@ (mąż Weroniki, @F0087@). Rekordy scalone w @I0274@ (dodana data zgonu).
 
 Linia Zofii Stefańczak (2026-12-28, drzewo z Ancestry, bez dokumentu)
-- Agata (@I0084@, żona Andrzeja Staniszewskiego): nazwisko rodowe Nicpon [?] (wpisane do GED z oznaczeniem).
+- Agata (@I0082@, żona Andrzeja Staniszewskiego): nazwisko rodowe Nicpon [?] (wpisane do GED z oznaczeniem).
   Rok urodzenia w drzewie 1882 (GED 1881, bez zmian).
-- Zofia (@I0085@): przydomek Sophie. Zgon w drzewie 1980, w GED 1989 - bez zmian, do sprawdzenia.
+- Zofia (@I0083@): przydomek Sophie. Zgon w drzewie 1980, w GED 1989 - bez zmian, do sprawdzenia.
 - Agata miała pierwszego męża Michała Koczerę (1880-1910), syn Paul Koczera (1907-1992) z żoną Julią
   Sopel (1912-2008; jej rodzice Mateusz J. Sopel 1889-1971 i Antonina Cieśla 1880-1960). Nie dodane do GED:
   Agata jest powinowatą (żona brata pradziadka Karola), a oni nie są krewnymi.
 
 Czyszczenie pustych rekordów (2026-12-28)
-- Usunięte puste, izolowane rekordy: @I0056@ Henryk i @I0057@ Ryszard Trzebiński (duplikaty @I0125@ i
-  @I0126@), @I0171@ Stefania Trzebińska (@I0188@), @I0132@ Anna Noga (@I0063@), @I0133@ Jakub i @I0134@ Jacek
-  Noga (synowie Anny, w GED jako @I0137@ Jakub Kurek i @I0136@ Jacek Kurek), @I0148@ Jadwiga Tomczak.
+- Usunięte puste, izolowane rekordy: Henryk i Ryszard Trzebiński (duplikaty @I0123@ i
+  @I0124@), Stefania Trzebińska (@I0179@), Anna Noga (@I0061@), Jakub i Jacek
+  Noga (synowie Anny, w GED jako @I0132@ Jakub Kurek i @I0131@ Jacek Kurek), Jadwiga Tomczak.
 - Zostawiony do ustalenia: @I0035@ Genowefa Łagutin (osoba istniała, miejsce w rodzinie nieznane).
 
 Grób Jerzego Trzebińskiego i notatka z Włocławka (2026-12-28, zdjęcia nagrobka i notatki odręcznej)
 - Nagrobek: Jerzy Trzebiński (37 l., zm. 13.05.1995), Ryszard Trzebiński (79 l., zm. 07.02.2006), Stefania
   Trzebińska (87 l., zm. 09.03.2015), Violetta Trzebińska (61 l., zm. 03.01.2022), Tadeusz Jezierski (30 l.,
   zm. 19.06.1956).
-- @I0173@ Violetta: rok urodzenia 1941 -> BET 1960 AND 1961 (z wieku na nagrobku). @I0188@ Stefania: zgon
+- @I0164@ Violetta: rok urodzenia 1941 -> BET 1960 AND 1961 (z wieku na nagrobku). @I0179@ Stefania: zgon
   9 IV 2015 -> 9 III 2015 (nagrobek).
-- Notatka odręczna: ślub Stefana i Violetty 07.06.79; w GED (@F0017@) 7 VI 1975 - bez zmian, do sprawdzenia.
+- Notatka odręczna: ślub Stefana i Violetty 07.06.79; w GED (@F0015@) 7 VI 1975 - bez zmian, do sprawdzenia.
 - Tadeusz Jezierski (zm. 1956) - brak w GED, pokrewieństwo nieznane (grób razem z Trzebińskimi).
 
 2026-12-28 - cleanup GED: ujednolicenie miejsc
@@ -335,7 +335,11 @@ Dokumenty USA: Zofia i Chester Stefańczak, Agata Staniszewska (2026-12-28, nowe
 Otwarte po sesji cleanup GED (2026-12-28)
 - Nagrobki (Czarnik, Sulak, Trzebińscy, grób Jerzego) oraz Tadeusz Jezierski (zm. 1956): do omówienia
   w osobnej sesji katalogowania zdjęć nagrobków.
-- Ślub Stefana i Violetty (@F0017@): 7 VI 1975 w GED vs 07.06.79 w odręcznej notatce - do
+- Ślub Stefana i Violetty (@F0015@): 7 VI 1975 w GED vs 07.06.79 w odręcznej notatce - do
   rozstrzygnięcia później.
-- Agata (@I0084@): urodzenie 1881 w GED vs wiek 70 lat w akcie zgonu 1960 (ok. 1890).
-- Genowefa Łagutin (@I0035@) zostawiona celowo bez powiązań; @I0240@, @I0251@ celowo bez imion.
+- Agata (@I0082@): urodzenie 1881 w GED vs wiek 70 lat w akcie zgonu 1960 (ok. 1890).
+- Genowefa Łagutin (@I0035@) zostawiona celowo bez powiązań; @I0231@, @I0242@ celowo bez imion.
+
+Przenumerowanie ID (2026-12-28)
+- Wszystkie ID w GED przenumerowane bez luk, w kolejności z pliku: INDI I0000-I0342, FAM F0000-F0113,
+  SOUR S0000-S0047, OBJE M0000-M0028, NOTE N0000-N0051. Odwołania w tym pliku zaktualizowane.
