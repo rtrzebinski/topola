@@ -4605,6 +4605,8 @@
 2 DATE 27 OCT 1884
 2 PLAC Wewierz
 2 SOUR @S0026@
+1 FAMC @F0128@
+2 PEDI birth
 1 FAMS @F0100@
 1 CHAN
 2 DATE 22 DEC 2025
@@ -4621,6 +4623,8 @@
 2 DATE 27 OCT 1884
 2 PLAC Wewierz
 2 SOUR @S0026@
+1 FAMC @F0129@
+2 PEDI birth
 1 FAMS @F0100@
 1 CHAN
 2 DATE 22 DEC 2025
@@ -6001,6 +6005,11 @@
 0 @F0100@ FAM
 1 HUSB @I0296@
 1 WIFE @I0297@
+1 MARR
+2 DATE 29 JAN 1865
+2 PLAC Dzierżbice
+2 SOUR @S0085@
+2 NOTE @N0114@
 1 CHIL @I0246@
 1 CHIL @I0387@
 1 CHIL @I0388@
@@ -7981,4 +7990,45 @@
 0 @N0113@ NOTE Wg indeksu Geneteka (bez skanu aktu): uwaga przy akcie urodzenia Stanisława Kowalczyka (1871, Dzierżbice,
 1 CONT akt 37): zawarł związek małżeński z Katarzyną Kasprzak 11.06.1911 we Włoszczowie. Nie widziano aktu ślubu, brak
 1 CONT danych o rodzicach Katarzyny [?].
+0 @I0392@ INDI
+1 NAME Mikołaj /Kowalczyk/
+2 TYPE birth
+2 GIVN Mikołaj
+2 SURN Kowalczyk
+1 SEX M
+1 FAMS @F0128@
+0 @I0393@ INDI
+1 NAME Dominika //
+2 TYPE birth
+2 GIVN Dominika
+1 SEX F
+1 FAMS @F0128@
+0 @I0394@ INDI
+1 NAME Łukasz /Zieliński/
+2 TYPE birth
+2 GIVN Łukasz
+2 SURN Zieliński
+1 SEX M
+1 FAMS @F0129@
+0 @I0395@ INDI
+1 NAME Konstancja //
+2 TYPE birth
+2 GIVN Konstancja
+1 SEX F
+1 FAMS @F0129@
+0 @F0128@ FAM
+1 HUSB @I0392@
+1 WIFE @I0393@
+1 CHIL @I0296@
+0 @F0129@ FAM
+1 HUSB @I0394@
+1 WIFE @I0395@
+1 CHIL @I0297@
+0 @S0085@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Mateusz Kowalczyk i Franciszka Zielińska, 1865, akt 4, parafia Dzierżbice
+1 NOTE @N0114@
+0 @N0114@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 29.01.1865, Dzierżbice, akt 4, Archiwum Państwowe w Łodzi.
+1 CONT Młody: Mateusz Kowalczyk, kawaler, 25 lat, syn Mikołaja i Dominiki. Młoda: Franciszka Zielińska, panna, 30 lat,
+1 CONT córka Łukasza i Konstancji. Nazwiska rodowe Dominiki i Konstancji nie są podane w indeksie. Rodzice
+1 CONT Mikołaj/Dominika i Łukasz/Konstancja wynikają wyłącznie z tego indeksu [?].
 0 TRLR

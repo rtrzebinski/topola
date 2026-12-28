@@ -72,6 +72,10 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   z indeksu: `SOUR` (`TITL` opisuje indeks, np. „Indeks Geneteka: urodzenie, parafia X, akt nr Y”, bez `OBJE`)
   i `NOTE` z zaznaczeniem „dane z indeksu, bez skanu aktu [?]”. Obowiązuje zasada konsultacji GED poniżej.
   Hipotezy (np. domniemane pokrewieństwo bez dowodu w indeksie) nadal tylko w `historia_poszukiwan.txt`.
+  Stałe pozwolenie użytkownika: wszystko, co wprost wynika z indeksów i nie jest hipotezą (rodzice, rodzeństwo,
+  małżonkowie, daty, miejsca), dodawaj do GED od razu po wyszukaniu, bez osobnego pytania, a potem podaj
+  jednolinijkowe podsumowanie i wiadomość commita. Nie dodawaj linii opartych na domyśle (np. zbieżność imion bez
+  potwierdzenia), te zapisuj w historii z oznaczeniem [?].
 - Przy niepewnym odczycie OCR (nazwiska, daty) nie pomijaj danych: wpisz formę z dokumentu jako podstawową, a
   wcześniejszy lub alternatywny wariant opisz w notatce z oznaczeniem niepewności (np. `[?]`), nie jako `aka`.
   Niczego nie usuwaj bez śladu.
