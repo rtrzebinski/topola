@@ -6002,6 +6002,10 @@
 1 HUSB @I0296@
 1 WIFE @I0297@
 1 CHIL @I0246@
+1 CHIL @I0387@
+1 CHIL @I0388@
+1 CHIL @I0389@
+1 CHIL @I0390@
 1 CHAN
 2 DATE 22 DEC 2025
 3 TIME 09:10:03
@@ -7885,4 +7889,96 @@
 1 CONT Włocławku. Przypisanie do rodziny Stanisława i Antoniny nie wynika z indeksu, tylko z imienia, roku i miejsca [?].
 0 @N0108@ NOTE Nazwa cmentarza (Cmentarz Komunalny we Włocławku) wg indeksu Find a Grave w FamilySearch (wpis Stanisława
 1 CONT Trzebińskiego, bez zdjęcia, memorial 263950825); nie wynika z napisów na nagrobku [?].
+0 @I0387@ INDI
+1 NAME Franciszek /Kowalczyk/
+2 TYPE birth
+2 GIVN Franciszek
+2 SURN Kowalczyk
+1 SEX M
+1 BIRT
+2 DATE 31 AUG 1865
+2 PLAC Dzierżbice
+2 SOUR @S0081@
+2 NOTE @N0109@
+1 FAMC @F0100@
+2 PEDI birth
+0 @I0388@ INDI
+1 NAME Wincenty /Kowalczyk/
+2 TYPE birth
+2 GIVN Wincenty
+2 SURN Kowalczyk
+1 SEX M
+1 BIRT
+2 DATE 28 MAY 1868
+2 PLAC Dzierżbice
+2 SOUR @S0082@
+2 NOTE @N0110@
+1 FAMC @F0100@
+2 PEDI birth
+0 @I0389@ INDI
+1 NAME Stanisław /Kowalczyk/
+2 TYPE birth
+2 GIVN Stanisław
+2 SURN Kowalczyk
+1 SEX M
+1 BIRT
+2 DATE 2 APR 1871
+2 PLAC Dzierżbice
+2 SOUR @S0083@
+2 NOTE @N0111@
+1 FAMC @F0100@
+2 PEDI birth
+1 FAMS @F0127@
+0 @I0390@ INDI
+1 NAME Marianna /Kowalczyk/
+2 TYPE birth
+2 GIVN Marianna
+2 SURN Kowalczyk
+1 SEX F
+1 BIRT
+2 DATE 29 JAN 1874
+2 PLAC Dzierżbice
+2 SOUR @S0084@
+2 NOTE @N0112@
+1 FAMC @F0100@
+2 PEDI birth
+0 @I0391@ INDI
+1 NAME Katarzyna /Kasprzak/
+2 TYPE birth
+2 GIVN Katarzyna
+2 SURN Kasprzak
+1 SEX F
+1 FAMS @F0127@
+0 @F0127@ FAM
+1 HUSB @I0389@
+1 WIFE @I0391@
+1 MARR
+2 DATE 11 JUN 1911
+2 PLAC Włoszczowa
+2 SOUR @S0083@
+2 NOTE @N0113@
+0 @S0081@ SOUR
+1 TITL Indeks Geneteka: urodzenie Franciszka Kowalczyka, 1865, akt 72, parafia Dzierżbice
+1 NOTE @N0109@
+0 @S0082@ SOUR
+1 TITL Indeks Geneteka: urodzenie Wincentego Kowalczyka, 1868, akt 35, parafia Dzierżbice
+1 NOTE @N0110@
+0 @S0083@ SOUR
+1 TITL Indeks Geneteka: urodzenie Stanisława Kowalczyka, 1871, akt 37, parafia Dzierżbice (z adnotacją o ślubie 1911)
+1 NOTE @N0111@
+0 @S0084@ SOUR
+1 TITL Indeks Geneteka: urodzenie Marianny Kowalczyk, 1874, akt 9, parafia Dzierżbice
+1 NOTE @N0112@
+0 @N0109@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 31.08.1865, Dzierżbice, akt 72, rodzice Mateusz i Franciszka
+1 CONT z Zielińskich. Archiwum Państwowe w Łodzi. Przypisanie do rodziny Mateusza i Franciszki wynika z imion rodziców w
+1 CONT indeksie [?].
+0 @N0110@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 28.05.1868, Dzierżbice, akt 35, rodzice Mateusz i Franciszka
+1 CONT z Zielińskich. Archiwum Diecezjalne w Łowiczu. Przypisanie do rodziny wynika z imion rodziców w indeksie [?].
+0 @N0111@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 02.04.1871, Dzierżbice, akt 37, rodzice Mateusz i Franciszka
+1 CONT z Zielińskich. Archiwum Diecezjalne w Łowiczu. Przypisanie do rodziny wynika z imion rodziców w indeksie [?].
+0 @N0112@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 29.01.1874, Dzierżbice, akt 9, rodzice Mateusz i Franciszka
+1 CONT z Zielińskich. Archiwum Diecezjalne w Łowiczu. Przypisanie do rodziny wynika z imion rodziców w indeksie [?].
+0 @N0113@ NOTE Wg indeksu Geneteka (bez skanu aktu): uwaga przy akcie urodzenia Stanisława Kowalczyka (1871, Dzierżbice,
+1 CONT akt 37): zawarł związek małżeński z Katarzyną Kasprzak 11.06.1911 we Włoszczowie. Nie widziano aktu ślubu, brak
+1 CONT danych o rodzicach Katarzyny [?].
 0 TRLR
