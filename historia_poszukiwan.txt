@@ -718,3 +718,11 @@ Geneteka: inne województwa (łódzkie, śląskie) i sprostowanie (2026-12-28)
   aliasu "Sinczyk". Mateusz (ur. ok. 1805) mógłby być synem Mathiasa; brak jego aktu urodzenia w indeksie.
 - Do sprawdzenia: urodzenia 1803-1808 parafia Września/Kaźmierz pod nazwiskiem Sinczyk/Cybinski/Trzybiński;
   Franciszka Nathkowska ur. ok. 1809 (Chocicka).
+
+Geneteka: Mateusz Sinczyk/Cybinski, urodzenia 1800-1810, wielkopolskie (2026-12-28)
+- Sinczyk Mateusz: brak wyników. Cybinski Mateusz: tylko Ursula Trzybińska (alias Cybinski), Małe Gutowo
+  1808, akt 89 (rodzice Mathias i Regina), plus niezwiązane Cyba (Pruślin 1870, 1873).
+- Wniosek: urodzenia Mateusza (ur. ok. 1803-1805) nie ma w indeksie; trop Mathias + Regina nadal tylko
+  hipoteza [?]. Dalsze kroki wymagałyby skanów (parafia Kaźmierz 1803-1807, Września) lub Full Text.
+- Akt z Rzejowic 1805 (Mathias, syn Thomasa i Elisabethy Kuna "Trzebienskich", Tworowice, nr 22,
+  FamilySearch 33SQ-GPWM-381): oglądany, odrzucony jako kandydat (daleko, brak powiązania) [?].
