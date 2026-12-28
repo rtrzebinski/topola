@@ -424,3 +424,28 @@ Odręczne drzewo Ilony Górki w GED (2026-12-28)
 - Rozbieżność nierozstrzygnięta: żona Michała Jarzębskiego Katarzyna (GED) vs Nina (drzewo, ołówek).
 - Rodzina Bronczyk z drzewa nie wprowadzona do GED (powiązanie nieznane).
 - Pytanie do ustalenia w rodzinie: kto jest drugim mężem/pierwszą żoną w rodzinie Czarników (Wiktoria).
+
+Zrzuty ekranu "Bartłomiej Staniszewski" (Geneteka, parafia Dubiecko; pliki z 2026-09-30) (2026-12-28)
+- Zapytanie: staniszewski bartłomiej, parafia Dubiecko (województwo podkarpackie). Wszystkie dane z tych
+  zrzutów (6 plików) są już w GED jako indeksy (S0005 zgon nr 17, S0006 małżeństwo nr 5 itd.).
+- Wyniki: ślub Bartłomieja Staniszewskiego i Katarzyny Hendzel 1809 (nr 5); dzieci (Drohobyczka / Huta
+  Drohobycka): Marcin 1810/32 (zm. 1810/27), Jadwiga 1813/25, Wojciech 1816/10, Jan 1819/9 (matka też
+  "Henzel Hendzel"), Tomasz 1821/46, Anna 1824/21 (zm. 1853/87), Szymon 1826/28, Maria 1829/25. Małżeństwa:
+  Tomasz + Zofia Daraż 1842/9, Szymon + Katarzyna Osiadły 1851/11, Maria + Wawrzyniec Jasiewicz 1858/6.
+- Zgon Bartłomieja: 1833/17 (19.02.1833, str. 624, sygn. 71/T. 7); zgon 1819/4 to inny Bartłomiej (dzieci
+  rodziły się do 1829).
+- Zgon 1823/6: Magdalena Staniszewska, wdowa po Andrzeju Staniszewskim (str. 582, sygn. 71/T. 7,
+  23.02.1823); nie wiadomo, czy to rodzina Bartłomieja.
+- Hipotezy do sprawdzenia (nie do GED):
+  - Rodzice Bartłomieja: zgony w Drohobyczce Walenty (1787/25, ojciec Andrzej), Tomasz (1788/12 i 1792/12,
+    ojciec Andrzej), Andrzej (1813/21), Wojciech Stanczewski (1804/27, rodzice Andrzej i Magdalena) oraz
+    Magdalena, wdowa po Andrzeju (1823/6). Bartłomiej mógł być synem Andrzeja i Magdaleny; imię syna Tomasz
+    i Wojciech pasuje do rodziny. Szukać chrztu Bartłomieja (ur. ok. 1770-1785) w Dubiecku (księgi od 1784,
+    więc może być przed zakresem indeksu) oraz akt zgonu 1823/6 (wiek, rodzice, rodzina).
+  - Siostra Bartłomieja? Zgon Katarzyny Staniszewskiej 1812/24 (córka Bartłomieja, bez matki) może
+    dotyczyć dziecka Bartłomieja lub jego siostry; sprawdzić akt.
+  - Katarzyna Osiadły (żona Szymona 1851, rodzice Józef i Maria Żurawska) oraz Anna Żurawska (żona Jana
+    Staniszewskiego, ślub 1880) i Anna Żurawska (matka Agnieszki Mendyckiej): powtarza się nazwisko
+    Żurawska; możliwe powiązania rodzinne, do sprawdzenia w aktach 1851/11 i ślubu 1880.
+  - Wawrzyniec Jasiewicz (rodzice Marcin i Agnieszka Kustra), żona Maria: potomkowie nieznani, kuzyni.
+  - Zgon Tomasza Staniszewskiego 1826/43 (matka Anna Staniszewska) to inna rodzina; nie dotyczy.
