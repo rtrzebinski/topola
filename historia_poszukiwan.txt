@@ -704,3 +704,17 @@ Geneteka (wielkopolskie): Nadkowska/Natkowska (2026-12-28)
   Mateusz + Łucja Trzebińska (Barbara 1795, Maria Magdalena 1798), Mateusz Trzebinski ur. 1835 (akt 62),
   Antonina Nadkowska 1812. Brak dowodu na związek z Mateuszem z Barda (ur. ok. 1803).
 - Do sprawdzenia: urodzenia Mateusza Trzybińskiego 1799-1810 w całej Polsce (wszystkie województwa).
+
+Geneteka: inne województwa (łódzkie, śląskie) i sprostowanie (2026-12-28)
+- Urodzenia Mateusz Trzybiński/Trzebiński 1799-1810 w innych województwach: nic pasującego. Jedyny
+  luźny kandydat: Mathias Trzebienski ur. 1805-09-29, Tworowice (parafia Rzejowice, Archiwum
+  Archidiecezjalne Częstochowa), ojciec Thomas, matka Elisabetha Kuna - mało prawdopodobny (daleko, brak
+  powiązania z Wielkopolską) [?]. Reszta (Trzeba, Złoczew; Trzebiński, Siemkowice, Chełmo) to inne rodziny.
+- SPROSTOWANIE: ślub Mateusza i Franciszki już mamy (doc/1834_10_05_..._akt_malzenstwa_28, Września):
+  Mateusz Sinczyk alias Trzybiński, 29 lat, mediastinus z Chociczy; Franciszka Nathkowska, 25 lat,
+  z Chociczki. Geneteka go nie ma, ale akt jest w doc/.
+- Wzmocniona hipoteza [?]: Mathias + Regina/Ludovica Wronska mieszkali w Chocicy (parafia Września)
+  1810-1816, a Mateusz mieszkał tam w 1834. Zapis "Cybinski" przy Ursuli 1808 (Małe Gutowo) pasuje do
+  aliasu "Sinczyk". Mateusz (ur. ok. 1805) mógłby być synem Mathiasa; brak jego aktu urodzenia w indeksie.
+- Do sprawdzenia: urodzenia 1803-1808 parafia Września/Kaźmierz pod nazwiskiem Sinczyk/Cybinski/Trzybiński;
+  Franciszka Nathkowska ur. ok. 1809 (Chocicka).
