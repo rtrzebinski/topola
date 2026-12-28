@@ -500,3 +500,19 @@ Folder "Tomasz Staniszewski" (Geneteka Dubiecko, 3 zrzuty) (2026-12-28)
   zakres od 1784 - może być pierwsze dzieci w 1784?); szukać "bartłomiej" z ojcem Andrzej w urodzeniach
   1784-1800 (nie było w zapytaniach "tomasz"/"jan"/"bartłomiej" dla urodzeń - Bartłomiej tylko
   małżeństwo i zgony).
+
+DO ZROBIENIA PÓŹNIEJ (linia Karol -> Jan -> Tomasz -> Bartłomiej, ocena pewności ok. 90-95%) (2026-12-28)
+- Najsłabsze ogniwo: Tomasz (ur. 1821) -> Bartłomiej, oparte tylko na indeksach Geneteka (ślub 1842/9 i
+  urodzenie 1821/46). Skany podniosłyby pewność do ok. 99%.
+- Skan aktu małżeństwa Tomasza i Zofii Daraż, Dubiecko 1842, akt 9 (rodzice, wiek, miejsce urodzenia).
+- Skan aktu urodzenia Tomasza, Dubiecko 1821, akt 46 (Drohobyczka).
+- Skan aktu urodzenia Jana, Dubiecko 1855, akt 6 (Huta): dokładna data (9 czy 8 lutego), dane rodziców.
+- Skan aktu zgonu Tomasza, Dubiecko 1885, akt 22 (Drohobyczka): wiek, żona Zofia, rodzice.
+- Urodzenie Bartłomiej Staniszewski (Geneteka, urodzenia, Dubiecko, bez zakresu lat, ojciec Andrzej?): ok.
+  1780-1784, księgi indeksowane od 1784.
+- Skan aktu małżeństwa Bartłomieja i Katarzyny Hendzel, Dubiecko 1809, akt 5 (rodzice Bartłomieja).
+- Skan aktu zgonu Bartłomieja, Dubiecko 1833, akt 17 (str. 624, sygn. 71/T. 7): wiek, rodzice, żona.
+- Skan aktu zgonu Magdaleny Staniszewskiej (z Stadników), Dubiecko 1823, akt 6 (str. 582, sygn. 71/T. 7):
+  wdowa po Andrzeju; wiek i dzieci (czy Bartłomiej jest synem).
+- Gdzie: szukajwarchiwach.gov.pl (AP Przemyśl, parafia rzymskokatolicka Dubiecko; sygnatury skanów podaje
+  Geneteka w kolumnie Uwagi i przyciskach SKAN/A).
