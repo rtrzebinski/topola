@@ -478,3 +478,25 @@ Folder "Jan Staniszewski" (Geneteka Dubiecko, akt zgonu 25/1912, 2 zrzuty tekstu
   doc/1912_08_21_staniszewski_jan_akt_zgonu_25.txt (to ten sam plik jpg).
 - Dom 18 (Huta) w 1912 vs 17 (Drohobyczka) w 1904 w akcie Karola: miejsce zamieszkania mogło się zmienić
   lub numeracja różni się między Hutą a Drohobyczką; do sprawdzenia (AI twierdziło, że to ten sam numer).
+
+Folder "Tomasz Staniszewski" (Geneteka Dubiecko, 3 zrzuty) (2026-12-28)
+- Zapytanie: staniszewski tomasz, Dubiecko (urodzenia 17 wierszy, małżeństwa 1, zgony 10).
+- Dzieci Tomasza i Zofii Daraż (Huta / Drohobyczka), urodzenia: Maria 1844/1, Anna 1846/8 (zm. 1846/14),
+  Rozalia 1847/28, Katarzyna 1850/6 (zm. 1851/17), Józef 1852/9, Jan 1855/6, Wincenty 1858/4, Justyna
+  1860/14, Katarzyna 1862/31 (zm. 1862/24 - numer zgonu niższy niż urodzenia, do sprawdzenia), Karol
+  1863/51, Maria 1866/20 (zm. Marianna 1866/15, Huta), Katarzyna 1867/54, Agnieszka 1870/7. W GED tylko
+  Jan. Zgon Katarzyny 1862/24 i Rozalii 1887/37 (ojciec Tomasz, bez matki) - zgony 1887/37 prawdopodobnie
+  dotyczą Rozalii z 1847 r. [hipoteza].
+- Małżeństwo 1842/9: Tomasz Staniszewski (rodzice Bartłomiej i Katarzyna Hendzel) + Zofia Darasz (rodzice
+  Jan i Barbara Pinkowicz). Indeks podaje oboje rodziców - GED ma ich (Jan Daraż, Barbara Pinkowicz).
+- Zgon 1885/22 Tomasz Staniszewski, Drohobyczka (indeks bez rodziców; dostępny SKAN). Możliwy zgon Tomasza
+  ur. 1821 (wiek ok. 64) [hipoteza]; sprawdzić skan: wiek, żona Zofia, rodzice. Zgon Zofii Daraż nie
+  znaleziony (nie szukano po nazwisku Staniszewska + Zofia, po 1870).
+- Rodzina Andrzeja i Magdaleny Stadnik (Drohobyczka): urodzenia Tomasz 1785/39 (zm. 1788/12) i Tomasz
+  1788/39 (zm. 1792/12; imię powtórzone po zgonie pierwszego), Jan 1801/43, zgony Walenty 1787/25 i
+  Wojciech 1804/27 (Stanczewski). Hipoteza: dzieci Bartłomieja (Wojciech 1816, Jan 1819, Tomasz 1821)
+  noszą imiona braci Bartłomieja z rodziny Andrzeja i Magdaleny - przemawia za tym, że Bartłomiej jest
+  synem Andrzeja i Magdaleny (nie dowód). Szukać urodzenia Bartłomieja (ur. ok. 1780-1784, w indeksie
+  zakres od 1784 - może być pierwsze dzieci w 1784?); szukać "bartłomiej" z ojcem Andrzej w urodzeniach
+  1784-1800 (nie było w zapytaniach "tomasz"/"jan"/"bartłomiej" dla urodzeń - Bartłomiej tylko
+  małżeństwo i zgony).
