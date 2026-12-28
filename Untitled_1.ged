@@ -641,9 +641,11 @@
 2 DATE 7 MAR 2023
 3 TIME 14:54:18
 0 @I0033@ INDI
-1 NAME Celina //
+1 NAME Celina /Osiadła/
 2 TYPE birth
 2 GIVN Celina
+2 SURN Osiadła
+2 SOUR @S0057@
 1 NAME Celina /Noga/
 2 TYPE married
 2 GIVN Celina
@@ -653,7 +655,7 @@
 2 DATE 5 JUL 1963
 2 PLAC Dynów
 1 FAMS @F0039@
-1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Noga); rodowe nieznane.
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Noga); rodowe wg odręcznego drzewa Ilony Górki.
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 20:24:02
@@ -1138,6 +1140,7 @@
 2 GIVN Joanna
 2 SURN Jarzębska
 1 SEX F
+1 NOTE @N0063@
 1 FAMC @F0013@
 2 PEDI birth
 1 FAMS @F0042@
@@ -1266,6 +1269,8 @@
 1 BIRT
 2 DATE 21 MAR 1970
 2 PLAC Kraków
+1 FAMC @F0116@
+2 PEDI birth
 1 FAMS @F0017@
 1 CHAN
 2 DATE 5 MAR 2023
@@ -1912,9 +1917,11 @@
 2 DATE 4 NOV 2023
 3 TIME 14:41:36
 0 @I0110@ INDI
-1 NAME Genowefa //
+1 NAME Genowefa /Najda/
 2 TYPE birth
 2 GIVN Genowefa
+2 SURN Najda
+2 SOUR @S0057@
 1 NAME Genowefa /Czarnik/
 2 TYPE married
 2 GIVN Genowefa
@@ -1923,7 +1930,7 @@
 1 BIRT
 2 DATE 5 AUG 1967
 1 FAMS @F0030@
-1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Czarnik); rodowe nieznane.
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Czarnik); rodowe wg odręcznego drzewa Ilony Górki.
 1 CHAN
 2 DATE 12 NOV 2023
 3 TIME 09:30:55
@@ -1935,6 +1942,8 @@
 1 SEX M
 1 BIRT
 2 DATE 10 SEP 1967
+1 FAMC @F0118@
+2 PEDI birth
 1 FAMS @F0028@
 1 CHAN
 2 DATE 12 NOV 2023
@@ -2339,6 +2348,7 @@
 2 GIVN Katarzyna
 2 SURN Jarzębska
 1 SEX F
+1 NOTE @N0065@
 1 FAMS @F0043@
 1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Jarzębska); rodowe nieznane.
 1 CHAN
@@ -2362,6 +2372,7 @@
 2 GIVN Karol
 2 SURN Mendycki
 1 SEX M
+1 NOTE @N0067@
 1 BIRT
 2 DATE 15 AUG 1875
 2 PLAC Huta
@@ -3098,6 +3109,7 @@
 2 GIVN Anna
 2 SURN Mendycka
 1 SEX F
+1 NOTE @N0066@
 1 FAMC @F0050@
 2 PEDI birth
 1 CHAN
@@ -3337,16 +3349,18 @@
 2 DATE 11 MAR 2023
 3 TIME 09:26:51
 0 @I0206@ INDI
-1 NAME Grażyna //
+1 NAME Grażyna /Stadnik/
 2 TYPE birth
 2 GIVN Grażyna
+2 SURN Stadnik
+2 SOUR @S0057@
 1 NAME Grażyna /Noga/
 2 TYPE married
 2 GIVN Grażyna
 2 SURN Noga
 1 SEX F
 1 FAMS @F0041@
-1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Noga); rodowe nieznane.
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Noga); rodowe wg odręcznego drzewa Ilony Górki.
 1 CHAN
 2 DATE 10 MAR 2023
 3 TIME 19:42:31
@@ -3439,16 +3453,18 @@
 2 DATE 4 NOV 2023
 3 TIME 20:15:53
 0 @I0213@ INDI
-1 NAME Edyta //
+1 NAME Edyta /Poręba/
 2 TYPE birth
 2 GIVN Edyta
+2 SURN Poręba
+2 SOUR @S0057@
 1 NAME Edyta /Murawska/
 2 TYPE married
 2 GIVN Edyta
 2 SURN Murawska
 1 SEX F
 1 FAMS @F0065@
-1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Murawska); rodowe nieznane.
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Murawska); rodowe wg odręcznego drzewa Ilony Górki [?].
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 09:21:49
@@ -4236,9 +4252,11 @@
 2 DATE 5 NOV 2023
 3 TIME 08:52:54
 0 @I0272@ INDI
-1 NAME Ewelina //
+1 NAME Ewelina /Duda/
 2 TYPE birth
 2 GIVN Ewelina
+2 SURN Duda
+2 SOUR @S0057@
 1 NAME Ewelina /Kmiecik/
 2 TYPE married
 2 GIVN Ewelina
@@ -4247,7 +4265,7 @@
 1 BIRT
 2 DATE 2 APR 1995
 1 FAMS @F0085@
-1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Kmiecik); rodowe nieznane.
+1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Kmiecik); rodowe wg odręcznego drzewa Ilony Górki.
 1 CHAN
 2 DATE 19 NOV 2023
 3 TIME 12:35:06
@@ -4355,9 +4373,11 @@
 2 DATE 2 DEC 2023
 3 TIME 16:37:30
 0 @I0281@ INDI
-1 NAME Danuta //
+1 NAME Danuta /Jasińska/
 2 TYPE birth
 2 GIVN Danuta
+2 SURN Jasińska
+2 SOUR @S0057@
 1 SEX F
 1 FAMS @F0090@
 1 CHAN
@@ -5392,6 +5412,7 @@
 2 DATE 10 MAR 2023
 3 TIME 19:42:31
 0 @F0042@ FAM
+1 HUSB @I0343@
 1 WIFE @I0062@
 1 CHIL @I0137@
 1 CHAN
@@ -5787,6 +5808,7 @@
 3 TIME 12:33:54
 0 @F0088@ FAM
 1 HUSB @I0114@
+1 WIFE @I0344@
 1 CHIL @I0275@
 1 CHIL @I0276@
 1 CHAN
@@ -6914,4 +6936,353 @@
 1 CONT Napisy: Stanisław Sulak * 09.05.1921 † 02.10.1982. Daty zgodne z bazą. Cmentarz nieznany.
 0 @N0061@ NOTE Szczegóły odczytu nagrobka (tablicy) Andrzeja Czarnika
 1 CONT Napisy: Andrzej Czarnik ur. 25 11 1911, zm. 18 02 1981. Daty zgodne z bazą. Cmentarz nieznany.
+0 @S0057@ SOUR
+1 TITL Odręczne drzewo rodzinne Ilony Górki (2023)
+1 OBJE @M0038@
+1 NOTE @N0080@
+0 @M0038@ OBJE
+1 FILE inne/2023_11_03_gorka_ilona_drzewo_rodzinne.jpg
+2 FORM jpeg
+2 TITL Odręczne drzewo rodzinne Ilony Górki (2023)
+0 @N0063@ NOTE W rodzinie używane imię Jolanta (wg Roberta Trzebińskiego; w dowodzie Joanna). Odręczne drzewo Ilony Górki
+1 CONT podaje „Jolanta + Leszek Jastrzębski"; nazwisko męża wg Roberta: Jarzębski.
+0 @N0064@ NOTE Imię Leszek z odręcznego drzewa Ilony Górki [?] (tam nazwisko Jastrzębski); nazwisko Jarzębski wg
+1 CONT Roberta Trzebińskiego.
+0 @I0343@ INDI
+1 NAME Leszek /Jarzębski/
+2 TYPE birth
+2 GIVN Leszek
+2 SURN Jarzębski
+1 SEX M
+1 FAMS @F0042@
+1 SOUR @S0057@
+1 NOTE @N0064@
+0 @N0065@ NOTE Odręczne drzewo Ilony Górki podaje żonę Michała jako Nina (wpis ołówkiem, dopisany później) [?].
+0 @N0066@ NOTE Odręczne drzewo Ilony Górki podaje imię Hanna [?].
+0 @N0067@ NOTE Odręczne drzewo Ilony Górki podaje „Jan Mendycki" (żona Maria, poprawiona na Anna). Imię Karol wg pamięci
+1 CONT Bernadety Trzebińskiej (z d. Staniszewskiej), potwierdzone przez Roberta Trzebińskiego.
+0 @N0068@ NOTE Na odręcznym drzewie Ilony Górki przy dzieciach Andrzeja Czarnika (Teresa, Edward) dopisek „(Wiktoria)"; zapewne
+1 CONT pierwsza żona Andrzeja i matka Teresy i Edwarda [?]. Nazwisko nieznane.
+0 @I0344@ INDI
+1 NAME Wiktoria //
+2 TYPE birth
+2 GIVN Wiktoria
+1 SEX F
+1 FAMS @F0088@
+1 SOUR @S0057@
+1 NOTE @N0068@
+0 @I0345@ INDI
+1 NAME Mieczysław /Midowicz/
+2 TYPE birth
+2 GIVN Mieczysław
+2 SURN Midowicz
+1 SEX M
+1 FAMS @F0114@
+1 SOUR @S0057@
+0 @I0346@ INDI
+1 NAME Krystyna //
+2 TYPE birth
+2 GIVN Krystyna
+1 SEX F
+1 FAMS @F0114@
+1 SOUR @S0057@
+0 @I0347@ INDI
+1 NAME Maciej /Midowicz/
+2 TYPE birth
+2 GIVN Maciej
+2 SURN Midowicz
+1 SEX M
+1 FAMC @F0114@
+2 PEDI birth
+1 FAMS @F0116@
+1 SOUR @S0057@
+0 @I0348@ INDI
+1 NAME Józef //
+2 TYPE birth
+2 GIVN Józef
+1 SEX M
+1 FAMS @F0115@
+1 SOUR @S0057@
+0 @I0349@ INDI
+1 NAME Katarzyna //
+2 TYPE birth
+2 GIVN Katarzyna
+1 SEX F
+1 FAMS @F0115@
+1 SOUR @S0057@
+0 @I0350@ INDI
+1 NAME Maria /Mika/
+2 TYPE birth
+2 GIVN Maria
+2 SURN Mika
+1 SEX F
+1 FAMC @F0115@
+2 PEDI birth
+1 FAMS @F0116@
+1 SOUR @S0057@
+0 @I0351@ INDI
+1 NAME Katarzyna /Midowicz/
+2 TYPE birth
+2 GIVN Katarzyna
+2 SURN Midowicz
+1 SEX F
+1 FAMC @F0116@
+2 PEDI birth
+1 SOUR @S0057@
+0 @F0114@ FAM
+1 HUSB @I0345@
+1 WIFE @I0346@
+1 CHIL @I0347@
+1 SOUR @S0057@
+0 @F0115@ FAM
+1 HUSB @I0348@
+1 WIFE @I0349@
+1 CHIL @I0350@
+1 SOUR @S0057@
+0 @N0069@ NOTE Rodzice Pawła Midowicza wg odręcznego drzewa Ilony Górki [?] (układ strzałek niepewny).
+0 @F0116@ FAM
+1 HUSB @I0347@
+1 WIFE @I0350@
+1 CHIL @I0070@
+1 CHIL @I0351@
+1 SOUR @S0057@
+1 NOTE @N0069@
+0 @N0070@ NOTE Matka Jacka Kmiecika wg odręcznego drzewa Ilony Górki [?]; nazwisko rodowe nieznane.
+0 @I0352@ INDI
+1 NAME Maria //
+2 TYPE birth
+2 GIVN Maria
+1 NAME Maria /Kmiecik/
+2 TYPE married
+2 GIVN Maria
+2 SURN Kmiecik
+1 SEX F
+1 FAMC @F0117@
+2 PEDI birth
+1 FAMS @F0118@
+1 SOUR @S0057@
+1 NOTE @N0070@
+0 @I0353@ INDI
+1 NAME Bolesław //
+2 TYPE birth
+2 GIVN Bolesław
+1 SEX M
+1 FAMC @F0117@
+2 PEDI birth
+1 FAMS @F0119@
+1 SOUR @S0057@
+0 @I0354@ INDI
+1 NAME Teresa //
+2 TYPE birth
+2 GIVN Teresa
+1 SEX F
+1 FAMS @F0119@
+1 SOUR @S0057@
+0 @I0355@ INDI
+1 NAME Halina //
+2 TYPE birth
+2 GIVN Halina
+1 NAME Halina /Kasprzyk/
+2 TYPE married
+2 GIVN Halina
+2 SURN Kasprzyk
+1 SEX F
+1 FAMC @F0119@
+2 PEDI birth
+1 FAMS @F0120@
+1 SOUR @S0057@
+0 @I0356@ INDI
+1 NAME Kazimierz /Kasprzyk/
+2 TYPE birth
+2 GIVN Kazimierz
+2 SURN Kasprzyk
+1 SEX M
+1 FAMS @F0120@
+1 SOUR @S0057@
+0 @I0357@ INDI
+1 NAME Bogdan //
+2 TYPE birth
+2 GIVN Bogdan
+1 SEX M
+1 FAMC @F0119@
+2 PEDI birth
+1 FAMS @F0121@
+1 SOUR @S0057@
+0 @I0358@ INDI
+1 NAME Halina /Sobota/
+2 TYPE birth
+2 GIVN Halina
+2 SURN Sobota
+1 SEX F
+1 FAMS @F0121@
+1 SOUR @S0057@
+0 @I0359@ INDI
+1 NAME Adam //
+2 TYPE birth
+2 GIVN Adam
+1 SEX M
+1 FAMC @F0121@
+2 PEDI birth
+1 SOUR @S0057@
+0 @N0071@ NOTE Nazwisko Maścidło odczytane niepewnie [?].
+0 @I0360@ INDI
+1 NAME Marta //
+2 TYPE birth
+2 GIVN Marta
+1 NAME Marta /Maścidło/
+2 TYPE married
+2 GIVN Marta
+2 SURN Maścidło
+1 SEX F
+1 FAMC @F0120@
+2 PEDI birth
+1 FAMS @F0122@
+1 SOUR @S0057@
+1 NOTE @N0071@
+0 @N0072@ NOTE Nazwisko odczytane niepewnie [?].
+0 @I0361@ INDI
+1 NAME Wojtek /Maścidło/
+2 TYPE birth
+2 GIVN Wojtek
+2 SURN Maścidło
+1 SEX M
+1 FAMS @F0122@
+1 SOUR @S0057@
+1 NOTE @N0072@
+0 @I0362@ INDI
+1 NAME Monika //
+2 TYPE birth
+2 GIVN Monika
+1 SEX F
+1 FAMC @F0120@
+2 PEDI birth
+1 FAMS @F0123@
+1 SOUR @S0057@
+0 @I0363@ INDI
+1 NAME Piotrek //
+2 TYPE birth
+2 GIVN Piotrek
+1 SEX M
+1 FAMS @F0123@
+1 SOUR @S0057@
+0 @N0073@ NOTE Wpis ołówkiem, dopisany później [?].
+0 @I0364@ INDI
+1 NAME Kacper //
+2 TYPE birth
+2 GIVN Kacper
+1 SEX M
+1 FAMC @F0123@
+2 PEDI birth
+1 SOUR @S0057@
+1 NOTE @N0073@
+0 @N0074@ NOTE Wpis ołówkiem, dopisany później [?].
+0 @I0365@ INDI
+1 NAME Krystian //
+2 TYPE birth
+2 GIVN Krystian
+1 SEX M
+1 FAMC @F0123@
+2 PEDI birth
+1 SOUR @S0057@
+1 NOTE @N0074@
+0 @I0366@ INDI
+1 NAME Ewa //
+2 TYPE birth
+2 GIVN Ewa
+1 SEX F
+1 FAMC @F0120@
+2 PEDI birth
+1 FAMS @F0124@
+1 SOUR @S0057@
+0 @N0075@ NOTE Wpis ołówkiem, dopisany później; nazwisko niepewne [?].
+0 @I0367@ INDI
+1 NAME Stanisław /Krawczyk/
+2 TYPE birth
+2 GIVN Stanisław
+2 SURN Krawczyk
+1 SEX M
+1 FAMS @F0124@
+1 SOUR @S0057@
+1 NOTE @N0075@
+0 @N0076@ NOTE Wpis ołówkiem, dopisany później; nazwisko niepewne [?].
+0 @I0368@ INDI
+1 NAME Dominik /Krawczyk/
+2 TYPE birth
+2 GIVN Dominik
+2 SURN Krawczyk
+1 SEX M
+1 FAMC @F0124@
+2 PEDI birth
+1 SOUR @S0057@
+1 NOTE @N0076@
+0 @N0077@ NOTE Wpis ołówkiem, dopisany później; nazwisko niepewne [?].
+0 @I0369@ INDI
+1 NAME Daniel /Krawczyk/
+2 TYPE birth
+2 GIVN Daniel
+2 SURN Krawczyk
+1 SEX M
+1 FAMC @F0124@
+2 PEDI birth
+1 SOUR @S0057@
+1 NOTE @N0077@
+0 @I0370@ INDI
+1 NAME Jakub //
+2 TYPE birth
+2 GIVN Jakub
+1 SEX M
+1 FAMC @F0120@
+2 PEDI birth
+1 SOUR @S0057@
+0 @N0078@ NOTE Rodzeństwo wg odręcznego drzewa Ilony Górki [?]; rodzice zapisani jako „? + ?", nieznani.
+0 @F0117@ FAM
+1 CHIL @I0352@
+1 CHIL @I0353@
+1 SOUR @S0057@
+1 NOTE @N0078@
+0 @N0079@ NOTE Mąż Marii nieznany (na drzewie „?"). Wg odręcznego drzewa Ilony Górki [?].
+0 @F0118@ FAM
+1 WIFE @I0352@
+1 CHIL @I0111@
+1 SOUR @S0057@
+1 NOTE @N0079@
+0 @F0119@ FAM
+1 HUSB @I0353@
+1 WIFE @I0354@
+1 CHIL @I0355@
+1 CHIL @I0357@
+1 SOUR @S0057@
+0 @F0120@ FAM
+1 HUSB @I0356@
+1 WIFE @I0355@
+1 CHIL @I0360@
+1 CHIL @I0362@
+1 CHIL @I0366@
+1 CHIL @I0370@
+1 SOUR @S0057@
+0 @F0121@ FAM
+1 HUSB @I0357@
+1 WIFE @I0358@
+1 CHIL @I0359@
+1 SOUR @S0057@
+0 @F0122@ FAM
+1 HUSB @I0361@
+1 WIFE @I0360@
+1 SOUR @S0057@
+0 @F0123@ FAM
+1 HUSB @I0363@
+1 WIFE @I0362@
+1 CHIL @I0364@
+1 CHIL @I0365@
+1 SOUR @S0057@
+0 @F0124@ FAM
+1 HUSB @I0367@
+1 WIFE @I0366@
+1 CHIL @I0368@
+1 CHIL @I0369@
+1 SOUR @S0057@
+0 @N0080@ NOTE Odręczne drzewo rodzinne Ilony Górki (zdjęcie 2023-11-03): potomkowie Marii/Anny i Jana/Karola Mendyckich,
+1 CONT Staniszewscy, Czarnikowie, Nogowie, Trzebińscy, Murawscy oraz rodziny Midowicz, Kmiecik i Bronczyk. Część wpisów
+1 CONT ołówkiem, dopisana później. Pełna transkrypcja w pliku .txt. Rodziny Bronczyk nie wprowadzono do bazy (powiązanie
+1 CONT niejasne).
 0 TRLR

@@ -19,6 +19,10 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   kobiet (np. `mendycka_agnieszka`, nie `staniszewska_agnieszka`).
   Typy dokumentów (jednolicie w nazwach plików, analizie, tytułach `SOUR` i notatkach): `akt_urodzenia` (także gdy
   odnotowuje chrzest), `akt_malzenstwa`, `akt_zgonu`. W tekście: „akt urodzenia”, „akt małżeństwa”, „akt zgonu”.
+- `inne/` – materiały niebędące aktami ani nagrobkami (np. odręczne drzewa rodzinne, notatki rodzinne). Nazwa:
+  `YYYY_MM_DD_autor_opis.jpg` (data zdjęcia/powstania, nazwisko i imię autora, krótki opis), plus `.txt` z
+  transkrypcją (niepewności `[?]`, wpisy dopisane później oznaczone). W GED komplet `SOUR`/`OBJE`/`NOTE` jak dla
+  `doc/`; dane z takich źródeł to relacje rodzinne, więc nowe informacje oznaczaj `[?]` w notatkach.
 - `nagrobki/` – zdjęcia nagrobków, jedno zdjęcie = jeden grób (osobno od `doc/`). Nazwa pliku:
   `YYYY_MM_DD_nazwisko_imie_N.jpg`, gdzie data, nazwisko (rodowe) i imię dotyczą najstarszej osoby na grobie
   (o najwcześniejszym zgonie; data zgonu z nagrobka), a `N` to kolejny numer zdjęcia tego samego grobu (1, 2, ...).
