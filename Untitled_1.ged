@@ -4598,6 +4598,11 @@
 2 GIVN Mateusz
 2 SURN Kowalczyk
 1 SEX M
+1 BIRT
+2 DATE 12 SEP 1838
+2 PLAC Dzierżbice
+2 SOUR @S0086@
+2 NOTE @N0115@
 1 OCCU służący
 2 DATE 27 OCT 1884
 2 SOUR @S0026@
@@ -7998,9 +8003,10 @@
 1 SEX M
 1 FAMS @F0128@
 0 @I0393@ INDI
-1 NAME Dominika //
+1 NAME Dominika /Jaszczak/
 2 TYPE birth
 2 GIVN Dominika
+2 SURN Jaszczak
 1 SEX F
 1 FAMS @F0128@
 0 @I0394@ INDI
@@ -8031,4 +8037,11 @@
 1 CONT Młody: Mateusz Kowalczyk, kawaler, 25 lat, syn Mikołaja i Dominiki. Młoda: Franciszka Zielińska, panna, 30 lat,
 1 CONT córka Łukasza i Konstancji. Nazwiska rodowe Dominiki i Konstancji nie są podane w indeksie. Rodzice
 1 CONT Mikołaj/Dominika i Łukasz/Konstancja wynikają wyłącznie z tego indeksu [?].
+0 @S0086@ SOUR
+1 TITL Indeks Geneteka: urodzenie Mateusz Kowalczyk, 1838, akt 31, parafia Dzierżbice
+1 NOTE @N0115@
+0 @N0115@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 12.09.1838, Dzierżbice, akt 31, Archiwum Państwowe w Łodzi.
+1 CONT Mateusz Kowalczyk, syn Mikołaja i Dominiki z domu Jaszczak. Data zgodna z wiekiem 25 lat z aktu ślubu 1865
+1 CONT tylko w przybliżeniu (w styczniu 1865 miałby 26 lat). Utożsamienie z Mateuszem z aktu ślubu 1865 opiera się
+1 CONT na zgodności imion rodziców i miejsca [?].
 0 TRLR
