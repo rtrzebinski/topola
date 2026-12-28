@@ -71,6 +71,8 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
   grupach i nie używaj powtarzających się numerów (np. kilku „1"), żebym mógł odnieść się do każdej pozycji
   osobno. Grupy możesz oznaczać nagłówkami bez numerów.
 - Lista wątków jest dynamiczna: zakończone wątki usuwaj z listy, nowe dopisuj w trakcie pracy.
+- Po zakończeniu każdego wątku (także w krótkich odpowiedziach, np. po commicie) zawsze wypisz ponownie
+  pełną listę pozostałych punktów z ich numerami i krótkimi opisami, żebym nie musiał przewijać do góry.
 - Listę wątków i pytania wypisuj zwykłym tekstem na ekranie. Nie używaj interaktywnych menu wyboru (formularzy);
   odpowiedź wpiszę sam.
 
