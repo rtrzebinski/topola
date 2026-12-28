@@ -67,6 +67,11 @@ Poszukiwanie i dokumentowanie moich przodków. Właściciel projektu: **Robert T
      przy zdarzeniu (`2 NOTE`), bez zmiany istniejących danych z innych źródeł.
   Przy każdym nowym dokumencie, a także przy przeglądzie, sprawdź, czego brakuje, i zaproponuj uzupełnienie.
   Dotyczy to też zdjęć nagrobków i innych typów źródeł (dla nagrobka: zdarzenie `BURI`/`DEAT`, `PLAC` cmentarza).
+- Dane znalezione w indeksach (Geneteka, indeks PSNC/Poznań Project, FamilySearch, Find a Grave itp.) bez skanu
+  warto dodawać do GED (osoby, rodziny, zdarzenia, np. rodzeństwo przodków), ale zawsze z adnotacją, że pochodzą
+  z indeksu: `SOUR` (`TITL` opisuje indeks, np. „Indeks Geneteka: urodzenie, parafia X, akt nr Y”, bez `OBJE`)
+  i `NOTE` z zaznaczeniem „dane z indeksu, bez skanu aktu [?]”. Obowiązuje zasada konsultacji GED poniżej.
+  Hipotezy (np. domniemane pokrewieństwo bez dowodu w indeksie) nadal tylko w `historia_poszukiwan.txt`.
 - Przy niepewnym odczycie OCR (nazwiska, daty) nie pomijaj danych: wpisz formę z dokumentu jako podstawową, a
   wcześniejszy lub alternatywny wariant opisz w notatce z oznaczeniem niepewności (np. `[?]`), nie jako `aka`.
   Niczego nie usuwaj bez śladu.
