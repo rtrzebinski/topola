@@ -1411,17 +1411,26 @@
 1 SEX F
 1 BIRT
 2 DATE 1881
+2 PLAC Polska
+2 SOUR @S0067@
 1 DEAT
 2 DATE 9 JUL 1960
 2 PLAC Dracut
 3 MAP
 4 LATI N42.69262
 4 LONG W71.349711
+2 SOUR @S0067@
+2 NOTE @N0053@
+1 BURI
+2 PLAC Westlawn Cemetery, Lowell
+2 SOUR @S0067@
+1 FAMC @F0205@
+2 PEDI birth
 1 FAMS @F0024@
 1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Staniszewska); rodowe Nicpon [?].
 1 CHAN
-2 DATE 31 OCT 2023
-3 TIME 12:39:37
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
 0 @I0085@ INDI
 1 NAME Zofia /Staniszewska/
 2 TYPE birth
@@ -1439,15 +1448,23 @@
 3 MAP
 4 LATI N42.69262
 4 LONG W71.349711
+2 SOUR @S0065@
+2 NOTE @N0051@
 1 DEAT
 2 DATE 31 MAR 1989
+2 PLAC Lowell
+2 SOUR @S0066@
+2 NOTE @N0052@
+1 BURI
+2 PLAC Tyngsboro Memorial Cemetery, Tyngsboro
+2 SOUR @S0066@
 1 FAMC @F0024@
 2 PEDI birth
 1 FAMS @F0025@
 1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Stefańczak); rodowe wg nazwiska ojca.
 1 CHAN
-2 DATE 31 OCT 2023
-3 TIME 12:19:44
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
 0 @I0086@ INDI
 1 NAME Czesław /Stefańczak/
 2 TYPE birth
@@ -1457,12 +1474,19 @@
 1 SEX M
 1 BIRT
 2 DATE 30 NOV 1915
+2 PLAC Lowell
+2 SOUR @S0063@
+2 NOTE @N0048@
 1 DEAT
 2 DATE 22 MAY 2000
+2 SOUR @S0063@
+2 NOTE @N0049@
+1 FAMC @F0204@
+2 PEDI birth
 1 FAMS @F0025@
 1 CHAN
-2 DATE 31 OCT 2023
-3 TIME 12:20:04
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
 0 @I0087@ INDI
 1 NAME Andrew /Stefańczak/
 2 TYPE birth
@@ -5064,11 +5088,13 @@
 3 MAP
 4 LATI N42.69262
 4 LONG W71.349711
+2 SOUR @S0064@
+2 NOTE @N0050@
 1 CHIL @I0087@
 1 CHIL @I0088@
 1 CHAN
-2 DATE 30 OCT 2023
-3 TIME 10:50:20
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
 0 @F0026@ FAM
 1 HUSB @I0088@
 1 WIFE @I0089@
@@ -6049,6 +6075,20 @@
 1 CHAN
 2 DATE 4 OCT 2026
 3 TIME 12:00:00
+0 @F0204@ FAM
+1 HUSB @I0424@
+1 WIFE @I0425@
+1 CHIL @I0086@
+1 CHAN
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
+0 @F0205@ FAM
+1 HUSB @I0426@
+1 WIFE @I0427@
+1 CHIL @I0084@
+1 CHAN
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
 0 @I0417@ INDI
 1 NAME Mateusz /Trzybiński/
 2 TYPE birth
@@ -6192,6 +6232,50 @@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 00:35:00
+0 @I0424@ INDI
+1 NAME Ludwik /Stefańczak/
+2 TYPE birth
+2 GIVN Ludwik
+2 SURN Stefańczak
+1 SEX M
+1 FAMS @F0204@
+1 NOTE @N0054@
+1 CHAN
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
+0 @I0425@ INDI
+1 NAME Mary /Wróblewska/
+2 TYPE birth
+2 GIVN Mary
+2 SURN Wróblewska
+1 SEX F
+1 FAMS @F0204@
+1 NOTE @N0054@
+1 CHAN
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
+0 @I0426@ INDI
+1 NAME Jan /Nicpon/
+2 TYPE birth
+2 GIVN Jan
+2 SURN Nicpon
+1 SEX M
+1 FAMS @F0205@
+1 NOTE @N0055@
+1 CHAN
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
+0 @I0427@ INDI
+1 NAME Maryanna /Karnas/
+2 TYPE birth
+2 GIVN Maryanna
+2 SURN Karnas
+1 SEX F
+1 FAMS @F0205@
+1 NOTE @N0055@
+1 CHAN
+2 DATE 28 DEC 2026
+3 TIME 09:20:00
 0 @S0039@ SOUR
 1 TITL Akt małżeństwa nr 4, parafia Rdutów, 19.02.1860 r. (Marcin Trzybiński i Konstancja Matusiak)
 1 OBJE @M0004@
@@ -6532,4 +6616,76 @@
 1 CONT Bernardetta [pisownia z aktu] Staniszewska, ur. 30 stycznia 1937 w Drohobyczce (miesiąc [?]),
 1 CONT zamieszkała Wysoka, parafia Gryfino. Świadkowie: Czesław Trzebiński (@I0127@) i Stefan Trzebiński
 1 CONT (@I0055@); tożsamość świadków wskazana przez właściciela bazy.
+0 @S0063@ SOUR
+1 TITL Wyciąg z aktu urodzenia Czesława Stefańczaka, City of Lowell (Massachusetts), 1949 r., z obrazkiem żałobnym 2000 r.
+1 OBJE @M0025@
+0 @S0064@ SOUR
+1 TITL Akt małżeństwa Czesława Stefańczaka i Zofii Staniszewskiej nr 766, Dracut (Boston), 1943 r.
+1 OBJE @M0026@
+0 @S0065@ SOUR
+1 TITL Akt urodzenia Zofii Staniszewskiej, Town of Dracut (Massachusetts), 1920 r.
+1 OBJE @M0027@
+0 @S0066@ SOUR
+1 TITL Akt zgonu Zofii Stefańczak, City of Lowell (Massachusetts), 1989 r.
+1 OBJE @M0028@
+0 @S0067@ SOUR
+1 TITL Akt zgonu Agaty Staniszewskiej, Town of Dracut (Massachusetts), 1960 r.
+1 OBJE @M0029@
+0 @M0025@ OBJE
+1 FILE doc/1915_11_30_stefanczak_czeslaw_akt_urodzenia.png
+2 FORM png
+2 TITL Wyciąg z aktu urodzenia Czesława Stefańczaka (Lowell 1915) i obrazek żałobny
+0 @M0026@ OBJE
+1 FILE doc/1943_06_13_stanaski_zofia_akt_malzenstwa_766.png
+2 FORM png
+2 TITL Akt małżeństwa nr 766, 1943 r., Dracut
+0 @M0027@ OBJE
+1 FILE doc/1920_03_15_stanaski_zofia_akt_urodzenia.png
+2 FORM png
+2 TITL Akt urodzenia Zofii Staniszewskiej, Dracut 1920
+0 @M0028@ OBJE
+1 FILE doc/1989_03_31_stanaski_zofia_akt_zgonu.png
+2 FORM png
+2 TITL Akt zgonu Zofii Stefańczak, Lowell 1989
+0 @M0029@ OBJE
+1 FILE doc/1960_07_09_nicpon_agata_akt_zgonu.png
+2 FORM png
+2 TITL Akt zgonu Agaty Staniszewskiej, Dracut 1960
+0 @N0048@ NOTE Szczegóły aktu urodzenia Czesława Stefańczaka (1915)
+1 CONT Wyciąg z ksiąg urodzeń City of Lowell, wydany 15 stycznia 1949 [?]. Imię w wyciągu: „Czeslow
+1 CONT Stefanczak”. Urodzony 30 listopada 1915.
+0 @N0049@ NOTE Obrazek żałobny Czesława Stefańczaka (2000)
+1 CONT Obrazek żałobny „In loving memory of Chester Stefanczak, May 22, 2000”, Dracut Funeral Home.
+1 CONT Data 22 maja 2000 to prawdopodobnie data zgonu lub pogrzebu [?] (obrazek nie podaje wprost,
+1 CONT że to zgon).
+0 @N0050@ NOTE Szczegóły aktu małżeństwa nr 766 (1943)
+1 CONT Odpis z Boston City Registry, certyfikat nr 6468, wydany 12 lipca 1945 [?]. Małżeństwo
+1 CONT zawarte 13 czerwca 1943 w Dracut, wpis 16 czerwca 1943. Pan młody Chester Stefanczak, 27
+1 CONT lat, spawacz, zamieszkały 40 Mosley St., Dorchester, urodzony w Lowell. Panna młoda Sophie
+1 CONT B. Stanaski (pisownia w akcie), 23 lata, robotnica przędzalni, zamieszkała w Dracut,
+1 CONT urodzona w Dracut. Rodzice pana młodego: Ludwik Stefanczak i Mary Wroblewska [?]. Rodzice
+1 CONT panny młodej: Andrew Stanaski i Agnes Nicpon [?]. Ślub udzielił Edward A. Gallagher, ksiądz.
+0 @N0051@ NOTE Szczegóły aktu urodzenia Zofii Staniszewskiej (1920)
+1 CONT Odpis z ksiąg Town of Dracut, wydany 26 sierpnia 1960 [?]. Imię i nazwisko w akcie: Sophie
+1 CONT Stanaski [?]. Urodzona 15 marca 1920 w Dracut, wpis 30 kwietnia 1920. Ojciec Andrew Stanaski
+1 CONT [?], robotnik przędzalni, urodzony w Polsce. Matka Agnes Nicpon [?], urodzona w Polsce.
+1 CONT Odczyt niepewny (obraz obrócony, niska czytelność).
+0 @N0052@ NOTE Szczegóły aktu zgonu Zofii Stefańczak (1989)
+1 CONT Odpis z City of Lowell. Sophie B. Stefanczak, wiek 69 lat, urodzona 15 marca 1920 w Dracut,
+1 CONT zmarła 31 marca 1989 w St. Joseph Hospital w Lowell, zamieszkała 301 Primrose Hill Road,
+1 CONT Dracut. Zamężna z Chesterem Stefanczakiem. Rodzice: Andrew Stanaski i Agatha Nicpon (oboje
+1 CONT urodzeni w Polsce). Przyczyna zgonu: rak jajnika z przerzutami. Pochowana na Tyngsboro
+1 CONT Memorial Cemetery w Tyngsboro.
+0 @N0053@ NOTE Szczegóły aktu zgonu Agaty Staniszewskiej (1960)
+1 CONT Odpis z ksiąg Town of Dracut. Agatha Staniszewski, nazwisko rodowe Nicpon, żona Andrew
+1 CONT Staniszewskiego, zmarła 9 lipca 1960 w Dracut, wiek 70 lat, wpis 11 lipca 1960. Przyczyna:
+1 CONT nagła śmierć, ostra zakrzepica wieńcowa. Zajęcie: pani domu. Pochowana na Westlawn Cemetery
+1 CONT w Lowell. Urodzona w Polsce. Rodzice: Jan Nicpon i Maryanna Karnas [?]. Wiek 70 lat wskazuje
+1 CONT urodzenie ok. 1889-1890, wcześniejsze dane w bazie mówią o roku 1881.
+0 @N0054@ NOTE Rodzice Czesława Stefańczaka
+1 CONT Imiona i nazwiska rodziców wg aktu małżeństwa nr 766 (1943): Ludwik Stefanczak i Mary
+1 CONT Wroblewska [?] (odczyt nazwiska rodowego matki niepewny).
+0 @N0055@ NOTE Rodzice Agaty Staniszewskiej z domu Nicpon
+1 CONT Imiona i nazwiska rodziców wg aktu zgonu (1960): Jan Nicpon i Maryanna Karnas [?] (odczyt
+1 CONT nazwiska rodowego matki niepewny).
 0 TRLR
