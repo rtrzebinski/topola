@@ -413,6 +413,10 @@
 4 LONG E14.5528
 2 SOUR @S0032@
 2 NOTE @N0031@
+1 BURI
+2 PLAC Cmentarz Centralny, Szczecin
+2 SOUR @S0067@
+2 NOTE @N0091@
 1 FAMC @F0033@
 2 PEDI birth
 1 FAMS @F0007@
@@ -439,6 +443,11 @@
 4 LONG E14.5528
 2 SOUR @S0034@
 2 NOTE @N0033@
+1 BURI
+2 DATE 1 AUG 1991
+2 PLAC Szczecin
+2 SOUR @S0068@
+2 NOTE @N0092@
 1 FAMC @F0008@
 2 PEDI birth
 1 FAMS @F0007@
@@ -464,6 +473,11 @@
 4 LONG E14.5528
 2 SOUR @S0031@
 2 NOTE @N0030@
+1 BURI
+2 DATE 16 MAY 1998
+2 PLAC Cmentarz Dąbie, Szczecin
+2 SOUR @S0069@
+2 NOTE @N0093@
 1 FAMC @F0032@
 2 PEDI birth
 1 FAMS @F0008@
@@ -720,6 +734,10 @@
 1 FAMC @F0009@
 2 PEDI birth
 1 FAMS @F0021@
+1 FAMS @F0125@
+1 SOUR @S0064@
+1 NOTE @N0088@
+1 SOUR @S0066@
 1 CHAN
 2 DATE 31 OCT 2023
 3 TIME 12:02:47
@@ -1483,6 +1501,7 @@
 2 GIVN Zofia
 2 SURN Stefańczak
 1 SEX F
+1 SOUR @S0065@
 1 BIRT
 2 DATE 15 MAR 1920
 2 PLAC Dracut
@@ -7535,4 +7554,87 @@
 0 @N0087@ NOTE Odręczne drzewo rodzinne Trzebińskich od Violetty Trzebińskiej (zrzut z Messengera, 2023-03-11): Marcin
 1 CONT i Konstancja, Stanisław i Antonina Kowalczyk, Antoni, Leonard, Stanisława i Kazimiera Fornalewicz, Henryk i
 1 CONT Maria Piandowska [?] z dziećmi. Pełna transkrypcja w pliku .txt; odczyt niepewny [?].
+0 @I0383@ INDI
+1 NAME Paul /Stanaski/
+2 GIVN Paul
+2 SURN Stanaski
+1 SEX M
+1 SOUR @S0064@
+1 NOTE @N0094@
+1 FAMC @F0125@
+2 PEDI birth
+0 @F0125@ FAM
+1 HUSB @I0037@
+1 CHIL @I0383@
+0 @S0064@ SOUR
+1 TITL Wycinek z gazety: nekrolog Andrew Stanaski (Staniszewski), Dracut, Massachusetts (bez daty)
+1 OBJE @M0045@
+1 NOTE @N0088@
+0 @M0045@ OBJE
+1 FILE inne/2023_03_05_stanaski_andrew_wycinek_nekrolog.jpg
+2 FORM jpeg
+2 TITL Nekrolog Andrew Stanaski (Staniszewski), wycinek z gazety
+0 @S0065@ SOUR
+1 TITL Odręczna notatka rodzinna (kartka kalendarza, 2022-09-01): potomkowie Zofii i Chestera Stefańczaków (autorka prawdopodobnie Hanna Trzebińska [?])
+1 OBJE @M0046@
+1 NOTE @N0089@
+0 @M0046@ OBJE
+1 FILE inne/2022_09_01_trzebinska_hanna_notatki_stefanczak.jpg
+2 FORM jpeg
+2 TITL Notatka rodzinna 2022-09-01: potomkowie Zofii i Chestera Stefańczaków
+0 @S0066@ SOUR
+1 TITL Odręczna notatka rodzinna (kartka kalendarza, 2022-09-02): rodzeństwo dziadka Karola i dzieci Andrzeja (autorka prawdopodobnie Hanna Trzebińska [?])
+1 OBJE @M0047@
+1 NOTE @N0090@
+0 @M0047@ OBJE
+1 FILE inne/2022_09_02_trzebinska_hanna_notatki_rodzenstwo_karola.heic
+2 FORM heic
+2 TITL Notatka rodzinna 2022-09-02: rodzeństwo dziadka Karola
+0 @S0067@ SOUR
+1 TITL Wyszukiwarka grobów (grobonet): Stanisław Noskiewicz, Cmentarz Centralny w Szczecinie, grób 94/3/6 (zrzuty ekranu)
+1 OBJE @M0048@
+1 OBJE @M0049@
+1 NOTE @N0091@
+0 @M0048@ OBJE
+1 FILE nagrobki/1985_11_29_noskiewicz_stanislaw_1.heic
+2 FORM heic
+2 TITL Zrzut ekranu: karta wpisu Stanisława Noskiewicza, Cmentarz Centralny w Szczecinie
+0 @M0049@ OBJE
+1 FILE nagrobki/1985_11_29_noskiewicz_stanislaw_2.heic
+2 FORM heic
+2 TITL Zrzut ekranu: lista osób pochowanych w grobie 94/3/6
+0 @S0068@ SOUR
+1 TITL Wyszukiwarka grobów (grobonet): Jadwiga Puchalska, Szczecin (zrzut ekranu)
+1 OBJE @M0050@
+1 NOTE @N0092@
+0 @M0050@ OBJE
+1 FILE nagrobki/1991_08_01_lagutin_jadwiga_1.heic
+2 FORM heic
+2 TITL Zrzut ekranu: karta wpisu Jadwigi Puchalskiej
+0 @S0069@ SOUR
+1 TITL Wyszukiwarka grobów (grobonet): Florentyna Łagutin, Cmentarz Dąbie w Szczecinie (zrzut ekranu)
+1 OBJE @M0051@
+1 NOTE @N0093@
+0 @M0051@ OBJE
+1 FILE nagrobki/1998_05_15_jaworska_florentyna_1.heic
+2 FORM heic
+2 TITL Zrzut ekranu: karta wpisu Florentyny Łagutin
+0 @N0088@ NOTE Nekrolog (wycinek bez daty): Andrew Stanaski, także Staniszewski, Dracut, mąż zmarłej Agathy (Nicpon),
+1 CONT ur. w Polsce, w USA od 60 lat, pracował w Beaver Brook Mills. Pozostawił syna Paula Stanaskiego (Dracut),
+1 CONT córkę Sophie Stefanczak (Hyde Park), siostrę Mary Zurawski [sic: Zurawswi] (Lowell) i brata Karola
+1 CONT Staniszewskiego w Polsce. Data zgonu nieznana (GED: 1961, źródło wcześniejsze). Szczegóły w pliku .txt.
+0 @N0089@ NOTE Notatka rodzinna z 2022-09-01 (autorka prawdopodobnie Hanna Trzebińska [?]): potomkowie Zofii i Chestera
+1 CONT Stefańczaków (dzieci Andrew i Ronald, ich dzieci i wnuki). Odczyt niepewny [?]; osoby są już w bazie.
+0 @N0090@ NOTE Notatka rodzinna z 2022-09-02 (autorka prawdopodobnie Hanna Trzebińska [?]): rodzeństwo dziadka Karola:
+1 CONT Wojciech (USA, powrót do Drohobyczki), Maria (USA), Wiktoria (Dania), Andrzej/Andrew (USA). Andrew: z
+1 CONT pierwszej żony Paul, z drugiej (Agata Nicpon) Sophie/Zosia. Nazwisko pierwszej żony nieznane [?].
+0 @N0091@ NOTE Cmentarz Centralny w Szczecinie, kwatera 94, rząd 3, grób 6: Stanisław Noskiewicz (zm. 1985-11-29), w
+1 CONT grobie także Jacek Skipor (1919-2011) i Małgorzata Skipor (1958-2010), pokrewieństwo nieznane. Data zgodna z
+1 CONT odpisem aktu zgonu. Dane z wyszukiwarki, nie z nagrobka.
+0 @N0092@ NOTE Jadwiga Puchalska, pochowana 1991-08-01. Zrzut nie podaje nazwy cmentarza ani numeru grobu; mapa z ul.
+1 CONT Kostrzyńską sugeruje Cmentarz Dąbie [?]. Miejsce pochówku w GED wpisane tylko jako Szczecin.
+0 @N0093@ NOTE Florentyna Łagutin, ur. 1914-08-14, zm. 1998-05-15, pochowana 1998-05-16: Cmentarz Dąbie, kwatera C3,
+1 CONT rząd 8, grób 18 (dane z wyszukiwarki grobów).
+0 @N0094@ NOTE Paul Stanaski, Dracut: syn Andrew Stanaskiego (nekrolog Andrew). Wg notatki rodzinnej z 2022-09-02
+1 CONT syn z pierwszej żony Andrew (nazwisko pierwszej żony nieznane [?]). Daty życia nieznane.
 0 TRLR
