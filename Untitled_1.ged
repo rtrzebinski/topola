@@ -2689,6 +2689,9 @@
 1 SEX M
 1 BIRT
 2 DATE 1908
+2 PLAC Włocławek
+2 SOUR @S0080@
+2 NOTE @N0107@
 1 DEAT
 2 DATE 31 MAY 1936
 2 SOUR @S0053@
@@ -5535,6 +5538,7 @@
 1 CHIL @I0005@
 1 CHIL @I0154@
 1 CHIL @I0155@
+1 CHIL @I0384@
 1 CHIL @I0337@
 1 CHIL @I0338@
 1 NOTE @N0009@
@@ -7820,4 +7824,59 @@
 1 CONT z GED; Kerry ma nadpisaną ostatnią cyfrę roku (74 lub 76 [?]).
 0 @N0104@ NOTE Kartka z datami: przy Collinie brak daty urodzenia (kreski), data w GED (29 IV 1998) jest taka sama jak
 1 CONT Devina; nie potwierdzona kartką [?].
+0 @I0384@ INDI
+1 NAME Helena /Trzebińska/
+2 TYPE birth
+2 GIVN Helena
+2 SURN Trzebińska
+1 SEX F
+1 FAMC @F0046@
+2 PEDI birth
+1 FAMS @F0126@
+0 @I0385@ INDI
+1 NAME Bronisław /Szałkiewicz/
+2 GIVN Bronisław
+2 SURN Szałkiewicz
+1 SEX M
+1 FAMS @F0126@
+0 @I0386@ INDI
+1 NAME Jadwiga /Szałkiewicz/
+2 TYPE birth
+2 GIVN Jadwiga
+2 SURN Szałkiewicz
+1 SEX F
+1 BIRT
+2 DATE 1922
+2 PLAC Włocławek
+2 SOUR @S0079@
+2 NOTE @N0106@
+1 FAMC @F0126@
+2 PEDI birth
+0 @F0126@ FAM
+1 HUSB @I0385@
+1 WIFE @I0384@
+1 MARR
+2 DATE 12 FEB 1922
+2 PLAC Włocławek
+2 SOUR @S0078@
+2 NOTE @N0105@
+1 CHIL @I0386@
+0 @S0078@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Bronisław Szałkiewicz i Helena Trzebińska, 1922, akt 48, parafia św. Jana Chrzciciela we Włocławku
+1 NOTE @N0105@
+0 @S0079@ SOUR
+1 TITL Indeks Geneteka: urodzenie Jadwigi Szałkiewicz, 1922, akt 279, parafia św. Stanisława we Włocławku
+1 NOTE @N0106@
+0 @S0080@ SOUR
+1 TITL Indeks Geneteka: urodzenie Leonarda Trzebińskiego, 1908, akt 1135, parafia św. Jana Chrzciciela we Włocławku
+1 NOTE @N0107@
+0 @N0105@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 12.02.1922, Włocławek, parafia św. Jana Chrzciciela, akt 48.
+1 CONT Młody: Bronisław Szałkiewicz, syn Wojciecha i Julii Drożdżewskiej. Młoda: Helena Trzebińska, córka Stanisława i
+1 CONT Antoniny Kowalczyk. Archiwum Państwowe w Toruniu Oddział we Włocławku. Wiek i stan cywilny nie są podane w indeksie.
+0 @N0106@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie Jadwigi Szałkiewicz, 1922, Włocławek, parafia św. Stanisława,
+1 CONT akt 279; rodzice Bronisław i Helena z Trzebińskich. Dokładna data nie jest podana w indeksie (tylko rok).
+1 CONT Archiwum Państwowe w Toruniu Oddział we Włocławku.
+0 @N0107@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie Leonarda Trzebińskiego, 1908, Włocławek, parafia św. Jana
+1 CONT Chrzciciela, akt 1135; dane ze skorowidza rocznego, bez imion rodziców. Archiwum Państwowe w Toruniu Oddział we
+1 CONT Włocławku. Przypisanie do rodziny Stanisława i Antoniny nie wynika z indeksu, tylko z imienia, roku i miejsca [?].
 0 TRLR
