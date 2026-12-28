@@ -685,7 +685,7 @@
 2 PLAC Drohobyczka
 1 DEAT
 2 DATE 1961
-2 PLAC USA
+2 PLAC Stany Zjednoczone
 1 FAMC @F0010@
 2 PEDI birth
 1 FAMS @F0024@
@@ -1376,9 +1376,9 @@
 2 SURN Madsen
 1 SEX F
 1 BIRT
-2 PLAC Poland
+2 PLAC Polska
 1 DEAT
-2 PLAC Denmark
+2 PLAC Dania
 1 FAMC @F0010@
 2 PEDI birth
 1 FAMS @F0083@
@@ -2483,11 +2483,13 @@
 1 SEX M
 1 BIRT
 2 DATE 31 OCT 1834
-2 PLAC Bardo, pow. wrzesiński
+2 PLAC Bardo
+2 NOTE Bardo, pow. wrzesiński.
 2 SOUR @S0040@
 1 BAPM
 2 DATE 9 NOV 1834
-2 PLAC Bardo, pow. wrzesiński
+2 PLAC Bardo
+2 NOTE Bardo, pow. wrzesiński.
 2 SOUR @S0040@
 2 NOTE @N0018@
 1 DEAT
@@ -3520,7 +3522,7 @@
 2 SURN Staniszewska
 1 SEX F
 1 BIRT
-2 PLAC USA
+2 PLAC Stany Zjednoczone
 1 FAMC @F0080@
 2 PEDI birth
 1 CHAN
@@ -3533,7 +3535,7 @@
 2 SURN Staniszewski
 1 SEX M
 1 BIRT
-2 PLAC USA
+2 PLAC Stany Zjednoczone
 1 FAMC @F0080@
 2 PEDI birth
 1 CHAN
@@ -3546,7 +3548,7 @@
 2 SURN Staniszewski
 1 SEX M
 1 BIRT
-2 PLAC USA
+2 PLAC Stany Zjednoczone
 1 FAMC @F0080@
 2 PEDI birth
 1 CHAN
@@ -3558,7 +3560,7 @@
 2 SURN Staniszewska
 1 SEX F
 1 BIRT
-2 PLAC USA
+2 PLAC Stany Zjednoczone
 1 FAMC @F0080@
 2 PEDI birth
 1 CHAN
@@ -3658,7 +3660,7 @@
 2 SURN Madsen
 1 SEX F
 1 BIRT
-2 PLAC Denmark
+2 PLAC Dania
 1 FAMC @F0083@
 2 PEDI birth
 1 CHAN
@@ -3681,7 +3683,7 @@
 2 SURN Żurawska
 1 SEX F
 1 BIRT
-2 PLAC USA
+2 PLAC Stany Zjednoczone
 1 FAMC @F0084@
 2 PEDI birth
 1 CHAN
@@ -3693,7 +3695,7 @@
 2 SURN Żurawska
 1 SEX F
 1 BIRT
-2 PLAC USA
+2 PLAC Stany Zjednoczone
 1 FAMC @F0084@
 2 PEDI birth
 1 CHAN
@@ -4594,11 +4596,13 @@
 1 SEX F
 1 BIRT
 2 DATE 1824
-2 PLAC Huta Drohobycka
+2 PLAC Huta
+2 NOTE Dawna nazwa miejscowości: Huta Drohobycka (obecnie Huta, część wsi Drohobyczka, gm. Dubiecko).
 2 SOUR @S0032@
 1 DEAT
 2 DATE 1853
-2 PLAC Huta Drohobycka
+2 PLAC Huta
+2 NOTE Dawna nazwa miejscowości: Huta Drohobycka (obecnie Huta, część wsi Drohobyczka, gm. Dubiecko).
 2 SOUR @S0033@
 1 FAMC @F0121@
 2 PEDI birth
@@ -4613,7 +4617,8 @@
 1 SEX M
 1 BIRT
 2 DATE 1826
-2 PLAC Huta Drohobycka
+2 PLAC Huta
+2 NOTE Dawna nazwa miejscowości: Huta Drohobycka (obecnie Huta, część wsi Drohobyczka, gm. Dubiecko).
 2 SOUR @S0034@
 1 FAMC @F0121@
 2 PEDI birth
@@ -5708,7 +5713,8 @@
 1 WIFE @I0307@
 1 MARR
 2 DATE 1907
-2 PLAC Włocławek św. Jana Chrzciciela
+2 PLAC Włocławek
+2 NOTE Parafia św. Jana Chrzciciela we Włocławku.
 2 SOUR @S0024@
 1 CHIL @I0006@
 1 CHIL @I0410@
