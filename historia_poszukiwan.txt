@@ -816,3 +816,10 @@ Geneteka (wielkopolskie, Dzierżbice): Zieliński - urodzenia, małżeństwa i z
 Geneteka (wielkopolskie, Dzierżbice): Bedyniak - zakładka zgonów (2026-12-28)
 - Tylko zgon Łukasza Zielińskiego 13.02.1882 (akt 8; już w GED). Ślubu Józefa i Marianny nie sprawdzono
   (szukano w zgonach, nie w małżeństwach).
+
+Geneteka (wielkopolskie, Dzierżbice +15 km): Bedyniak/Badyniak/Bedniak, 1775-1800 (2026-12-28)
+- Małżeństwa: brak ślubu Józefa Zielińskiego z Marianną Bedyniak (Bedniak: pusto). Jedyny ślub z tym
+  nazwiskiem: Piotr Sobczak (alias Badyniak), syn Felicjana i Małgorzaty, 23.02.1840 - niezwiązany.
+- Urodzenia: Marceli Badyniak 1823 (Felicjan, Małgorzata), Agnieszka Badyniak 1832 (Feliks, Dorota) -
+  niezwiązane. Zgony: tylko Łukasz Zieliński 1882 (znany).
+- Wniosek: Łukasz (ur. ok. 1791) mógł urodzić się poza Dzierżbicami lub przed 1779.
