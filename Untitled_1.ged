@@ -157,12 +157,18 @@
 2 DATE 20 OCT 1904
 2 PLAC Drohobyczka
 2 SOUR @S0030@
+2 SOUR @S0048@
 2 NOTE @N0027@
 1 DEAT
 2 DATE 29 APR 1992
 2 PLAC Drohobyczka
 2 SOUR @S0040@
+2 SOUR @S0048@
 2 NOTE @N0041@
+1 BURI
+2 PLAC Cmentarz, Drohobyczka
+2 SOUR @S0048@
+2 NOTE @N0052@
 1 FAMC @F0009@
 2 PEDI birth
 1 FAMS @F0003@
@@ -179,12 +185,18 @@
 2 DATE 15 AUG 1909
 2 PLAC Huta
 2 SOUR @S0000@
+2 SOUR @S0048@
 2 NOTE @N0028@
 1 DEAT
 2 DATE 10 JUL 1989
 2 PLAC Drohobyczka
 2 SOUR @S0041@
+2 SOUR @S0048@
 2 NOTE @N0042@
+1 BURI
+2 PLAC Cmentarz, Drohobyczka
+2 SOUR @S0048@
+2 NOTE @N0052@
 1 FAMC @F0044@
 2 PEDI birth
 1 FAMS @F0003@
@@ -786,9 +798,16 @@
 2 SURN Staniszewska
 1 SEX F
 1 BIRT
-2 DATE 1929
+2 DATE 14 NOV 1929
+2 SOUR @S0049@
+2 NOTE @N0053@
 1 DEAT
-2 DATE 1951
+2 DATE 12 MAR 1954
+2 SOUR @S0049@
+2 NOTE @N0053@
+1 BURI
+2 PLAC Cmentarz, Drohobyczka
+2 SOUR @S0049@
 1 FAMC @F0003@
 2 PEDI birth
 1 NOTE @N0001@
@@ -6693,4 +6712,27 @@
 0 @N0051@ NOTE Rodzice Agaty Staniszewskiej z domu Nicpon
 1 CONT Imiona i nazwiska rodziców wg aktu zgonu (1960): Jan Nicpon i Maryanna Karnas [?] (odczyt
 1 CONT nazwiska rodowego matki niepewny).
+0 @S0048@ SOUR
+1 TITL Nagrobek Staniszewskich (Agnieszka i Karol), cmentarz w Drohobyczce
+1 OBJE @M0029@
+0 @M0029@ OBJE
+1 FILE nagrobki/1989_07_10_mendycka_agnieszka_1.jpg
+2 FORM jpeg
+2 TITL Nagrobek Staniszewskich (Agnieszka i Karol), cmentarz w Drohobyczce
+0 @N0052@ NOTE Szczegóły odczytu nagrobka Staniszewskich (Agnieszka i Karol)
+1 CONT Wspólna płyta z napisem „Ś.P. STANISZEWSCY": Agnieszka * 15.08.1909 † 10.07.1989, Karol
+1 CONT * 20.10.1904 † 29.04.1992. Nagrobek nie podaje nazwiska rodowego Agnieszki. Daty zgodne z aktami
+1 CONT urodzenia i zgonu. Cmentarz w Drohobyczce (wg informacji użytkownika), kwatera nieznana.
+0 @S0049@ SOUR
+1 TITL Nagrobek Stefanii Staniszewskiej, cmentarz w Drohobyczce
+1 OBJE @M0030@
+0 @M0030@ OBJE
+1 FILE nagrobki/1954_03_12_staniszewska_stefania_1.jpg
+2 FORM jpeg
+2 TITL Nagrobek Stefanii Staniszewskiej, cmentarz w Drohobyczce
+0 @N0053@ NOTE Szczegóły odczytu nagrobka Stefanii Staniszewskiej
+1 CONT Tabliczka: „Ś † P STEFANIA STANISZEWSKA * 14.11.1929 † 12.03.1954, JEZU UFAM TOBIE". Wcześniej w
+1 CONT bazie: ur. 1929, zm. 1951 (orientacyjnie, z nagrania rozmów z siostrą Bernadetą); data zgonu
+1 CONT 1951 nie zgadza się z nagrobkiem (1954). Cmentarz w Drohobyczce (wg informacji użytkownika),
+1 CONT kwatera nieznana.
 0 TRLR
