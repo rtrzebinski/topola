@@ -516,3 +516,30 @@ DO ZROBIENIA PÓŹNIEJ (linia Karol -> Jan -> Tomasz -> Bartłomiej, ocena pewno
   wdowa po Andrzeju; wiek i dzieci (czy Bartłomiej jest synem).
 - Gdzie: szukajwarchiwach.gov.pl (AP Przemyśl, parafia rzymskokatolicka Dubiecko; sygnatury skanów podaje
   Geneteka w kolumnie Uwagi i przyciskach SKAN/A).
+
+Folder "Buga" (Desktop/Różne/Buga; 6 plików) (2026-12-28)
+- 4 zdjęcia nagrobków z Facebooka (370208031..., 371494266..., 385537256..., 386466547...) są identyczne
+  z już opracowanymi plikami w nagrobki/ (Jezierski/Trzebińscy, Fornalewicz/Trzebińscy, Leonard, Wacuś);
+  nic nowego.
+- wloclawek1.jpeg (odręczny szkic, autor nieznany) i wloclawek2.jpeg (zrzut szkicu od Violetty Trzebińskiej,
+  Messenger): drzewo Trzebińskich. Szkice nie są jeszcze w inne/ ani w GED jako źródła.
+- Zgodne z GED: Marcin -> Stanisław -> Antoni, Leonard (na szkicu "Leon", c. Barbara), Ignacy (dzieci Jerzy,
+  Jadwiga, Danuta); Antoni + Stanisława (Wacuś, Henryk, Ryszard, Czesław) i Kazimiera (ur. 23.02.1914,
+  Marianki) -> Stefan (ur. 04.06.1941; żona Violetta ur. 22.10.1952); Henryk + Maria -> Maciej, Elżbieta
+  (m. Zbigniew Muchowicz), Anita (m. Ryszard Pińkowski); Ryszard + Stefania -> Jerzy + Violetta ->
+  Katarzyna, Magdalena, Agnieszka; Czesław + Janina -> Andrzej, Jan (ż. Anna).
+- Nowe lub niezgodne (szkic, niepewne [?]):
+  - Maria, żona Henryka: nazwisko rodowe Piandowska [?] (odczyt niepewny: Piandowska/Pieńdowska), ur.
+    06.08.1922, zm. 16.10.1992; GED ma tylko "Maria Trzebińska". Dzieci Henryka wg szkicu Violetty:
+    Wiesław, Elżbieta, Aniceta (Anicetta) zm. 30.10.1947 (dziecko zmarłe?); GED ma Macieja, Elżbietę, Anitę.
+    Wiesław i Aniceta brak w GED; Maciej na szkicu Violetty brak. Aniceta (zm. 1947) vs Anita (GED) - ta sama?
+  - Ślub Stefana i Violetty: szkic wloclawek1 "07.06.79" (cyfra poprawiana), GED 7 VI 1975 (syn Bogumił
+    ur. 1976 - przemawia za 1975). Rozbieżność nierozstrzygnięta.
+  - Stanisław Trzebiński: szkic wloclawek1 ma strzałkę do "Maria" obok niego (żona? matka?), GED ma
+    żonę Antoninę Kowalczyk (akt ślubu 1884, nagrobek). Szkic Violetty: Antonina Kowalczyk. Znaczenie
+    "Maria" nieznane [?].
+  - Szkic Violetty: Stanisław (ur. 11.04.1861, zm. 26.10.1937, Rdutów, lat 76), Antoni (ur. 12.11.1896,
+    zm. 27.11.1965, Kamienna), Leonard 1908-1936, Konstancja Matulona/Matusiak - zgodne z GED.
+  - Kazimiera Fornalewicz: szkic wloclawek1 "Kazimiera ur. 23.02.1914 ur. m. Marianki" - zgodne z GED.
+- Pytania: autor szkicu wloclawek1 (Stefan? Władysław?), data powstania; czy Wiesław i Aniceta to rodzeństwo
+  Macieja/Anity; rodowe nazwisko Marii i Violetty (żon Jerzego i Stefana).
