@@ -833,3 +833,17 @@ Geneteka (wielkopolskie, cała): Zieliński Łukasz, wszystkie rodzaje, bez ogra
   Krzywiń (żona Zofia Konieczna), Owińska/Chludowo (Marianna Chudzińska), zgon 1851 Lubstówek (60 l.,
   żona Marianna - nie nasz, nasz był wdowcem w 1882), zgon 1839 Sławsk (86 l., syn Mateusza).
 - Wniosek: Łukasz najpewniej urodził się poza Dzierżbicami (lub pod nazwiskiem Ogrodowczyk).
+
+Geneteka (wielkopolskie, Dzierżbice +15 km): Ogrodowczyk, 1775-1830 (2026-12-28)
+- Nowe dzieci Łukasza i Konstancji: Józef Ogrodowczyk ur. 10.03.1816 (akt 21), Stanisław Ogrodowczyk ur.
+  06.05.1817 (akt 45; to Stanisław zm. 1868). Sebastian = Sebastyan Jóźwiak (inne nazwisko Ogrodowczyk)
+  ur. 21.01.1822 (akt 4). Dodane do GED (indeks [?]).
+- Małżeństwa: Józef + Zofia Jędrusiak 13.11.1836 (akt 8; córka Mateusza i Anieli); Stanisław + Marianna
+  Olszewska 11.11.1838 (akt 2; córka Marcina i Doroty). Syn Stanisława: Marcin Ogrodowczyk ur. 03.12.1839.
+- Łukasz Zieliński ur. 02.10.1847 (syn Józefa i Zofii Jędrusiak) to wnuk Łukasza, syn Józefa Ogrodowczyka.
+- Ślub 1816 w księdze Łowicz: Konstancja Pawłówna (potwierdza nazwisko panieńskie); rodzice Łukasza
+  nadal tylko z indeksu AP Łódź (Józef, Marianna).
+- Ogrodowczyk to nazwisko używane w tej rodzinie równolegle z Zieliński (ślub synów: "Ogrodowczyk").
+- Brak Ogrodowczyków przed 1816 w indeksie Dzierżbic i okolic - ślad rodziców Łukasza trzeba szukać
+  poza tą parafią (skany, wcześniejsze księgi 1779-1815).
+- Istniejąca w GED Marianna Olszewska @I0117@ (rodzina @F0032@) to inna osoba niż żona Stanisława.

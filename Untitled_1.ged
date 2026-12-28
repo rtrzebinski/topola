@@ -8061,8 +8061,10 @@
 2 DATE 21 JAN 1816
 2 PLAC Dzierżbice
 2 SOUR @S0093@
+2 SOUR @S0123@
 2 NOTE @N0122@
 1 CHIL @I0297@
+1 CHIL @I0446@
 1 CHIL @I0414@
 1 CHIL @I0415@
 1 CHIL @I0416@
@@ -8497,6 +8499,11 @@
 2 GIVN Sebastian
 2 SURN Zieliński
 1 SEX M
+1 BIRT
+2 DATE 21 JAN 1822
+2 PLAC Dzierżbice
+2 SOUR @S0122@
+2 NOTE @N0151@
 1 CHR
 2 DATE 22 JAN 1822
 2 PLAC Dzierżbice
@@ -8638,6 +8645,11 @@
 2 GIVN Stanisław
 2 SURN Zieliński
 1 SEX M
+1 BIRT
+2 DATE 6 MAY 1817
+2 PLAC Dzierżbice
+2 SOUR @S0119@
+2 NOTE @N0148@
 1 DEAT
 2 DATE 13 APR 1868
 2 PLAC Dzierżbice
@@ -8781,6 +8793,8 @@
 2 GIVN Marianna
 2 SURN Olszewska
 1 SEX F
+1 FAMC @F0153@
+2 PEDI birth
 1 FAMS @F0150@
 0 @F0136@ FAM
 1 HUSB @I0410@
@@ -8865,4 +8879,154 @@
 0 @F0150@ FAM
 1 HUSB @I0426@
 1 WIFE @I0445@
+1 MARR
+2 DATE 11 NOV 1838
+2 PLAC Dzierżbice
+2 SOUR @S0120@
+2 NOTE @N0149@
+1 CHIL @I0451@
+0 @S0116@ SOUR
+1 TITL Indeks Geneteka: urodzenie Józef Ogrodowczyk, 1816, akt 21, parafia Dzierżbice
+1 NOTE @N0145@
+0 @N0145@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 10.03.1816, Dzierżbice, akt 21, AP Łódź; drugi wpis: chrzest
+1 CONT 11.03.1816, k. 84v, Archiwum Diecezjalne w Łowiczu (łacina, służący). Józef Ogrodowczyk, syn Łukasza i
+1 CONT Konstancji. Utożsamienie z rodziną Łukasza Ogrodowczyka (Zielińskiego) i Konstancji opiera się na zgodności
+1 CONT imion rodziców i parafii [?].
+0 @S0117@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Józef Ogrodowczyk i Zofia Jędrusiak, 1836, akt 8, parafia Dzierżbice
+1 NOTE @N0146@
+0 @N0146@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 13.11.1836, Dzierżbice, akt 8, AP Łódź. Józef Ogrodowczyk,
+1 CONT kawaler, 20 lat, syn Łukasza i Konstancji. Zofia Jędrusiak, panna, 17 lat, córka Mateusza i Anieli.
+1 CONT Utożsamienie z rodziną Łukasza Ogrodowczyka (Zielińskiego) i Konstancji opiera się na zgodności imion rodziców
+1 CONT i parafii [?].
+0 @S0118@ SOUR
+1 TITL Indeks Geneteka: urodzenie Łukasz Zieliński, 1847, akt 34, parafia Dzierżbice
+1 NOTE @N0147@
+0 @N0147@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 02.10.1847, Dzierżbice, akt 34, AP Łódź. Łukasz Zieliński, syn
+1 CONT Józefa i Zofii z domu Jędrusiak. Rodzice odpowiadają Józefowi Ogrodowczykowi i Zofii Jędrusiak (ślub 1836);
+1 CONT nazwisko Zieliński zamiast Ogrodowczyk jak u dziadka. Utożsamienie z rodziną Łukasza Ogrodowczyka
+1 CONT (Zielińskiego) i Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @I0446@ INDI
+1 NAME Józef /Ogrodowczyk/
+2 TYPE birth
+2 GIVN Józef
+2 SURN Ogrodowczyk
+1 SEX M
+1 BIRT
+2 DATE 10 MAR 1816
+2 PLAC Dzierżbice
+2 SOUR @S0116@
+2 NOTE @N0145@
+1 FAMC @F0129@
+2 PEDI birth
+1 FAMS @F0151@
+0 @I0447@ INDI
+1 NAME Zofia /Jędrusiak/
+2 TYPE birth
+2 GIVN Zofia
+2 SURN Jędrusiak
+1 SEX F
+1 FAMC @F0152@
+2 PEDI birth
+1 FAMS @F0151@
+0 @I0448@ INDI
+1 NAME Łukasz /Zieliński/
+2 TYPE birth
+2 GIVN Łukasz
+2 SURN Zieliński
+1 SEX M
+1 BIRT
+2 DATE 2 OCT 1847
+2 PLAC Dzierżbice
+2 SOUR @S0118@
+2 NOTE @N0147@
+1 FAMC @F0151@
+2 PEDI birth
+0 @I0449@ INDI
+1 NAME Mateusz //
+2 TYPE birth
+2 GIVN Mateusz
+1 SEX M
+1 FAMS @F0152@
+0 @I0450@ INDI
+1 NAME Aniela //
+2 TYPE birth
+2 GIVN Aniela
+1 SEX F
+1 FAMS @F0152@
+0 @S0119@ SOUR
+1 TITL Indeks Geneteka: urodzenie Stanisław Ogrodowczyk, 1817, akt 45, parafia Dzierżbice
+1 NOTE @N0148@
+0 @N0148@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 06.05.1817, Dzierżbice, akt 45, AP Łódź; drugi wpis: chrzest
+1 CONT 08.05.1817, k. 88v, Archiwum Diecezjalne w Łowiczu (łacina, labor.). Stanisław Ogrodowczyk, syn Łukasza i
+1 CONT Konstancji. Wiek 52 lat z aktu zgonu 1868 odpowiada temu urodzeniu. Utożsamienie z rodziną Łukasza
+1 CONT Ogrodowczyka (Zielińskiego) i Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @S0120@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Stanisław Ogrodowczyk i Marianna Olszewska, 1838, akt 2, parafia Dzierżbice
+1 NOTE @N0149@
+0 @N0149@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 11.11.1838, Dzierżbice, akt 2, AP Łódź. Stanisław
+1 CONT Ogrodowczyk, kawaler, 21 lat, syn Łukasza i Konstancji. Marianna Olszewska, panna, 20 lat, córka Marcina i
+1 CONT Doroty. Utożsamienie z rodziną Łukasza Ogrodowczyka (Zielińskiego) i Konstancji opiera się na zgodności imion
+1 CONT rodziców i parafii [?].
+0 @S0121@ SOUR
+1 TITL Indeks Geneteka: urodzenie Marcin Ogrodowczyk, 1839, akt 38, parafia Dzierżbice
+1 NOTE @N0150@
+0 @N0150@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 03.12.1839, Dzierżbice, akt 38, AP Łódź. Marcin Ogrodowczyk,
+1 CONT syn Stanisława i Marianny z domu Olszewska. Utożsamienie z rodziną Łukasza Ogrodowczyka (Zielińskiego) i
+1 CONT Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @I0451@ INDI
+1 NAME Marcin /Ogrodowczyk/
+2 TYPE birth
+2 GIVN Marcin
+2 SURN Ogrodowczyk
+1 SEX M
+1 BIRT
+2 DATE 3 DEC 1839
+2 PLAC Dzierżbice
+2 SOUR @S0121@
+2 NOTE @N0150@
+1 FAMC @F0150@
+2 PEDI birth
+0 @I0452@ INDI
+1 NAME Marcin //
+2 TYPE birth
+2 GIVN Marcin
+1 SEX M
+1 FAMS @F0153@
+0 @I0453@ INDI
+1 NAME Dorota //
+2 TYPE birth
+2 GIVN Dorota
+1 SEX F
+1 FAMS @F0153@
+0 @S0122@ SOUR
+1 TITL Indeks Geneteka: urodzenie Sebastian Jóźwiak (Ogrodowczyk), 1822, akt 4, parafia Dzierżbice
+1 NOTE @N0151@
+0 @N0151@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 21.01.1822, Dzierżbice, akt 4, AP Łódź. Sebastian (Sebastyan)
+1 CONT Jóźwiak, inne nazwisko Ogrodowczyk, syn Łukasza i Konstancji; w księdze Archiwum Diecezjalnego chrzest
+1 CONT 22.01.1822 (Zieliński? / Jóźwiak? / Ogrodowczyk). Utożsamienie z rodziną Łukasza Ogrodowczyka (Zielińskiego) i
+1 CONT Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @S0123@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Łukasz Ogrodowczyk i Konstancja Pawłówna, 1816, k. 30v, parafia Dzierżbice (Archiwum Diecezjalne w Łowiczu)
+1 NOTE @N0152@
+0 @N0152@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 21.01.1816, Dzierżbice, k. 30v, Archiwum Diecezjalne w
+1 CONT Łowiczu (łacina). Młody: Łukasz Ogrodowczyk, kawaler, 25 lat. Młoda: Konstancja Pawłówna, panna, 22 lata
+1 CONT (córka Pawła). Nazwisko panieńskie Konstancji: Pawłówna.
+0 @F0151@ FAM
+1 HUSB @I0446@
+1 WIFE @I0447@
+1 MARR
+2 DATE 13 NOV 1836
+2 PLAC Dzierżbice
+2 SOUR @S0117@
+2 NOTE @N0146@
+1 CHIL @I0448@
+0 @F0152@ FAM
+1 HUSB @I0449@
+1 WIFE @I0450@
+1 CHIL @I0447@
+0 @F0153@ FAM
+1 HUSB @I0452@
+1 WIFE @I0453@
+1 CHIL @I0445@
 0 TRLR
