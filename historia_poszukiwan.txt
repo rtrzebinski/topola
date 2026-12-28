@@ -812,3 +812,7 @@ Geneteka (wielkopolskie, Dzierżbice): Zieliński - urodzenia, małżeństwa i z
 - Nie dodane (inni): Łukasz Zieliński ur. 1847 (rodzice Józef i Zofia Jędrusiak), niezwiązany.
 - Dalej: rodzice Łukasza (Józef Zieliński + Marianna Bedyniak) i Konstancji (Paweł + Marianna),
   Ogrodowczyk jako starsze nazwisko rodziny.
+
+Geneteka (wielkopolskie, Dzierżbice): Bedyniak - zakładka zgonów (2026-12-28)
+- Tylko zgon Łukasza Zielińskiego 13.02.1882 (akt 8; już w GED). Ślubu Józefa i Marianny nie sprawdzono
+  (szukano w zgonach, nie w małżeństwach).
