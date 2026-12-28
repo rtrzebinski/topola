@@ -4623,6 +4623,11 @@
 2 SURN Zielińska
 2 SOUR @S0026@
 1 SEX F
+1 BIRT
+2 DATE 18 SEP 1831
+2 PLAC Dzierżbice
+2 SOUR @S0092@
+2 NOTE @N0121@
 1 NOTE @N0017@
 1 RESI
 2 DATE 27 OCT 1884
@@ -8017,9 +8022,10 @@
 1 SEX M
 1 FAMS @F0129@
 0 @I0395@ INDI
-1 NAME Konstancja //
+1 NAME Konstancja /Pawłówna/
 2 TYPE birth
 2 GIVN Konstancja
+2 SURN Pawłówna
 1 SEX F
 1 FAMS @F0129@
 0 @F0128@ FAM
