@@ -1767,8 +1767,12 @@
 1 SEX M
 1 BIRT
 2 DATE 11 MAY 1963
+2 SOUR @S0054@
+2 NOTE @N0059@
 1 DEAT
 2 DATE 24 APR 2014
+2 SOUR @S0054@
+2 NOTE @N0059@
 1 FAMC @F0027@
 2 PEDI birth
 1 FAMS @F0030@
@@ -1836,8 +1840,12 @@
 1 SEX M
 1 BIRT
 2 DATE 21 MAR 1988
+2 SOUR @S0054@
+2 NOTE @N0059@
 1 DEAT
 2 DATE 18 MAR 2004
+2 SOUR @S0054@
+2 NOTE @N0059@
 1 FAMC @F0030@
 2 PEDI birth
 1 CHAN
@@ -1865,8 +1873,12 @@
 1 SEX M
 1 BIRT
 2 DATE 20 JUL 1990
+2 SOUR @S0054@
+2 NOTE @N0059@
 1 DEAT
 2 DATE 13 DEC 2005
+2 SOUR @S0054@
+2 NOTE @N0059@
 1 FAMC @F0030@
 2 PEDI birth
 1 CHAN
@@ -1959,8 +1971,12 @@
 1 SEX M
 1 BIRT
 2 DATE 25 NOV 1911
+2 SOUR @S0056@
+2 NOTE @N0061@
 1 DEAT
 2 DATE 18 FEB 1981
+2 SOUR @S0056@
+2 NOTE @N0061@
 1 FAMS @F0027@
 1 FAMS @F0088@
 1 CHAN
@@ -4256,8 +4272,12 @@
 1 SEX M
 1 BIRT
 2 DATE 9 MAY 1921
+2 SOUR @S0055@
+2 NOTE @N0060@
 1 DEAT
 2 DATE 2 OCT 1982
+2 SOUR @S0055@
+2 NOTE @N0060@
 1 FAMS @F0087@
 1 NOTE Data zgonu z nagrobka (Stanisław Sulak, 09.05.1921 - 02.10.1982). Scalone z dawnym osobnym rekordem bez
 2 CONT imienia (Sulak, te same daty).
@@ -6865,4 +6885,33 @@
 1 CONT Fornalewicz (II żona Antoniego Trzebińskiego) jest siostrą Stanisławy Fornalewicz (I żony Antoniego,
 1 CONT zm. 26.10.1935). Ten sam ojciec w bazie (Wawrzyniec Fornalewicz), matki różne. Niepewne [?]: czy
 1 CONT Stanisława z nagrobka (ur. 1899) to Stanisława z aktu urodzenia nr 102 (ur. 1903).
+0 @S0054@ SOUR
+1 TITL Nagrobek Czarników (Grzegorz, Łukasz, Franciszek)
+1 OBJE @M0035@
+0 @M0035@ OBJE
+1 FILE nagrobki/2004_03_18_czarnik_grzegorz_1.jpg
+2 FORM jpeg
+2 TITL Nagrobek Czarników (Grzegorz, Łukasz, Franciszek)
+0 @S0055@ SOUR
+1 TITL Nagrobek Stanisława Sulaka
+1 OBJE @M0036@
+0 @M0036@ OBJE
+1 FILE nagrobki/1982_10_02_sulak_stanislaw_1.jpg
+2 FORM jpeg
+2 TITL Nagrobek Stanisława Sulaka
+0 @S0056@ SOUR
+1 TITL Nagrobek (tablica) Andrzeja Czarnika
+1 OBJE @M0037@
+0 @M0037@ OBJE
+1 FILE nagrobki/1981_02_18_czarnik_andrzej_1.jpg
+2 FORM jpeg
+2 TITL Nagrobek (tablica) Andrzeja Czarnika
+0 @N0059@ NOTE Szczegóły odczytu nagrobka Czarników (Grzegorz, Łukasz, Franciszek)
+1 CONT Napisy: Grzegorz * 21.03.1988 † 18.03.2004; Łukasz * 20.07.1990 † 13.12.2005; Franciszek
+1 CONT * [11?].05.1963 † 24.04.2014 (początek daty urodzenia przycięty na zdjęciu). Daty zgodne z bazą.
+1 CONT Cmentarz nieznany.
+0 @N0060@ NOTE Szczegóły odczytu nagrobka Stanisława Sulaka
+1 CONT Napisy: Stanisław Sulak * 09.05.1921 † 02.10.1982. Daty zgodne z bazą. Cmentarz nieznany.
+0 @N0061@ NOTE Szczegóły odczytu nagrobka (tablicy) Andrzeja Czarnika
+1 CONT Napisy: Andrzej Czarnik ur. 25 11 1911, zm. 18 02 1981. Daty zgodne z bazą. Cmentarz nieznany.
 0 TRLR
