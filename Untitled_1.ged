@@ -2569,21 +2569,6 @@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 01:15:00
-0 @I0161@ INDI
-1 NAME Maria /Trzebińska/
-2 TYPE birth
-2 GIVN Maria
-2 SURN Trzebińska
-1 SEX F
-1 BIRT
-2 DATE 1971
-1 DEAT
-2 DATE 16 OCT 1992
-1 FAMC @F0055@
-2 PEDI birth
-1 CHAN
-2 DATE 22 DEC 2025
-3 TIME 08:49:09
 0 @I0162@ INDI
 1 NAME Leonard /Trzebiński/
 2 TYPE birth
@@ -2774,12 +2759,12 @@
 2 DATE 4 NOV 2023
 3 TIME 13:35:05
 0 @I0177@ INDI
-1 NAME Maryla //
+1 NAME Maria //
 2 TYPE birth
-2 GIVN Maryla
-1 NAME Maryla /Trzebińska/
+2 GIVN Maria
+1 NAME Maria /Trzebińska/
 2 TYPE married
-2 GIVN Maryla
+2 GIVN Maria
 2 SURN Trzebińska
 1 SEX F
 1 BIRT
@@ -2788,9 +2773,11 @@
 2 DATE 16 OCT 1992
 1 FAMS @F0062@
 1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
+1 NOTE Imię: wcześniej Maryla [?] (źródło nieznane); na nagrobku rodziny Trzebińskich: Maria, żyła lat 70, zm. 16.10.1992.
+2 CONT Scalona z dawnym osobnym rekordem Maria Trzebińska (ur. 1971, zm. 16 X 1992, błędnie jako córka Stanisława
+2 CONT i Antoniny Trzybińskich); rok 1971 odrzucony jako błędny.
 1 CHAN
-2 DATE 11 MAR 2023
-3 TIME 17:23:26
+2 DATE 28 DEC 2026
 0 @I0178@ INDI
 1 NAME Maciej /Trzebiński/
 2 TYPE birth
@@ -5366,7 +5353,6 @@
 2 NOTE @N0015@
 2 NOTE @N0020@
 1 CHIL @I0005@
-1 CHIL @I0161@
 1 CHIL @I0162@
 1 CHIL @I0163@
 1 CHIL @I0421@

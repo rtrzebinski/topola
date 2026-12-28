@@ -275,3 +275,11 @@ Porządek nazwisk kobiet w GED (2026-12-27)
   (rodowe = nazwisko ojca), 29 bez ojca (nazwisko urodzeniowe puste). Dotychczasowe nazwisko zachowane jako
   NAME typu married + notatka przy osobie.
 - Pominięte: @I0019@ Nika Adamska, @I0161@ Maria Trzebińska (Trzybiński), @I0217@ Marzena Staniszewska.
+
+Maria/Maryla Trzebińska (2026-12-28)
+- Nagrobek rodziny Trzebińskich (Leonard zm. 31.05.1936, Stanisław zm. 26.10.1937, Barbara zm. 23.05.1955,
+  Maria zm. 16.10.1992 w wieku 70 lat, Henryk zm. 27.12.2000 w wieku 76 lat): Maria = @I0177@ (dawniej
+  Maryla, ur. 1922). Zdjęcie nagrobka jeszcze nie skatalogowane w doc/ ani w GED.
+- Usunięty błędny rekord @I0161@ Maria Trzebińska (ur. 1971, zm. 16.10.1992, jako dziecko Stanisława i
+  Antoniny): duplikat @I0177@ z błędnym rokiem i rodzicami. Imię @I0177@ zmienione na Maria, Maryla
+  zachowana w notatce [?].
