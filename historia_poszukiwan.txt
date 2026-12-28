@@ -295,3 +295,9 @@ Linia Zofii Stefańczak (2026-12-28, drzewo z Ancestry, bez dokumentu)
 - Agata miała pierwszego męża Michała Koczerę (1880-1910), syn Paul Koczera (1907-1992) z żoną Julią
   Sopel (1912-2008; jej rodzice Mateusz J. Sopel 1889-1971 i Antonina Cieśla 1880-1960). Nie dodane do GED:
   Agata jest powinowatą (żona brata pradziadka Karola), a oni nie są krewnymi.
+
+Czyszczenie pustych rekordów (2026-12-28)
+- Usunięte puste, izolowane rekordy: @I0056@ Henryk i @I0057@ Ryszard Trzebiński (duplikaty @I0125@ i
+  @I0126@), @I0171@ Stefania Trzebińska (@I0188@), @I0132@ Anna Noga (@I0063@), @I0133@ Jakub i @I0134@ Jacek
+  Noga (synowie Anny, w GED jako @I0137@ Jakub Kurek i @I0136@ Jacek Kurek), @I0148@ Jadwiga Tomczak.
+- Zostawiony do ustalenia: @I0035@ Genowefa Łagutin (osoba istniała, miejsce w rodzinie nieznane).

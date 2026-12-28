@@ -993,24 +993,6 @@
 1 CHAN
 2 DATE 11 MAR 2023
 3 TIME 16:56:09
-0 @I0056@ INDI
-1 NAME Henryk /Trzebiński/
-2 TYPE birth
-2 GIVN Henryk
-2 SURN Trzebiński
-1 SEX M
-1 CHAN
-2 DATE 6 MAR 2023
-3 TIME 17:48:32
-0 @I0057@ INDI
-1 NAME Ryszard /Trzebiński/
-2 TYPE birth
-2 GIVN Ryszard
-2 SURN Trzebiński
-1 SEX M
-1 CHAN
-2 DATE 8 MAR 2023
-3 TIME 19:44:28
 0 @I0058@ INDI
 1 NAME Violetta //
 2 TYPE birth
@@ -2151,33 +2133,6 @@
 1 CHAN
 2 DATE 4 NOV 2023
 3 TIME 20:33:20
-0 @I0132@ INDI
-1 NAME Anna /Noga/
-2 TYPE birth
-2 GIVN Anna
-2 SURN Noga
-1 SEX F
-1 CHAN
-2 DATE 8 MAR 2023
-3 TIME 07:20:17
-0 @I0133@ INDI
-1 NAME Jakub /Noga/
-2 TYPE birth
-2 GIVN Jakub
-2 SURN Noga
-1 SEX M
-1 CHAN
-2 DATE 8 MAR 2023
-3 TIME 07:20:14
-0 @I0134@ INDI
-1 NAME Jacek /Noga/
-2 TYPE birth
-2 GIVN Jacek
-2 SURN Noga
-1 SEX M
-1 CHAN
-2 DATE 8 MAR 2023
-3 TIME 07:20:14
 0 @I0135@ INDI
 1 NAME Leszek /Kurek/
 2 TYPE birth
@@ -2341,15 +2296,6 @@
 1 CHAN
 2 DATE 30 SEP 2026
 3 TIME 00:00:00
-0 @I0148@ INDI
-1 NAME Jadwiga /Tomczak/
-2 TYPE birth
-2 GIVN Jadwiga
-2 SURN Tomczak
-1 SEX F
-1 CHAN
-2 DATE 22 DEC 2025
-3 TIME 07:58:02
 0 @I0149@ INDI
 1 NAME Ignacy /Matusiak/
 2 TYPE birth
@@ -2684,15 +2630,6 @@
 1 CHAN
 2 DATE 8 MAR 2023
 3 TIME 19:42:50
-0 @I0171@ INDI
-1 NAME Stefania /Trzebińska/
-2 TYPE birth
-2 GIVN Stefania
-2 SURN Trzebińska
-1 SEX F
-1 CHAN
-2 DATE 8 MAR 2023
-3 TIME 19:44:28
 0 @I0172@ INDI
 1 NAME Jerzy /Trzebiński/
 2 TYPE birth
