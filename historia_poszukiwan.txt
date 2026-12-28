@@ -388,3 +388,28 @@ Nagrobki Czarników i Sulaka (2026-12-28)
 - nagrobki/1981_02_18_czarnik_andrzej_1: Andrzej Czarnik 25.11.1911 - 18.02.1981; zgodne z GED (@I0114@).
 - Zdjęcia z Facebooka, bez EXIF. Odręczne drzewo (IMG_20231103_170218.jpg, Xiaomi, 2023-11-03) nie jest
   nagrobkiem; do osobnego omówienia.
+
+Odręczne drzewo rodzinne (IMG_20231103_170218.jpg, Xiaomi, 2023-11-03) - porównanie z GED (2026-12-28)
+- Zgodne z GED: dzieci Karola i Agnieszki Staniszewskich oraz ich potomkowie (Czarnik, Trzebiński, Noga,
+  Murawski, Edward), rodzina Pinkowicz (Maria Mendycka, ur. 1914 w GED jako Marianna).
+- Rozbieżności i nowe informacje (GED bez zmian, brak dokumentu):
+  - Rodzice Agnieszki Mendyckiej: drzewo „Jan Mendycki + Maria (poprawione na Anna)"; GED: Karol Mendycki
+    i Anna Żurawska.
+  - Michał Mendycki + Bronisława: drzewo podaje dzieci Jan, Józef, Maria, Hanna, Andrzej; GED: Jan, Maria,
+    Anna (brak Józefa i Andrzeja).
+  - Joanna Noga (@I0062@): drzewo „Jolanta + Leszek Jastrzębski", syn Michał + Nina; GED: Joanna,
+    Michał Jarzębski + Katarzyna.
+  - Nazwiska rodowe żon/mężów, których GED nie ma: Celina Osiadła, Grażyna Stadnik, Danuta Jasińska
+    (żona Edwarda Czarnika), Genowefa Najda (żona Franciszka Czarnika), Edyta Poręba, Ewelina Duda.
+  - Teresa Mocha i Edward (dzieci Andrzeja Czarnika) są oznaczeni „(Wiktoria)": prawdopodobnie matką
+    była pierwsza żona Andrzeja Wiktoria [?]; w GED @F0088@ bez żony.
+  - Rodzice Pawła Midowicza (@I0070@): Maciej Midowicz + Maria Mika (jego rodzice Krystyna + Mieczysław
+    Midowicz; jej Katarzyna + Józef); siostra Katarzyna. Brak w GED.
+  - Rodzice Jacka Kmiecika: Maria + ? ; jej rodzeństwo Bolesław + Teresa (dzieci Halina + Kazimierz
+    Kasprzyk, Bogdan + Halina Sobota) z potomkami. Brak w GED.
+  - Rodzeństwo Karola Staniszewskiego: drzewo wymienia Wiktorię, Marię, Andrzeja, Wojciecha i jedno
+    imię nieczytelne (Nawiński/Nowiński?); GED ma Pawła i drugiego Karola (1893-96), których drzewo nie
+    ma. Stanisława Staniszewskiego (ur. 1945) z rodziną drzewo nie podaje.
+  - Rodzina Bronczyk (Ludwika + Stanisław Bronczyk, Józef + Stanisława Bronczyk, Czesława + Zdzisław
+    Szwajca, Halina + Antoni Drożdż, Zofia + Tadeusz Gabryś itd.): brak w GED, powiązanie z resztą
+    drzewa niejasne.
