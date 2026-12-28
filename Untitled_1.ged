@@ -8028,6 +8028,9 @@
 1 CHIL @I0296@
 1 CHIL @I0396@
 1 CHIL @I0397@
+1 CHIL @I0398@
+1 CHIL @I0400@
+1 CHIL @I0402@
 0 @F0129@ FAM
 1 HUSB @I0394@
 1 WIFE @I0395@
@@ -8083,4 +8086,154 @@
 2 NOTE @N0117@
 1 FAMC @F0128@
 2 PEDI birth
+0 @S0089@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Franciszek Sisler i Rozalia Kowalczyk, 1864, akt 7, parafia Dzierżbice
+1 NOTE @N0118@
+0 @N0118@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 25.09.1864, Dzierżbice, akt 7, AP Łódź.
+1 CONT Młody: Franciszek Sisler, wdowiec, 23 lata, syn Jana i Marianny. Młoda: Rozalia Kowalczyk, panna, 25 lat,
+1 CONT córka Mikołaja i Domiceli. Uznanie za córkę Mikołaja i Dominiki/Domiceli Jaszczak (rodzeństwo Mateusza)
+1 CONT opiera się na zgodności imion rodziców i parafii [?].
+0 @S0090@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Jan Kowalczyk i Wiktoria Kowalczyk, 1865, akt 22, parafia Dzierżbice
+1 NOTE @N0119@
+0 @N0119@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 20.11.1865, Dzierżbice, akt 22 (AP Łódź i Archiwum
+1 CONT Diecezjalne w Łowiczu). Młody: Jan Kowalczyk, kawaler, 22 lata, syn Andrzeja i Zofii. Młoda: Wiktoria
+1 CONT Kowalczyk, panna, 25 lat, córka Mikołaja i Domiceli. Uznanie za córkę Mikołaja i Dominiki/Domiceli Jaszczak
+1 CONT (rodzeństwo Mateusza) opiera się na zgodności imion rodziców i parafii [?].
+0 @S0091@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Michał Kowalczyk i Tekla Wawrzyniak, 1873, akt 15, parafia Dzierżbice
+1 NOTE @N0120@
+0 @N0120@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 17.11.1873, Dzierżbice, akt 15, Archiwum Diecezjalne w
+1 CONT Łowiczu. Młody: Michał Kowalczyk, syn Mikołaja i Dominiki. Młoda: Tekla Wawrzyniak, córka Stanisława i
+1 CONT Franciszki. Uznanie za syna Mikołaja i Dominiki Jaszczak (brat Mateusza) opiera się na zgodności imion
+1 CONT rodziców i parafii [?].
+0 @I0398@ INDI
+1 NAME Rozalia /Kowalczyk/
+2 TYPE birth
+2 GIVN Rozalia
+2 SURN Kowalczyk
+1 SEX F
+1 FAMC @F0128@
+2 PEDI birth
+1 FAMS @F0130@
+0 @I0399@ INDI
+1 NAME Franciszek /Sisler/
+2 TYPE birth
+2 GIVN Franciszek
+2 SURN Sisler
+1 SEX M
+1 FAMC @F0133@
+2 PEDI birth
+1 FAMS @F0130@
+0 @I0400@ INDI
+1 NAME Wiktoria /Kowalczyk/
+2 TYPE birth
+2 GIVN Wiktoria
+2 SURN Kowalczyk
+1 SEX F
+1 FAMC @F0128@
+2 PEDI birth
+1 FAMS @F0131@
+0 @I0401@ INDI
+1 NAME Jan /Kowalczyk/
+2 TYPE birth
+2 GIVN Jan
+2 SURN Kowalczyk
+1 SEX M
+1 FAMC @F0134@
+2 PEDI birth
+1 FAMS @F0131@
+0 @I0402@ INDI
+1 NAME Michał /Kowalczyk/
+2 TYPE birth
+2 GIVN Michał
+2 SURN Kowalczyk
+1 SEX M
+1 FAMC @F0128@
+2 PEDI birth
+1 FAMS @F0132@
+0 @I0403@ INDI
+1 NAME Tekla /Wawrzyniak/
+2 TYPE birth
+2 GIVN Tekla
+2 SURN Wawrzyniak
+1 SEX F
+1 FAMC @F0135@
+2 PEDI birth
+1 FAMS @F0132@
+0 @I0404@ INDI
+1 NAME Jan /Sisler/
+2 TYPE birth
+2 GIVN Jan
+2 SURN Sisler
+1 SEX M
+1 FAMS @F0133@
+0 @I0405@ INDI
+1 NAME Marianna //
+2 TYPE birth
+2 GIVN Marianna
+1 SEX F
+1 FAMS @F0133@
+0 @I0406@ INDI
+1 NAME Andrzej /Kowalczyk/
+2 TYPE birth
+2 GIVN Andrzej
+2 SURN Kowalczyk
+1 SEX M
+1 FAMS @F0134@
+0 @I0407@ INDI
+1 NAME Zofia //
+2 TYPE birth
+2 GIVN Zofia
+1 SEX F
+1 FAMS @F0134@
+0 @I0408@ INDI
+1 NAME Stanisław /Wawrzyniak/
+2 TYPE birth
+2 GIVN Stanisław
+2 SURN Wawrzyniak
+1 SEX M
+1 FAMS @F0135@
+0 @I0409@ INDI
+1 NAME Franciszka //
+2 TYPE birth
+2 GIVN Franciszka
+1 SEX F
+1 FAMS @F0135@
+0 @F0130@ FAM
+1 HUSB @I0399@
+1 WIFE @I0398@
+1 MARR
+2 DATE 25 SEP 1864
+2 PLAC Dzierżbice
+2 SOUR @S0089@
+2 NOTE @N0118@
+0 @F0131@ FAM
+1 HUSB @I0401@
+1 WIFE @I0400@
+1 MARR
+2 DATE 20 NOV 1865
+2 PLAC Dzierżbice
+2 SOUR @S0090@
+2 NOTE @N0119@
+0 @F0132@ FAM
+1 HUSB @I0402@
+1 WIFE @I0403@
+1 MARR
+2 DATE 17 NOV 1873
+2 PLAC Dzierżbice
+2 SOUR @S0091@
+2 NOTE @N0120@
+0 @F0133@ FAM
+1 HUSB @I0404@
+1 WIFE @I0405@
+1 CHIL @I0399@
+0 @F0134@ FAM
+1 HUSB @I0406@
+1 WIFE @I0407@
+1 CHIL @I0401@
+0 @F0135@ FAM
+1 HUSB @I0408@
+1 WIFE @I0409@
+1 CHIL @I0403@
 0 TRLR
