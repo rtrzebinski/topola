@@ -135,6 +135,7 @@
 2 DATE 22 DEC 2025
 3 TIME 08:49:09
 0 @I0006@ INDI
+1 NOTE @N0058@
 1 NAME Kazimiera /Fornalewicz/
 2 TYPE birth
 2 GIVN Kazimiera
@@ -2484,6 +2485,7 @@
 2 DATE 4 NOV 2023
 3 TIME 15:07:37
 0 @I0150@ INDI
+1 NOTE @N0058@
 1 NAME Stanisława /Fornalewicz/
 2 TYPE birth
 2 GIVN Stanisława
@@ -6859,4 +6861,8 @@
 1 CONT lat 21 [?] zm. 23.05.1955; Maria żyła lat 70 zm. 16.10.1992; Henryk żył lat 76 zm. 27.12.2000.
 1 CONT Nagrobek nie podaje dat urodzenia, tylko wiek; wiek zgodny z datami w bazie. Cmentarz: Włocławek [?]
 1 CONT (wg informacji użytkownika, niepewne).
+0 @N0058@ NOTE Wg relacji rodziny (odręczny szkic Violetty Trzebińskiej oraz informacja użytkownika) Kazimiera
+1 CONT Fornalewicz (II żona Antoniego Trzebińskiego) jest siostrą Stanisławy Fornalewicz (I żony Antoniego,
+1 CONT zm. 26.10.1935). Ten sam ojciec w bazie (Wawrzyniec Fornalewicz), matki różne. Niepewne [?]: czy
+1 CONT Stanisława z nagrobka (ur. 1899) to Stanisława z aktu urodzenia nr 102 (ur. 1903).
 0 TRLR
