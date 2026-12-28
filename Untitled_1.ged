@@ -124,6 +124,9 @@
 2 SOUR @S0050@
 2 NOTE @N0054@
 2 PLAC Włocławek
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0050@
 1 FAMC @F0046@
 2 PEDI birth
 1 FAMS @F0002@
@@ -145,6 +148,9 @@
 2 SOUR @S0050@
 2 NOTE @N0054@
 2 PLAC Włocławek
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0050@
 1 FAMC @F0097@
 2 PEDI birth
 1 FAMS @F0002@
@@ -2077,6 +2083,9 @@
 2 SOUR @S0053@
 2 NOTE @N0057@
 2 PLAC Włocławek
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0053@
 1 FAMC @F0034@
 2 PEDI birth
 1 FAMS @F0052@
@@ -2095,6 +2104,9 @@
 2 DATE 7 FEB 2006
 2 SOUR @S0051@
 2 NOTE @N0055@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0051@
 1 FAMC @F0034@
 2 PEDI birth
 1 FAMS @F0057@
@@ -2115,6 +2127,9 @@
 2 DATE 1970
 2 SOUR @S0052@
 2 NOTE @N0056@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0052@
 1 FAMC @F0034@
 2 PEDI birth
 1 FAMS @F0049@
@@ -2483,6 +2498,9 @@
 2 DATE 26 OCT 1935
 2 SOUR @S0052@
 2 NOTE @N0056@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0052@
 1 FAMC @F0096@
 2 PEDI birth
 1 FAMS @F0034@
@@ -2501,6 +2519,9 @@
 2 DATE 22 JAN 1936
 2 SOUR @S0050@
 2 NOTE @N0054@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0050@
 1 FAMC @F0034@
 2 PEDI birth
 1 NOTE @N0002@
@@ -2522,6 +2543,9 @@
 2 DATE 26 OCT 1937
 2 SOUR @S0053@
 2 NOTE @N0057@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0053@
 1 BAPM
 2 DATE 18 APR 1861
 2 PLAC Rdutów
@@ -2596,6 +2620,9 @@
 2 DATE 31 MAY 1936
 2 SOUR @S0053@
 2 NOTE @N0057@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0053@
 1 FAMC @F0046@
 2 PEDI birth
 1 FAMS @F0047@
@@ -2626,6 +2653,9 @@
 2 DATE 23 MAY 1955
 2 SOUR @S0053@
 2 NOTE @N0057@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0053@
 1 FAMC @F0047@
 2 PEDI birth
 1 CHAN
@@ -2713,6 +2743,9 @@
 2 DATE 13 MAY 1995
 2 SOUR @S0051@
 2 NOTE @N0055@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0051@
 1 FAMC @F0057@
 2 PEDI birth
 1 FAMS @F0051@
@@ -2734,6 +2767,9 @@
 2 DATE 3 JAN 2022
 2 SOUR @S0051@
 2 NOTE @N0055@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0051@
 1 FAMS @F0051@
 1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 NOTE Data urodzenia z wieku na nagrobku (żyła lat 61, zm. 03.01.2022); wcześniej wpisany rok 1941 [?] (prawdopodobnie
@@ -2789,6 +2825,9 @@
 2 DATE 16 OCT 1992
 2 SOUR @S0053@
 2 NOTE @N0057@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0053@
 1 FAMS @F0052@
 1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 NOTE Imię: wcześniej Maryla [?] (źródło nieznane); na nagrobku rodziny Trzebińskich: Maria, żyła lat 70, zm. 16.10.1992.
@@ -2939,6 +2978,9 @@
 2 DATE 9 MAR 2015
 2 SOUR @S0051@
 2 NOTE @N0055@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0051@
 1 FAMS @F0057@
 1 NOTE Nazwisko urodzeniowe poprawione: wcześniej błędnie wpisane nazwisko męża (Trzebińska); rodowe nieznane.
 1 NOTE Data zgonu 9 III 2015 z nagrobka (żyła lat 87); wcześniej wpisana 9 IV 2015 [?].
@@ -3847,6 +3889,9 @@
 2 DATE 21 NOV 1936
 2 SOUR @S0050@
 2 NOTE @N0054@
+1 BURI
+2 PLAC Cmentarz, Włocławek
+2 SOUR @S0050@
 1 RESI
 2 DATE 27 OCT 1884
 2 PLAC Wewierz
@@ -6777,7 +6822,7 @@
 0 @N0054@ NOTE Szczegóły odczytu nagrobka Trzebińskich (Kazimiera, Antoni, Wacuś, Antonina)
 1 CONT Napisy: Kazimiera żyła lat 97 zm. 05.V.2011; Antoni żył lat 69 zm. 27.XI.1965; Wacuś żył 8 m-cy zm.
 1 CONT 22.I.1936; Antonina żyła lat 72 zm. 21.XI.1936. Nagrobek nie podaje dat urodzenia, tylko wiek;
-1 CONT wiek zgodny z datami w bazie. Cmentarz nieznany.
+1 CONT wiek zgodny z datami w bazie. Cmentarz: Włocławek [?] (wg informacji użytkownika, niepewne).
 0 @S0051@ SOUR
 1 TITL Nagrobek Jerzego, Ryszarda, Stefanii i Violetty Trzebińskich oraz Tadeusza Jezierskiego
 1 OBJE @M0032@
@@ -6788,7 +6833,8 @@
 0 @N0055@ NOTE Szczegóły odczytu nagrobka Jerzego, Ryszarda, Stefanii i Violetty Trzebińskich
 1 CONT Napisy: Jerzy żył lat 37 zm. 13.05.1995; Ryszard żył lat 79 zm. 7.02.2006; Stefania żyła lat 87 zm.
 1 CONT 09.03.2015; Violetta żyła lat 61 zm. 03.01.2022. Na tym samym grobie także Tadeusz Jezierski (żył lat
-1 CONT 30, zm. 19.06.1956), pokrewieństwo nieznane. Cmentarz nieznany.
+1 CONT 30, zm. 19.06.1956), pokrewieństwo nieznane. Cmentarz: Włocławek [?] (wg informacji użytkownika,
+1 CONT niepewne).
 0 @S0052@ SOUR
 1 TITL Nagrobek Trzebińskich (Stanisława i Czesław)
 1 OBJE @M0033@
@@ -6799,7 +6845,8 @@
 0 @N0056@ NOTE Szczegóły odczytu nagrobka Trzebińskich (Stanisława i Czesław)
 1 CONT Napisy: Stanisława 1899 - 1935; Czesław 1929 - 1970. Rok urodzenia Stanisławy na nagrobku (1899) nie
 1 CONT zgadza się z aktem urodzenia z 1903 r. (akt nr 102, Wieniec; ponowny odczyt potwierdził rok 1903),
-1 CONT więc w bazie pozostaje 1903; rok zgonu 1935 zgodny. Cmentarz nieznany.
+1 CONT więc w bazie pozostaje 1903; rok zgonu 1935 zgodny. Cmentarz: Włocławek [?] (wg informacji
+1 CONT użytkownika, niepewne).
 0 @S0053@ SOUR
 1 TITL Nagrobek Trzebińskich (Leonard, Stanisław, Barbara, Maria, Henryk)
 1 OBJE @M0034@
@@ -6810,5 +6857,6 @@
 0 @N0057@ NOTE Szczegóły odczytu nagrobka Trzebińskich (Leonard, Stanisław, Barbara, Maria, Henryk)
 1 CONT Napisy: Leonard żył lat 28 zm. 31.05.1936; Stanisław zm. 26.10.1937 (wiek zasłonięty [?]); Barbara żyła
 1 CONT lat 21 [?] zm. 23.05.1955; Maria żyła lat 70 zm. 16.10.1992; Henryk żył lat 76 zm. 27.12.2000.
-1 CONT Nagrobek nie podaje dat urodzenia, tylko wiek; wiek zgodny z datami w bazie. Cmentarz nieznany.
+1 CONT Nagrobek nie podaje dat urodzenia, tylko wiek; wiek zgodny z datami w bazie. Cmentarz: Włocławek [?]
+1 CONT (wg informacji użytkownika, niepewne).
 0 TRLR
