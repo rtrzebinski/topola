@@ -2104,6 +2104,8 @@
 2 GIVN Henryk
 2 SURN Trzebiński
 1 SEX M
+1 SOUR @S0063@
+1 NOTE @N0085@
 1 BIRT
 2 DATE 23 OCT 1924
 1 DEAT
@@ -2850,6 +2852,8 @@
 2 GIVN Maria
 2 SURN Trzebińska
 1 SEX F
+1 SOUR @S0063@
+1 NOTE @N0084@
 1 BIRT
 2 DATE 6 AUG 1922
 1 DEAT
@@ -5161,6 +5165,8 @@
 1 WIFE @I0056@
 1 MARR
 2 DATE 7 JUN 1975
+2 SOUR @S0062@
+2 NOTE @N0083@
 1 CHIL @I0057@
 1 CHAN
 2 DATE 8 MAR 2023
@@ -7500,4 +7506,33 @@
 2 TITL Indeks zgonów, Dubiecko (Geneteka), staniszewski tomasz
 0 @N0082@ NOTE Indeks Geneteka (Dubiecko): akt nr 9 z 1842 r. Tomasz Staniszewski (rodzice Bartłomiej i Katarzyna Hendzel)
 1 CONT i Zofia Darasz (rodzice Jan i Barbara Pinkowicz). W indeksie nazwisko Zofii zapisane Darasz (w innych wpisach Daraż).
+0 @S0062@ SOUR
+1 TITL Odręczne drzewo rodzinne Trzebińskich (autor prawdopodobnie Bogumił Trzebiński [?], 2023)
+1 OBJE @M0043@
+1 NOTE @N0086@
+0 @M0043@ OBJE
+1 FILE inne/2023_03_11_trzebinski_bogumil_drzewo_rodzinne.jpg
+2 FORM jpeg
+2 TITL Odręczne drzewo rodzinne Trzebińskich (Bogumił Trzebiński [?], 2023)
+0 @S0063@ SOUR
+1 TITL Odręczne drzewo rodzinne Trzebińskich od Violetty Trzebińskiej (zrzut z Messengera, 2023)
+1 OBJE @M0044@
+1 NOTE @N0087@
+0 @M0044@ OBJE
+1 FILE inne/2023_03_11_trzebinska_violetta_drzewo_rodzinne.jpg
+2 FORM jpeg
+2 TITL Odręczne drzewo rodzinne Trzebińskich od Violetty Trzebińskiej (2023)
+0 @N0083@ NOTE Wg odręcznego drzewa (autor prawdopodobnie Bogumił Trzebiński [?]) ślub Stefana i Violetty: 07.06.79
+1 CONT (ostatnia cyfra poprawiana); w GED 7 VI 1975 (syn Bogumił ur. 1976). Rozbieżność nierozstrzygnięta [?].
+0 @N0084@ NOTE Wg odręcznego drzewa Violetty Trzebińskiej nazwisko rodowe Marii: Piandowska [?] (odczyt niepewny:
+1 CONT Piandowska/Pieńdowska). Nazwisko w GED bez zmian.
+0 @N0085@ NOTE Wg odręcznego drzewa Violetty Trzebińskiej dzieci Henryka i Marii: Wiesław, Elżbieta, Aniceta (zm.
+1 CONT 30.10.1947) [?]. Wiesława i Anicety nie wprowadzono do bazy (nie wiadomo, czy to rodzeństwo Macieja i Anity;
+1 CONT Aniceta może być Anitą [?]).
+0 @N0086@ NOTE Odręczne drzewo rodzinne Trzebińskich (zdjęcie kartki, 2023-03-11): Marcin -> Stanisław -> Antoni, Leon
+1 CONT (Leonard), Ignacy oraz potomkowie; przy Stanisławie dopisek „Maria" (znaczenie nieznane [?]). Pełna transkrypcja
+1 CONT w pliku .txt. Autor nieznany, prawdopodobnie Bogumił Trzebiński [?].
+0 @N0087@ NOTE Odręczne drzewo rodzinne Trzebińskich od Violetty Trzebińskiej (zrzut z Messengera, 2023-03-11): Marcin
+1 CONT i Konstancja, Stanisław i Antonina Kowalczyk, Antoni, Leonard, Stanisława i Kazimiera Fornalewicz, Henryk i
+1 CONT Maria Piandowska [?] z dziećmi. Pełna transkrypcja w pliku .txt; odczyt niepewny [?].
 0 TRLR
