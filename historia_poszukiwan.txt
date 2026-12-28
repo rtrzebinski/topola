@@ -321,3 +321,13 @@ Grób Jerzego Trzebińskiego i notatka z Włocławka (2026-12-28, zdjęcia nagro
 2026-12-28 - cleanup GED: nagłówek
   - HEAD: FILE bez lokalnej ścieżki, COPR uzupełnione (Robert Trzebiński). Po eksporcie z Gramps
     nagłówek może wrócić do poprzedniej postaci.
+
+Dokumenty USA: Zofia i Chester Stefańczak, Agata Staniszewska (2026-12-28, nowe w doc/)
+- Dodane skany i analizy: urodzenie Czesława 1915, ślub 1943 (nr 766), urodzenie Zofii 1920, zgon
+  Zofii 1989, zgon Agaty 1960.
+- Zgon Zofii: 1989-03-31 (Lowell) - potwierdza GED. Data 1980 z drzewa Ancestry jest błędna.
+- Zofia: rodzice Andrew Stanaski i Agatha Nicpon (potwierdza Nicpon jako nazwisko rodowe Agaty).
+- Agata zm. 1960-07-09 w Dracut, wiek 70 lat (ok. 1889-1890), GED ma urodzenie 1881, Ancestry 1882.
+  Rozbieżność do rozstrzygnięcia. Rodzice Agaty: Jan Nicpon i Maryanna Karnas [?].
+- Rodzice Czesława: Ludwik Stefanczak i Mary Wroblewska [?]. Nie ma ich w GED.
+- Pisownia w aktach: Stanaski (nie Staniszewski), Stefanczak.
