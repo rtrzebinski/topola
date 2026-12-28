@@ -8020,6 +8020,17 @@
 2 GIVN Łukasz
 2 SURN Zieliński
 1 SEX M
+1 BIRT
+2 DATE ABT 1791
+2 SOUR @S0093@
+2 NOTE @N0122@
+1 DEAT
+2 DATE 13 FEB 1882
+2 PLAC Dzierżbice
+2 SOUR @S0094@
+2 NOTE @N0123@
+1 FAMC @F0136@
+2 PEDI birth
 1 FAMS @F0129@
 0 @I0395@ INDI
 1 NAME Konstancja /Pawłówna/
@@ -8027,6 +8038,12 @@
 2 GIVN Konstancja
 2 SURN Pawłówna
 1 SEX F
+1 BIRT
+2 DATE ABT 1793
+2 SOUR @S0093@
+2 NOTE @N0122@
+1 FAMC @F0137@
+2 PEDI birth
 1 FAMS @F0129@
 0 @F0128@ FAM
 1 HUSB @I0392@
@@ -8040,7 +8057,25 @@
 0 @F0129@ FAM
 1 HUSB @I0394@
 1 WIFE @I0395@
+1 MARR
+2 DATE 21 JAN 1816
+2 PLAC Dzierżbice
+2 SOUR @S0093@
+2 NOTE @N0122@
 1 CHIL @I0297@
+1 CHIL @I0414@
+1 CHIL @I0415@
+1 CHIL @I0416@
+1 CHIL @I0417@
+1 CHIL @I0418@
+1 CHIL @I0419@
+1 CHIL @I0420@
+1 CHIL @I0421@
+1 CHIL @I0422@
+1 CHIL @I0423@
+1 CHIL @I0424@
+1 CHIL @I0425@
+1 CHIL @I0426@
 0 @S0085@ SOUR
 1 TITL Indeks Geneteka: małżeństwo Mateusz Kowalczyk i Franciszka Zielińska, 1865, akt 4, parafia Dzierżbice
 1 NOTE @N0114@
@@ -8249,4 +8284,585 @@
 1 HUSB @I0408@
 1 WIFE @I0409@
 1 CHIL @I0403@
+0 @S0093@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Łukasz Ogrodowczyk (Zieliński) i Konstancja, 1816, akt 5, parafia Dzierżbice
+1 NOTE @N0122@
+0 @N0122@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 21.01.1816, Dzierżbice, akt 5, AP Łódź. Młody: Łukasz
+1 CONT Ogrodowczyk (inne nazwisko: Zieliński), 25 lat, syn Józefa i Marianny. Młoda: Konstancja (bez nazwiska), 22
+1 CONT lata, córka Pawła [?] i Marianny (znak zapytania z indeksu).
+0 @S0094@ SOUR
+1 TITL Indeks Geneteka: zgon Łukasz Zieliński, 1882, akt 8, parafia Dzierżbice
+1 NOTE @N0123@
+0 @N0123@ NOTE Wg indeksu Geneteka (bez skanu aktu): zgon 13.02.1882, Dzierżbice, akt 8, Archiwum Diecezjalne w Łowiczu
+1 CONT (drugi wpis: AP Konin, dane ze skorowidza). Łukasz Zieliński, wdowiec, 100 lat, syn Józefa i Marianny z domu
+1 CONT Bedyniak. Wiek 100 lat nie zgadza się z wiekiem 25 lat w akcie ślubu 1816 (ok. 1791) - zapewne zawyżony.
+1 CONT Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @S0095@ SOUR
+1 TITL Indeks Geneteka: urodzenie Paweł Zieliński, 1820, akt 3, parafia Dzierżbice
+1 NOTE @N0124@
+0 @N0124@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 08.01.1820, Dzierżbice, akt 3, AP Łódź; drugi wpis (Archiwum
+1 CONT Diecezjalne w Łowiczu): chrzest 25.01.1820, k. 96, syn służącego, inne nazwisko Ogrodowczyk. Syn Łukasza i
+1 CONT Konstancji. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i
+1 CONT parafii [?].
+0 @S0096@ SOUR
+1 TITL Indeks Geneteka: zgon Paweł Zieliński, 1827, akt 7, parafia Dzierżbice
+1 NOTE @N0125@
+0 @N0125@ NOTE Wg indeksu Geneteka (bez skanu aktu): zgon 26.01.1827, Dzierżbice, akt 7, AP Łódź. Paweł Zieliński, 7 lat, syn
+1 CONT Łukasza i Konstancji. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion
+1 CONT rodziców i parafii [?].
+0 @S0097@ SOUR
+1 TITL Indeks Geneteka: zgon Marya Zielińska, 1819, akt 17, parafia Dzierżbice
+1 NOTE @N0126@
+0 @N0126@ NOTE Wg indeksu Geneteka (bez skanu aktu): zgon 15.04.1819, Dzierżbice, akt 17, AP Łódź (drugi wpis: Archiwum
+1 CONT Diecezjalne w Łowiczu, 23.03.1819, k. 47v, inne nazwisko Jóźwiak [?]; daty różnią się). Marya Zielińska, 7
+1 CONT tygodni, córka Łukasza i Konstancji. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na
+1 CONT zgodności imion rodziców i parafii [?].
+0 @S0098@ SOUR
+1 TITL Indeks Geneteka: chrzest Sebastian Zieliński, 1822, parafia Dzierżbice
+1 NOTE @N0127@
+0 @N0127@ NOTE Wg indeksu Geneteka (bez skanu aktu): chrzest 22.01.1822, Dzierżbice, k. 103v, Archiwum Diecezjalne w Łowiczu
+1 CONT (łacina, labor.). Sebastian Zieliński [?] (inne nazwiska: Jóźwiak [?], Ogrodowczyk), syn Łukasza i Konstancji.
+1 CONT Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @S0099@ SOUR
+1 TITL Indeks Geneteka: chrzest Roch Zieliński, 1823, parafia Dzierżbice
+1 NOTE @N0128@
+0 @N0128@ NOTE Wg indeksu Geneteka (bez skanu aktu): chrzest 13.08.1823, Dzierżbice, k. 109v, Archiwum Diecezjalne w Łowiczu
+1 CONT (łacina). Roch Zieliński, syn Łukasza i Konstancji. W AP Łódź jest wpis o urodzeniu Ignacego z 12.08.1823 (akt
+1 CONT 57) tych samych rodziców; możliwe bliźnięta albo błąd indeksu [?]. Utożsamienie z rodziną Łukasza Zielińskiego
+1 CONT i Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @S0100@ SOUR
+1 TITL Indeks Geneteka: urodzenie Ignacy Zieliński, 1823, akt 57, parafia Dzierżbice
+1 NOTE @N0129@
+0 @N0129@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 12.08.1823, Dzierżbice, akt 57, AP Łódź. Ignacy Zieliński, syn
+1 CONT Łukasza i Konstancji. Tego samego dnia chrzest Rocha (patrz Roch Zieliński); możliwe bliźnięta albo błąd
+1 CONT indeksu [?]. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i
+1 CONT parafii [?].
+0 @S0101@ SOUR
+1 TITL Indeks Geneteka: urodzenie Gabriel Zieliński, 1825, akt 13, parafia Dzierżbice
+1 NOTE @N0130@
+0 @N0130@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 20.03.1825, Dzierżbice, akt 13, AP Łódź; drugi wpis: chrzest
+1 CONT 22.03.1825, k. 117v, Archiwum Diecezjalne w Łowiczu. Gabriel (Gabryel) Zieliński, syn Łukasza i Konstancji.
+1 CONT Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @S0102@ SOUR
+1 TITL Indeks Geneteka: zgon Gabriel Zieliński, 1849, akt 9, parafia Dzierżbice
+1 NOTE @N0131@
+0 @N0131@ NOTE Wg indeksu Geneteka (bez skanu aktu): zgon 23.04.1849, Dzierżbice, akt 9, AP Łódź. Gabriel Zieliński, 19 lat
+1 CONT [wg daty urodzenia 24 lata], żonaty z Brygidą, syn Łukasza i Konstancji. Utożsamienie z rodziną Łukasza
+1 CONT Zielińskiego i Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @S0103@ SOUR
+1 TITL Indeks Geneteka: urodzenie Marya Zielińska, 1827, akt 14, parafia Dzierżbice
+1 NOTE @N0132@
+0 @N0132@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 24.03.1827, Dzierżbice, akt 14, AP Łódź. Marya Zielińska,
+1 CONT córka Łukasza i Konstancji. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności
+1 CONT imion rodziców i parafii [?].
+0 @S0104@ SOUR
+1 TITL Indeks Geneteka: urodzenie Jan Zieliński, 1828, akt 19, parafia Dzierżbice
+1 NOTE @N0133@
+0 @N0133@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 21.05.1828, Dzierżbice, akt 19, AP Łódź. Jan Zieliński, syn
+1 CONT Łukasza i Konstancji. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion
+1 CONT rodziców i parafii [?].
+0 @S0105@ SOUR
+1 TITL Indeks Geneteka: urodzenie Jadwiga Zielińska, 1829, akt 32, parafia Dzierżbice
+1 NOTE @N0134@
+0 @N0134@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 15.09.1829, Dzierżbice, akt 32, AP Łódź. Jadwiga Zielińska,
+1 CONT córka Łukasza i Konstancji z domu "Pawłoska" (tak w indeksie). Utożsamienie z rodziną Łukasza Zielińskiego i
+1 CONT Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @S0106@ SOUR
+1 TITL Indeks Geneteka: urodzenie Karolina Zielińska, 1833, akt 30, parafia Dzierżbice
+1 NOTE @N0135@
+0 @N0135@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 27.10.1833, Dzierżbice, akt 30, AP Łódź. Karolina Zielińska,
+1 CONT córka Łukasza i Konstancji z domu "Adamówna" (tak w indeksie; w innych aktach Pawłówna/Pawlak, nazwisko matki
+1 CONT do wyjaśnienia). Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion
+1 CONT rodziców i parafii [?].
+0 @S0107@ SOUR
+1 TITL Indeks Geneteka: urodzenie Jan Zieliński, 1836, akt 8, parafia Dzierżbice
+1 NOTE @N0136@
+0 @N0136@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 29.04.1836, Dzierżbice, akt 8, AP Łódź. Jan Zieliński, syn
+1 CONT Łukasza i Konstancji z domu Pawlak (tak w indeksie). Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji
+1 CONT opiera się na zgodności imion rodziców i parafii [?].
+0 @S0108@ SOUR
+1 TITL Indeks Geneteka: zgon Jan Zieliński, 1836, akt 10, parafia Dzierżbice
+1 NOTE @N0137@
+0 @N0137@ NOTE Wg indeksu Geneteka (bez skanu aktu): zgon 30.04.1836, Dzierżbice, akt 10, AP Łódź. Jan Zieliński, 1 dzień,
+1 CONT syn Łukasza i Konstancji z domu Pawłówna. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się
+1 CONT na zgodności imion rodziców i parafii [?].
+0 @S0109@ SOUR
+1 TITL Indeks Geneteka: zgon Stanisław Zieliński, 1868, akt 15, parafia Dzierżbice
+1 NOTE @N0138@
+0 @N0138@ NOTE Wg indeksu Geneteka (bez skanu aktu): zgon 13.04.1868, Dzierżbice, akt 15, Archiwum Diecezjalne w Łowiczu.
+1 CONT Stanisław Zieliński, 52 lata (ur. ok. 1815/16), mąż Marianny Olszewskiej, syn Łukasza i Konstancji. Wiek
+1 CONT wskazuje urodzenie w 1815-1816, czyli tuż przed lub zaraz po ślubie z 21.01.1816 [?]. Utożsamienie z rodziną
+1 CONT Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @S0110@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Sebastian Zieliński i Marianna Jóźwiak, 1843, akt 5, parafia Dzierżbice
+1 NOTE @N0139@
+0 @N0139@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 15.10.1843, Dzierżbice, akt 5, AP Łódź. Sebastian Zieliński,
+1 CONT kawaler, 22 lata, syn Łukasza i Konstancji (Pawlak). Marianna Jóźwiak, panna, 19 lat, córka Ludwika i Łucji
+1 CONT Daniel. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i
+1 CONT parafii [?].
+0 @S0111@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Roch Zieliński i Józefa Pacholczak, 1844, akt 7, parafia Dzierżbice
+1 NOTE @N0140@
+0 @N0140@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 03.11.1844, Dzierżbice, akt 7, AP Łódź. Roch Zieliński,
+1 CONT kawaler, 20 lat, syn Łukasza i Konstancji (Pawlak). Józefa Pacholczak, panna, 20 lat, córka Józefa Wawrzyńca i
+1 CONT Zofii. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i
+1 CONT parafii [?].
+0 @S0112@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Gabriel Zieliński (Zieleński) i Brygida Walczak, 1848, akt 7, parafia Dzierżbice
+1 NOTE @N0141@
+0 @N0141@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 19.11.1848, Dzierżbice, akt 7, AP Łódź. Gabriel Zieleński
+1 CONT (inne nazwisko: Zieliński), kawaler, 23 lata, syn Łukasza i Konstancji. Brygida Walczak, panna, 20 lat, córka
+1 CONT Jana i Urszuli. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion
+1 CONT rodziców i parafii [?].
+0 @S0113@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Andrzej Ogiński i Karolina Zielińska, 1855, akt 5, parafia Dzierżbice
+1 NOTE @N0142@
+0 @N0142@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 23.09.1855, Dzierżbice, akt 5, AP Łódź. Andrzej Ogiński,
+1 CONT kawaler, 19 lat, syn Dominika i Karoliny Janiszewskiej. Karolina Zielińska, panna, 18 lat [wg daty urodzenia
+1 CONT 1833: 21 lat], córka Łukasza i Konstancji. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się
+1 CONT na zgodności imion rodziców i parafii [?].
+0 @S0114@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Roch Zieliński i Weronika Kubiak, 1857, akt 21, parafia Dzierżbice
+1 NOTE @N0143@
+0 @N0143@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 22.11.1857, Dzierżbice, akt 21, AP Łódź. Roch Zieliński,
+1 CONT wdowiec, 36 lat, syn Łukasza i Konstancji (Pawlak). Weronika Kubiak, panna, 22 lata, córka Szymona i
+1 CONT Katarzyny. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i
+1 CONT parafii [?].
+0 @S0115@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Ludwik Tomczak i Marianna Zielińska, 1871, akt 13, parafia Dzierżbice
+1 NOTE @N0144@
+0 @N0144@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 23.10.1871, Dzierżbice, akt 13, Archiwum Diecezjalne w
+1 CONT Łowiczu. Ludwik Tomczak, wdowiec, syn Rocha i Jadwigi. Marianna Zielińska, córka Łukasza i Konstancji.
+1 CONT Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i parafii [?].
+0 @I0410@ INDI
+1 NAME Józef /Zieliński/
+2 TYPE birth
+2 GIVN Józef
+2 SURN Zieliński
+1 SEX M
+1 FAMS @F0136@
+0 @I0411@ INDI
+1 NAME Marianna /Bedyniak/
+2 TYPE birth
+2 GIVN Marianna
+2 SURN Bedyniak
+1 SEX F
+1 FAMS @F0136@
+0 @I0412@ INDI
+1 NAME Paweł //
+2 TYPE birth
+2 GIVN Paweł
+1 SEX M
+1 FAMS @F0137@
+0 @I0413@ INDI
+1 NAME Marianna //
+2 TYPE birth
+2 GIVN Marianna
+1 SEX F
+1 FAMS @F0137@
+0 @I0414@ INDI
+1 NAME Paweł /Zieliński/
+2 TYPE birth
+2 GIVN Paweł
+2 SURN Zieliński
+1 SEX M
+1 BIRT
+2 DATE 8 JAN 1820
+2 PLAC Dzierżbice
+2 SOUR @S0095@
+2 NOTE @N0124@
+1 DEAT
+2 DATE 26 JAN 1827
+2 PLAC Dzierżbice
+2 SOUR @S0096@
+2 NOTE @N0125@
+1 FAMC @F0129@
+2 PEDI birth
+0 @I0415@ INDI
+1 NAME Marya /Zielińska/
+2 TYPE birth
+2 GIVN Marya
+2 SURN Zielińska
+1 SEX F
+1 DEAT
+2 DATE 15 APR 1819
+2 PLAC Dzierżbice
+2 SOUR @S0097@
+2 NOTE @N0126@
+1 FAMC @F0129@
+2 PEDI birth
+0 @I0416@ INDI
+1 NAME Sebastian /Zieliński/
+2 TYPE birth
+2 GIVN Sebastian
+2 SURN Zieliński
+1 SEX M
+1 CHR
+2 DATE 22 JAN 1822
+2 PLAC Dzierżbice
+2 SOUR @S0098@
+2 NOTE @N0127@
+1 FAMC @F0129@
+2 PEDI birth
+1 FAMS @F0138@
+0 @I0417@ INDI
+1 NAME Roch /Zieliński/
+2 TYPE birth
+2 GIVN Roch
+2 SURN Zieliński
+1 SEX M
+1 CHR
+2 DATE 13 AUG 1823
+2 PLAC Dzierżbice
+2 SOUR @S0099@
+2 NOTE @N0128@
+1 FAMC @F0129@
+2 PEDI birth
+1 FAMS @F0140@
+1 FAMS @F0146@
+0 @I0418@ INDI
+1 NAME Ignacy /Zieliński/
+2 TYPE birth
+2 GIVN Ignacy
+2 SURN Zieliński
+1 SEX M
+1 BIRT
+2 DATE 12 AUG 1823
+2 PLAC Dzierżbice
+2 SOUR @S0100@
+2 NOTE @N0129@
+1 FAMC @F0129@
+2 PEDI birth
+0 @I0419@ INDI
+1 NAME Gabriel /Zieliński/
+2 TYPE birth
+2 GIVN Gabriel
+2 SURN Zieliński
+1 SEX M
+1 BIRT
+2 DATE 20 MAR 1825
+2 PLAC Dzierżbice
+2 SOUR @S0101@
+2 NOTE @N0130@
+1 DEAT
+2 DATE 23 APR 1849
+2 PLAC Dzierżbice
+2 SOUR @S0102@
+2 NOTE @N0131@
+1 FAMC @F0129@
+2 PEDI birth
+1 FAMS @F0142@
+0 @I0420@ INDI
+1 NAME Marya /Zielińska/
+2 TYPE birth
+2 GIVN Marya
+2 SURN Zielińska
+1 SEX F
+1 BIRT
+2 DATE 24 MAR 1827
+2 PLAC Dzierżbice
+2 SOUR @S0103@
+2 NOTE @N0132@
+1 FAMC @F0129@
+2 PEDI birth
+0 @I0421@ INDI
+1 NAME Jan /Zieliński/
+2 TYPE birth
+2 GIVN Jan
+2 SURN Zieliński
+1 SEX M
+1 BIRT
+2 DATE 21 MAY 1828
+2 PLAC Dzierżbice
+2 SOUR @S0104@
+2 NOTE @N0133@
+1 FAMC @F0129@
+2 PEDI birth
+0 @I0422@ INDI
+1 NAME Jadwiga /Zielińska/
+2 TYPE birth
+2 GIVN Jadwiga
+2 SURN Zielińska
+1 SEX F
+1 BIRT
+2 DATE 15 SEP 1829
+2 PLAC Dzierżbice
+2 SOUR @S0105@
+2 NOTE @N0134@
+1 FAMC @F0129@
+2 PEDI birth
+0 @I0423@ INDI
+1 NAME Karolina /Zielińska/
+2 TYPE birth
+2 GIVN Karolina
+2 SURN Zielińska
+1 SEX F
+1 BIRT
+2 DATE 27 OCT 1833
+2 PLAC Dzierżbice
+2 SOUR @S0106@
+2 NOTE @N0135@
+1 FAMC @F0129@
+2 PEDI birth
+1 FAMS @F0144@
+0 @I0424@ INDI
+1 NAME Jan /Zieliński/
+2 TYPE birth
+2 GIVN Jan
+2 SURN Zieliński
+1 SEX M
+1 BIRT
+2 DATE 29 APR 1836
+2 PLAC Dzierżbice
+2 SOUR @S0107@
+2 NOTE @N0136@
+1 DEAT
+2 DATE 30 APR 1836
+2 PLAC Dzierżbice
+2 SOUR @S0108@
+2 NOTE @N0137@
+1 FAMC @F0129@
+2 PEDI birth
+0 @I0425@ INDI
+1 NAME Marianna /Zielińska/
+2 TYPE birth
+2 GIVN Marianna
+2 SURN Zielińska
+1 SEX F
+1 FAMC @F0129@
+2 PEDI birth
+1 FAMS @F0148@
+0 @I0426@ INDI
+1 NAME Stanisław /Zieliński/
+2 TYPE birth
+2 GIVN Stanisław
+2 SURN Zieliński
+1 SEX M
+1 DEAT
+2 DATE 13 APR 1868
+2 PLAC Dzierżbice
+2 SOUR @S0109@
+2 NOTE @N0138@
+1 FAMC @F0129@
+2 PEDI birth
+1 FAMS @F0150@
+0 @I0427@ INDI
+1 NAME Marianna /Jóźwiak/
+2 TYPE birth
+2 GIVN Marianna
+2 SURN Jóźwiak
+1 SEX F
+1 FAMC @F0139@
+2 PEDI birth
+1 FAMS @F0138@
+0 @I0428@ INDI
+1 NAME Ludwik //
+2 TYPE birth
+2 GIVN Ludwik
+1 SEX M
+1 FAMS @F0139@
+0 @I0429@ INDI
+1 NAME Łucja /Daniel/
+2 TYPE birth
+2 GIVN Łucja
+2 SURN Daniel
+1 SEX F
+1 FAMS @F0139@
+0 @I0430@ INDI
+1 NAME Józefa /Pacholczak/
+2 TYPE birth
+2 GIVN Józefa
+2 SURN Pacholczak
+1 SEX F
+1 FAMC @F0141@
+2 PEDI birth
+1 FAMS @F0140@
+0 @I0431@ INDI
+1 NAME Józef Wawrzyniec //
+2 TYPE birth
+2 GIVN Józef Wawrzyniec
+1 SEX M
+1 FAMS @F0141@
+0 @I0432@ INDI
+1 NAME Zofia //
+2 TYPE birth
+2 GIVN Zofia
+1 SEX F
+1 FAMS @F0141@
+0 @I0433@ INDI
+1 NAME Brygida /Walczak/
+2 TYPE birth
+2 GIVN Brygida
+2 SURN Walczak
+1 SEX F
+1 FAMC @F0143@
+2 PEDI birth
+1 FAMS @F0142@
+0 @I0434@ INDI
+1 NAME Jan //
+2 TYPE birth
+2 GIVN Jan
+1 SEX M
+1 FAMS @F0143@
+0 @I0435@ INDI
+1 NAME Urszula //
+2 TYPE birth
+2 GIVN Urszula
+1 SEX F
+1 FAMS @F0143@
+0 @I0436@ INDI
+1 NAME Andrzej /Ogiński/
+2 TYPE birth
+2 GIVN Andrzej
+2 SURN Ogiński
+1 SEX M
+1 FAMC @F0145@
+2 PEDI birth
+1 FAMS @F0144@
+0 @I0437@ INDI
+1 NAME Dominik //
+2 TYPE birth
+2 GIVN Dominik
+1 SEX M
+1 FAMS @F0145@
+0 @I0438@ INDI
+1 NAME Karolina /Janiszewska/
+2 TYPE birth
+2 GIVN Karolina
+2 SURN Janiszewska
+1 SEX F
+1 FAMS @F0145@
+0 @I0439@ INDI
+1 NAME Weronika /Kubiak/
+2 TYPE birth
+2 GIVN Weronika
+2 SURN Kubiak
+1 SEX F
+1 FAMC @F0147@
+2 PEDI birth
+1 FAMS @F0146@
+0 @I0440@ INDI
+1 NAME Szymon //
+2 TYPE birth
+2 GIVN Szymon
+1 SEX M
+1 FAMS @F0147@
+0 @I0441@ INDI
+1 NAME Katarzyna //
+2 TYPE birth
+2 GIVN Katarzyna
+1 SEX F
+1 FAMS @F0147@
+0 @I0442@ INDI
+1 NAME Ludwik /Tomczak/
+2 TYPE birth
+2 GIVN Ludwik
+2 SURN Tomczak
+1 SEX M
+1 FAMC @F0149@
+2 PEDI birth
+1 FAMS @F0148@
+0 @I0443@ INDI
+1 NAME Roch /Tomczak/
+2 TYPE birth
+2 GIVN Roch
+2 SURN Tomczak
+1 SEX M
+1 FAMS @F0149@
+0 @I0444@ INDI
+1 NAME Jadwiga //
+2 TYPE birth
+2 GIVN Jadwiga
+1 SEX F
+1 FAMS @F0149@
+0 @I0445@ INDI
+1 NAME Marianna /Olszewska/
+2 TYPE birth
+2 GIVN Marianna
+2 SURN Olszewska
+1 SEX F
+1 FAMS @F0150@
+0 @F0136@ FAM
+1 HUSB @I0410@
+1 WIFE @I0411@
+1 CHIL @I0394@
+0 @F0137@ FAM
+1 HUSB @I0412@
+1 WIFE @I0413@
+1 CHIL @I0395@
+0 @F0138@ FAM
+1 HUSB @I0416@
+1 WIFE @I0427@
+1 MARR
+2 DATE 15 OCT 1843
+2 PLAC Dzierżbice
+2 SOUR @S0110@
+2 NOTE @N0139@
+0 @F0139@ FAM
+1 HUSB @I0428@
+1 WIFE @I0429@
+1 CHIL @I0427@
+0 @F0140@ FAM
+1 HUSB @I0417@
+1 WIFE @I0430@
+1 MARR
+2 DATE 3 NOV 1844
+2 PLAC Dzierżbice
+2 SOUR @S0111@
+2 NOTE @N0140@
+0 @F0141@ FAM
+1 HUSB @I0431@
+1 WIFE @I0432@
+1 CHIL @I0430@
+0 @F0142@ FAM
+1 HUSB @I0419@
+1 WIFE @I0433@
+1 MARR
+2 DATE 19 NOV 1848
+2 PLAC Dzierżbice
+2 SOUR @S0112@
+2 NOTE @N0141@
+0 @F0143@ FAM
+1 HUSB @I0434@
+1 WIFE @I0435@
+1 CHIL @I0433@
+0 @F0144@ FAM
+1 HUSB @I0436@
+1 WIFE @I0423@
+1 MARR
+2 DATE 23 SEP 1855
+2 PLAC Dzierżbice
+2 SOUR @S0113@
+2 NOTE @N0142@
+0 @F0145@ FAM
+1 HUSB @I0437@
+1 WIFE @I0438@
+1 CHIL @I0436@
+0 @F0146@ FAM
+1 HUSB @I0417@
+1 WIFE @I0439@
+1 MARR
+2 DATE 22 NOV 1857
+2 PLAC Dzierżbice
+2 SOUR @S0114@
+2 NOTE @N0143@
+0 @F0147@ FAM
+1 HUSB @I0440@
+1 WIFE @I0441@
+1 CHIL @I0439@
+0 @F0148@ FAM
+1 HUSB @I0442@
+1 WIFE @I0425@
+1 MARR
+2 DATE 23 OCT 1871
+2 PLAC Dzierżbice
+2 SOUR @S0115@
+2 NOTE @N0144@
+0 @F0149@ FAM
+1 HUSB @I0443@
+1 WIFE @I0444@
+1 CHIL @I0442@
+0 @F0150@ FAM
+1 HUSB @I0426@
+1 WIFE @I0445@
 0 TRLR
