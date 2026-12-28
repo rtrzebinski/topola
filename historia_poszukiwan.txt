@@ -317,3 +317,7 @@ Grób Jerzego Trzebińskiego i notatka z Włocławka (2026-12-28, zdjęcia nagro
   - Kraje po polsku: Polska, Dania, Stany Zjednoczone (Francja bez zmian).
   - Bez zmian (niepewne): Chocicza i Chociczka (akt 1834 podaje dwie różne wsie, pow. średzki),
     Polka Raciąż (możliwe Pólka-Raciąż, pow. płoński), Kamienna, Marianki (parafia Wieniec).
+
+2026-12-28 - cleanup GED: nagłówek
+  - HEAD: FILE bez lokalnej ścieżki, COPR uzupełnione (Robert Trzebiński). Po eksporcie z Gramps
+    nagłówek może wrócić do poprzedniej postaci.
