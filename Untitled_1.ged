@@ -8026,6 +8026,8 @@
 1 HUSB @I0392@
 1 WIFE @I0393@
 1 CHIL @I0296@
+1 CHIL @I0396@
+1 CHIL @I0397@
 0 @F0129@ FAM
 1 HUSB @I0394@
 1 WIFE @I0395@
@@ -8044,4 +8046,41 @@
 1 CONT Mateusz Kowalczyk, syn Mikołaja i Dominiki z domu Jaszczak. Data zgodna z wiekiem 25 lat z aktu ślubu 1865
 1 CONT tylko w przybliżeniu (w styczniu 1865 miałby 26 lat). Utożsamienie z Mateuszem z aktu ślubu 1865 opiera się
 1 CONT na zgodności imion rodziców i miejsca [?].
+0 @S0087@ SOUR
+1 TITL Indeks Geneteka: urodzenie Antoni Kowalczyk, 1848, akt 4, parafia Dzierżbice
+1 NOTE @N0116@
+0 @N0116@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 11.01.1848, Dzierżbice, akt 4, Archiwum Państwowe w Łodzi.
+1 CONT Antoni Kowalczyk, syn Mikołaja i Dominiki z domu Jaszczak [?].
+0 @S0088@ SOUR
+1 TITL Indeks Geneteka: urodzenie Walentyna Kowalczyk, 1850, akt 4, parafia Dzierżbice
+1 NOTE @N0117@
+0 @N0117@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 16.02.1850, Dzierżbice, akt 4, Archiwum Państwowe w Łodzi.
+1 CONT Walentyna Kowalczyk, córka Mikołaja i Domiceli z domu Jaszczak. Imię matki w indeksie: Domicela (w akcie
+1 CONT 1838 i 1848: Dominika); Domicela i Dominika to prawdopodobnie ta sama osoba [?].
+0 @I0396@ INDI
+1 NAME Antoni /Kowalczyk/
+2 TYPE birth
+2 GIVN Antoni
+2 SURN Kowalczyk
+1 SEX M
+1 BIRT
+2 DATE 11 JAN 1848
+2 PLAC Dzierżbice
+2 SOUR @S0087@
+2 NOTE @N0116@
+1 FAMC @F0128@
+2 PEDI birth
+0 @I0397@ INDI
+1 NAME Walentyna /Kowalczyk/
+2 TYPE birth
+2 GIVN Walentyna
+2 SURN Kowalczyk
+1 SEX F
+1 BIRT
+2 DATE 16 FEB 1850
+2 PLAC Dzierżbice
+2 SOUR @S0088@
+2 NOTE @N0117@
+1 FAMC @F0128@
+2 PEDI birth
 0 TRLR

@@ -761,3 +761,10 @@ Geneteka (łódzkie): urodzenia, Dzierżbice, Kowalczyk Mateusz, 1810-1874 (+15 
 - Dzieci Mateusza i Jadwigi (Piotr 1810, Marya 1812, Helena 1815, Apolonia 1817, Stefan 1820, Teofila 1824,
   wszystkie Dzierżbice) - ewentualne rodzeństwo Mikołaja, ale bez dowodu, więc nie dodane do GED [?].
 - Nie wchodzi: Mateusz ur. 1861 (rodzice Piotr i Marianna Waryszeska).
+
+Geneteka (łódzkie): urodzenia, Dzierżbice, Kowalczyk, matka Jaszczak (wynik z pierwszej serii)
+- Rodzeństwo Mateusza (ur. 1838), dzieci Mikołaja i Dominiki/Domiceli Jaszczak: Antoni ur. 11.01.1848
+  (akt 4), Walentyna ur. 16.02.1850 (akt 4; w indeksie matka "Domicela"). Dodane do GED (indeks [?]).
+- Domicela = Dominika Jaszczak (to samo imię, wariant). Ślub 1833 z "Domicelą Janiszkówną" (Mikołaj,
+  syn Mateusza i Jadwigi) może być tą samą parą z błędnym odczytem nazwiska (Janiszkówna/Jaszczak) [?].
+  Do sprawdzenia w ślubie Mikołaja (wiek 25 l. w 1833, a Mateusz ur. 1838 - zgodne).
