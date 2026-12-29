@@ -886,13 +886,21 @@ Sesja 2026-12-29 (Geneteka, parafia Rdutów, indeks AP Łódź, indeksujący Dan
 - Daty 01.01.1835 (Konstancja, akt 4), 01.01.1837 (Antonina, akt 51) i 01.01.1840 (Scholastyka, akt 10)
   wyglądają na zastępcze daty indeksującego [?]. W GED wpisany sam rok.
 
+- Urodzenia Matusiak, Rdutów, wszystkie lata (indeks 1707-1884): tylko te same 12 wpisów (1804 + 11
+  dzieci Ignacego). Brak urodzenia Ignacego ok. 1795 i brak dzieci Mateusza Matusiaka. W
+  małżeństwach i zgonach pod Matusiak też brak Mateusza.
+
 Hipotezy [?]
+- „Matusiak” to może nazwisko odojcowskie („syn Matusa/Mateusza”), nadane dopiero Ignacemu. Wtedy jego
+  urodzenie ok. 1795 jest zapisane pod innym nazwiskiem ojca. Może też urodził się poza Rdutowem.
 - „Jaśkówna” może oznaczać, że ojcem Jadwigi był Jan (Jasiek) Dopierała, mąż Justyny. Indeks ślubu 1819
   podaje tylko matkę. Możliwe też, że Jadwiga była nieślubna. Do sprawdzenia w akcie urodzenia ok. 1798.
 - Dzieci Mateusz (ur. 1823), Józef (ur. 1828) i Teresa (ur. 1843) mogą mieć potomków w Rdutowie (nie
   szukano).
 
 Następne kroki
+- Skan aktu małżeństwa 1819 nr 95 (akt cywilno-religijny, powinien podać wiek i miejsce urodzenia
+  nowożeńców oraz nazwisko ojca Jadwigi).
 - Urodzenie Ignacego Matusiaka ok. 1793-1797, s. Mateusza i Jadwigi (Rdutów, indeks od 1737).
 - Urodzenie Jadwigi Dopierały ok. 1796-1800, matka Justyna (Rdutów).
 - Ślub Mateusza Matusiaka i Jadwigi ok. 1785-1795, ślub Justyny Dopierały ok. 1790-1798.
