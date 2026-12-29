@@ -2666,8 +2666,10 @@
 2 SOUR @S0020@
 2 NOTE @N0014@
 1 DEAT
-2 DATE AFT 27 OCT 1884
+2 DATE BET 27 OCT 1884 AND 18 NOV 1889
 2 SOUR @S0026@
+2 SOUR @S0155@
+2 NOTE Indeks ślubu córki Marianny (18.11.1889): panna młoda "przy matce wdowie", więc Marcin zmarł przed tą datą.
 1 OCCU parobek (1860), służący (1884)
 2 SOUR @S0019@
 2 SOUR @S0026@
@@ -3086,7 +3088,10 @@
 1 SEX F
 1 NOTE @N0018@
 1 BIRT
-2 DATE ABT 1798
+2 DATE 7 SEP 1800
+2 PLAC Rdutów
+2 SOUR @S0145@
+2 NOTE @N0175@
 2 SOUR @S0126@
 1 DEAT
 2 DATE AFT 19 FEB 1860
@@ -3958,8 +3963,10 @@
 2 SOUR @S0027@
 2 NOTE @N0007@
 1 DEAT
-2 DATE AFT 27 OCT 1884
+2 DATE AFT 18 NOV 1889
 2 SOUR @S0026@
+2 SOUR @S0155@
+2 NOTE Wcześniej: żyła 27.10.1884 (S0026); indeks ślubu córki Marianny (1889) wymienia ją jako wdowę.
 1 RESI
 2 DATE 19 FEB 1860
 2 PLAC Bowyczyny
@@ -6040,6 +6047,7 @@
 2 NOTE @N0010@
 1 CHIL @I0152@
 1 CHIL @I0336@
+1 CHIL @I0479@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 00:35:00
@@ -6643,7 +6651,8 @@
 1 CONC  córka Justyny Dopierały. W aktach dzieci matka występuje na przemian jako Dopierała i Jaśkówna/Jackówna
 1 CONC  ("córka Jaśka", forma odojcowska); akt zgonu męża 1855 wymienia żonę Jadwigę Jackównę i dzieci z obu
 1 CONC  grup zapisów (Marianna, Mateusz, Józef, Konstancja, Teresa), więc chodzi o tę samą osobę.
-1 CONT Urodzenie ok. 1798 wyliczone z wieku: 22 lata w 1820 (akt urodzenia córki Marianny, S0126).
+1 CONT Wiek 22 lata w 1820 (akt urodzenia córki Marianny, S0126) wskazywałby ok. 1798; indeks urodzeń podaje
+1 CONC  akt 43 z 07.09.1800 (Jadwiga, córka Jana i Justyny) [?].
 0 @S0027@ SOUR
 1 TITL Akt urodzenia nr 31, parafia Rdutów, 18.04.1861 r. (Bowyczyny; Stanisław Trzybiński)
 1 OBJE @M0004@
@@ -9399,12 +9408,238 @@
 2 GIVN Justyna
 2 SURN Dopierała
 1 SEX F
+1 NOTE Indeks ślubu córki (1819) zapisuje ją jako Justynę Dopierałę (nazwisko męża); indeksy urodzenia syna Piotra
+2 CONT (1811, l. 42) i zgonu męża Jana (1815) podają "Justyna Kazimierzówna" (forma odojcowska, córka Kazimierza);
+2 CONT nazwisko rodowe nieznane [?].
 1 FAMS @F0155@
 0 @F0154@ FAM
 1 HUSB @I0468@
 1 WIFE @I0469@
 1 CHIL @I0142@
 0 @F0155@ FAM
+1 HUSB @I0471@
 1 WIFE @I0470@
+1 CHIL @I0473@
+1 CHIL @I0474@
 1 CHIL @I0180@
+1 CHIL @I0475@
+1 CHIL @I0477@
+1 CHIL @I0478@
+0 @S0145@ SOUR
+1 TITL Indeks Geneteka: urodzenie Jadwiga Dopierała, 1800, akt 43, parafia Rdutów
+1 NOTE @N0175@
+0 @N0175@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 07.09.1800, Rdutów, akt 43, Archiwum
+1 CONT Parafialne. Jadwiga Dopierała, córka Jana i Justyny, labor. Utożsamienie z Jadwigą, żoną Ignacego Matusiaka:
+1 CONT zgodne imię matki (Justyna Dopierała w indeksie ślubu 1819) i forma "Jaśkówna" (córka Jana) w aktach jej
+1 CONT dzieci [?]. Wiek z aktu ur. córki 1820 (22 lata) wskazywałby ok. 1798.
+0 @S0146@ SOUR
+1 TITL Indeks Geneteka: zgon Jan Dopierała, 1815, akt 23, parafia Rdutów
+1 NOTE @N0176@
+0 @N0176@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 12.09.1815, Rdutów, akt 23, AP Łódź. Jan
+1 CONT Dopierała, lat 50, żona Justyna Kazimierzówna.
+0 @I0471@ INDI
+1 NAME Jan /Dopierała/
+2 TYPE birth
+2 GIVN Jan
+2 SURN Dopierała
+1 SEX M
+1 BIRT
+2 DATE ABT 1765
+2 SOUR @S0146@
+1 DEAT
+2 DATE 12 SEP 1815
+2 PLAC Rdutów
+2 SOUR @S0146@
+2 NOTE @N0176@
+1 FAMS @F0155@
+0 @S0147@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Felicjan Mrowiński i Agnieszka Dopierała, 1814, akt 4, parafia Rdutów
+1 NOTE @N0177@
+0 @N0177@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): małżeństwo 02.1814, Rdutów, akt 4, AP Łódź. Felicjan
+1 CONT Mrowiński, wdowiec, l. 23, Bowyczyny. Agnieszka Dopierała, przy rodzicach, l. 23, Bowyczyny, córka Jana i
+1 CONT Justyny.
+0 @I0472@ INDI
+1 NAME Felicjan /Mrowiński/
+2 TYPE birth
+2 GIVN Felicjan
+2 SURN Mrowiński
+1 SEX M
+1 FAMS @F0160@
+0 @S0148@ SOUR
+1 TITL Indeks Geneteka: urodzenie Agnieszka Dopierała, 1789, akt 2, parafia Rdutów
+1 NOTE @N0178@
+0 @N0178@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 20.01.1789, Rdutów, akt 2, Archiwum
+1 CONT Diecezjalne w Łowiczu. Agnieszka Dopierała, dziecko Jana i Justyny. W indeksie pole nazwiska dziecka puste,
+1 CONT nazwisko Dopierała w kolumnie nazwiska matki; uwaga: "o. syn Franciszka" (ojciec syn Franciszka). Utożsamienie
+1 CONT z rodziną Jana i Justyny Dopierałów opiera się na zgodności imion rodziców i parafii [?].
+0 @I0473@ INDI
+1 NAME Agnieszka /Dopierała/
+2 TYPE birth
+2 GIVN Agnieszka
+2 SURN Dopierała
+1 SEX F
+1 BIRT
+2 DATE 20 JAN 1789
+2 PLAC Rdutów
+2 SOUR @S0148@
+2 NOTE @N0178@
+1 FAMC @F0155@
+2 PEDI birth
+1 FAMS @F0160@
+0 @F0160@ FAM
+1 HUSB @I0472@
+1 WIFE @I0473@
+1 MARR
+2 DATE FEB 1814
+2 PLAC Rdutów
+2 SOUR @S0147@
+2 NOTE @N0177@
+0 @S0149@ SOUR
+1 TITL Indeks Geneteka: urodzenie Józefata Dopierała, 1797, akt 48, parafia Rdutów
+1 NOTE @N0179@
+0 @N0179@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 28.09.1797, Rdutów, akt 48, Archiwum
+1 CONT Parafialne. Józefata Dopierała, dziecko Jana i Justyny. Labor. Utożsamienie z rodziną Jana i Justyny
+1 CONT Dopierałów opiera się na zgodności imion rodziców i parafii [?].
+0 @I0474@ INDI
+1 NAME Józefata /Dopierała/
+2 TYPE birth
+2 GIVN Józefata
+2 SURN Dopierała
+1 SEX F
+1 BIRT
+2 DATE 28 SEP 1797
+2 PLAC Rdutów
+2 SOUR @S0149@
+2 NOTE @N0179@
+1 FAMC @F0155@
+2 PEDI birth
+0 @S0150@ SOUR
+1 TITL Indeks Geneteka: urodzenie Andrzej Dopierała, 1803, akt 63, parafia Rdutów
+1 NOTE @N0180@
+0 @N0180@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 26.11.1803, Rdutów, akt 63, Archiwum
+1 CONT Parafialne. Andrzej Dopierała, dziecko Jana i Justyny. Labor. Utożsamienie z rodziną Jana i Justyny Dopierałów
+1 CONT opiera się na zgodności imion rodziców i parafii [?].
+0 @I0475@ INDI
+1 NAME Andrzej /Dopierała/
+2 TYPE birth
+2 GIVN Andrzej
+2 SURN Dopierała
+1 SEX M
+1 BIRT
+2 DATE 26 NOV 1803
+2 PLAC Rdutów
+2 SOUR @S0150@
+2 NOTE @N0180@
+1 FAMC @F0155@
+2 PEDI birth
+0 @S0151@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Maciej Dopierała i Marianna Rzetelska, 1828, akt 12, parafia Rdutów
+1 NOTE @N0181@
+0 @N0181@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): małżeństwo 09.11.1828, Rdutów, akt 12, AP Łódź.
+1 CONT Maciej Dopierała, parobek, l. 21, Domaników, syn Jana Dopierały i Justyny. Marianna Rzetelska, wdowa po
+1 CONT Jędrzeju, l. 28, Domaników, córka Macieja i Reginy.
+0 @S0152@ SOUR
+1 TITL Indeks Geneteka: zgon Maciej Dopierała, 1862, akt 15, parafia Rdutów
+1 NOTE @N0182@
+0 @N0182@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 20.03.1862, Rdutów, akt 15, AP Łódź. Maciej
+1 CONT Dopierała, lat 52, ur. w Rdutowie, syn Jana i Justyny, mąż Marianny Marczak (czy to ta sama Marianna co w
+1 CONT 1828, nie wiadomo [?]).
+0 @I0476@ INDI
+1 NAME Marianna /Rzetelska/
+2 TYPE birth
+2 GIVN Marianna
+2 SURN Rzetelska
+1 SEX F
+1 FAMS @F0161@
+0 @S0153@ SOUR
+1 TITL Indeks Geneteka: urodzenie Maciej Dopierała, 1807, akt 8, parafia Rdutów
+1 NOTE @N0183@
+0 @N0183@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 20.02.1807, Rdutów, akt 8, Archiwum
+1 CONT Parafialne. Maciej Dopierała, dziecko Jana i Justyny. Labor. Utożsamienie z rodziną Jana i Justyny Dopierałów
+1 CONT opiera się na zgodności imion rodziców i parafii [?].
+0 @I0477@ INDI
+1 NAME Maciej /Dopierała/
+2 TYPE birth
+2 GIVN Maciej
+2 SURN Dopierała
+1 SEX M
+1 BIRT
+2 DATE 20 FEB 1807
+2 PLAC Rdutów
+2 SOUR @S0153@
+2 NOTE @N0183@
+1 DEAT
+2 DATE 20 MAR 1862
+2 PLAC Rdutów
+2 SOUR @S0152@
+2 NOTE @N0182@
+1 FAMC @F0155@
+2 PEDI birth
+1 FAMS @F0161@
+0 @F0161@ FAM
+1 HUSB @I0477@
+1 WIFE @I0476@
+1 MARR
+2 DATE 9 NOV 1828
+2 PLAC Rdutów
+2 SOUR @S0151@
+2 NOTE @N0181@
+0 @S0154@ SOUR
+1 TITL Indeks Geneteka: urodzenie Piotr Dopierała, 1811, akt 37, parafia Rdutów
+1 NOTE @N0184@
+0 @N0184@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 27.05.1811, Rdutów, akt 37, AP Łódź. Piotr
+1 CONT Dopierała, dziecko Jana i Justyny. Jan komornik l. 50, Justyna Kazimierzówna l. 42. Utożsamienie z rodziną
+1 CONT Jana i Justyny Dopierałów opiera się na zgodności imion rodziców i parafii [?].
+0 @I0478@ INDI
+1 NAME Piotr /Dopierała/
+2 TYPE birth
+2 GIVN Piotr
+2 SURN Dopierała
+1 SEX M
+1 BIRT
+2 DATE 27 MAY 1811
+2 PLAC Rdutów
+2 SOUR @S0154@
+2 NOTE @N0184@
+1 FAMC @F0155@
+2 PEDI birth
+0 @S0155@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Maciej Niewiadomski i Marianna Trzybińska, 1889, akt 17, parafia Rdutów
+1 NOTE @N0185@
+0 @N0185@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): małżeństwo 18.11.1889, Rdutów, akt 17, AP Poznań
+1 CONT Oddział w Koninie. Maciej Niewiadomski, ur. w Chodowie, parobek, kawaler, l. 22, Kotków, syn Kacpra i Jadwigi
+1 CONT Miszczak. Marianna Trzybińska, ur. w Jankowicach, panna, l. 18, Bowyczyny, przy matce wdowie, córka Marcina i
+1 CONT Konstancji Matusiak.
+0 @I0479@ INDI
+1 NAME Marianna /Trzybińska/
+2 TYPE birth
+2 GIVN Marianna
+2 SURN Trzybińska
+1 SEX F
+1 BIRT
+2 DATE ABT 1871
+2 PLAC Jankowice
+2 SOUR @S0155@
+1 FAMC @F0099@
+2 PEDI birth
+1 FAMS @F0162@
+0 @I0480@ INDI
+1 NAME Maciej /Niewiadomski/
+2 TYPE birth
+2 GIVN Maciej
+2 SURN Niewiadomski
+1 SEX M
+1 BIRT
+2 DATE ABT 1867
+2 PLAC Chodów
+2 SOUR @S0155@
+1 FAMS @F0162@
+0 @F0162@ FAM
+1 HUSB @I0480@
+1 WIFE @I0479@
+1 MARR
+2 DATE 18 NOV 1889
+2 PLAC Rdutów
+2 SOUR @S0155@
+2 NOTE @N0185@
 0 TRLR
