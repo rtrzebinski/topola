@@ -949,6 +949,9 @@ Sesja 2026-12-29 (Geneteka, Trzybiński, wszystkie typy, region wielkopolskie + 
   nazwiska: Przybiński (tak w łacińskiej części aktu 1884), Trzebiński, Cybiński.
 - Zespół AP Łódź 39/1644/0 (ASC Rdutów) obejmuje tylko lata do 1875 (5266 skanów). Księgi po 1875
   są w AP Poznań Oddział w Koninie, więc lat 1885-1889 trzeba szukać tam.
+- szukajwarchiwach: zespołu ASC Rdutów w Oddziale w Koninie NIE ma (sprawdził użytkownik), więc skanów
+  online brak. Indeksy Geneteki 1878-1884 podają jednak Konin jako miejsce przechowywania. Dalej:
+  katalog FamilySearch (Rdutów), kwerenda w AP Konin (ul. 3 Maja 78), kancelaria parafii Rdutów.
 - Dzieci Marcina i Konstancji wpisane do GED: Apolonia (ur. 1863 Bowyczyny, zm. 1865 Koserz), Katarzyna
   (ur. 1865 Korczyn, zm. 1868 Błonie, par. Krośniewice), Piotr (ur. 1873 Bowyczyny, zm. 1874), Jan
   (ur. 1878 Korczyn). Bronisława (ur. 1868) zm. 13.07.1872 Rdutów, akt 17, 5 lat.
