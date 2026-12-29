@@ -947,6 +947,8 @@ Sesja 2026-12-29 (Geneteka, Trzybiński, wszystkie typy, region wielkopolskie + 
   zindeksowane. Najbardziej prawdopodobne: zgon w Rdutowie 1885-1889, poza indeksem. Do sprawdzenia
   skorowidze ksiąg zgonów Rdutowa 1885-1889 (AP Poznań Oddział w Koninie). Uwaga na warianty
   nazwiska: Przybiński (tak w łacińskiej części aktu 1884), Trzebiński, Cybiński.
+- Zespół AP Łódź 39/1644/0 (ASC Rdutów) obejmuje tylko lata do 1875 (5266 skanów). Księgi po 1875
+  są w AP Poznań Oddział w Koninie, więc lat 1885-1889 trzeba szukać tam.
 - Dzieci Marcina i Konstancji wpisane do GED: Apolonia (ur. 1863 Bowyczyny, zm. 1865 Koserz), Katarzyna
   (ur. 1865 Korczyn, zm. 1868 Błonie, par. Krośniewice), Piotr (ur. 1873 Bowyczyny, zm. 1874), Jan
   (ur. 1878 Korczyn). Bronisława (ur. 1868) zm. 13.07.1872 Rdutów, akt 17, 5 lat.
