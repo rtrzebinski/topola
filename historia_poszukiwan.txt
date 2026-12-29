@@ -942,6 +942,11 @@ WĄTEK: Trzybińscy (Marcin i Konstancja, Mateusz) – przegląd Geneteki, cała
 
 Sesja 2026-12-29 (Geneteka, Trzybiński, wszystkie typy, region wielkopolskie + zgony łódzkie)
 - Zgon Marcina Trzybińskiego 1884-1889: w indeksie NIE MA (Rdutów, Dzierżbice, okolice, wielkopolskie).
+- 2026-12-29: użytkownik sprawdził zgony Trzybiński we WSZYSTKICH województwach Geneteki: brak Marcina.
+  Indeks zgonów Rdutowa to „1878-1882, 1884”, czyli prawdopodobnie tylko rok 1884, a 1885-1889 nie są
+  zindeksowane. Najbardziej prawdopodobne: zgon w Rdutowie 1885-1889, poza indeksem. Do sprawdzenia
+  skorowidze ksiąg zgonów Rdutowa 1885-1889 (AP Poznań Oddział w Koninie). Uwaga na warianty
+  nazwiska: Przybiński (tak w łacińskiej części aktu 1884), Trzebiński, Cybiński.
 - Dzieci Marcina i Konstancji wpisane do GED: Apolonia (ur. 1863 Bowyczyny, zm. 1865 Koserz), Katarzyna
   (ur. 1865 Korczyn, zm. 1868 Błonie, par. Krośniewice), Piotr (ur. 1873 Bowyczyny, zm. 1874), Jan
   (ur. 1878 Korczyn). Bronisława (ur. 1868) zm. 13.07.1872 Rdutów, akt 17, 5 lat.
