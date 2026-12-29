@@ -863,3 +863,37 @@ Przegląd rodziny Łukasza Zielińskiego i Konstancji w GED - usunięte słabe w
 - Józef, ojciec Łukasza: usunięte nazwisko Zieliński (nieznane; mógł być Ogrodowczyk) [?].
 - Marianna Bedyniak: zostaje (nazwisko tylko z indeksu zgonu Łukasza 1882, słabe).
 - Cała gałąź opiera się na indeksie ślubu 1865 (Franciszka córką Łukasza i Konstancji) - brak skanu.
+
+======================================================================================================
+WĄTEK: Ignacy Matusiak (@I0142@) i Jadwiga Dopierała/Dopieralenka (@I0180@) – rodzice i rodzeństwo
+Konstancji (@I0245@), parafia Rdutów, Bowyczyny
+======================================================================================================
+
+Sesja 2026-12-29 (Geneteka, parafia Rdutów, indeks AP Łódź, indeksujący Danecka/BasiaR)
+- Urodzenia, nazwisko Matusiak, ojciec Ignacy: 12 wyników 1804-1843. 11 to dzieci Ignacego i Jadwigi z
+  Bowyczyn (1820-1843), wpisane do GED. Matka zapisywana na przemian jako Dopierała i Jaśkówna/Jackówna
+  (forma odojcowska, „córka Jaśka”). Akt zgonu Ignacego 1855 wymienia dzieci z obu grup, więc to ta sama
+  Jadwiga.
+- 1804 akt 55, Turzynów: Ignacy Matusiak, s. Jakuba i Marianny. To NIE nasz Ignacy (nasz jest synem
+  Mateusza, ur. ok. 1795).
+- Małżeństwa: 1819 akt 95 Ignacy Matusiak (rodzice Mateusz, Jadwiga) + Jadwiga Dopierała (matka Justyna
+  Dopierała, ojciec w indeksie pusty). Wiek nowożeńców w indeksie niepodany. Ponadto śluby dzieci: Marianna
+  1843, Józef 1848, Tekla 1853, Antonina 1858 (wpisane do GED).
+- Zgony: Ignacy 23.05.1855 akt 72, wyrobnik, lat 60, syn Mateusza. GED miał „przed 19.02.1860”. Zgony
+  dzieci: Domicela 1822, Augustyn 1827, Maciej 1831, Scholastyka 1843.
+- Rozbieżność: akt 1860 (skan) zapisuje matkę panny młodej jako „Dopieralenki”, a indeks jako Dopierała.
+  Forma „-enka” to córka Dopierały, więc oba zapisy są zgodne.
+- Daty 01.01.1835 (Konstancja, akt 4), 01.01.1837 (Antonina, akt 51) i 01.01.1840 (Scholastyka, akt 10)
+  wyglądają na zastępcze daty indeksującego [?]. W GED wpisany sam rok.
+
+Hipotezy [?]
+- „Jaśkówna” może oznaczać, że ojcem Jadwigi był Jan (Jasiek) Dopierała, mąż Justyny. Indeks ślubu 1819
+  podaje tylko matkę. Możliwe też, że Jadwiga była nieślubna. Do sprawdzenia w akcie urodzenia ok. 1798.
+- Dzieci Mateusz (ur. 1823), Józef (ur. 1828) i Teresa (ur. 1843) mogą mieć potomków w Rdutowie (nie
+  szukano).
+
+Następne kroki
+- Urodzenie Ignacego Matusiaka ok. 1793-1797, s. Mateusza i Jadwigi (Rdutów, indeks od 1737).
+- Urodzenie Jadwigi Dopierały ok. 1796-1800, matka Justyna (Rdutów).
+- Ślub Mateusza Matusiaka i Jadwigi ok. 1785-1795, ślub Justyny Dopierały ok. 1790-1798.
+- Zgon Jadwigi po 1860 (Rdutów), zgony Mateusza Matusiaka i Justyny Dopierały.
