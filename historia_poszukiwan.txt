@@ -889,6 +889,8 @@ Sesja 2026-12-29 (Geneteka, parafia Rdutów, indeks AP Łódź, indeksujący Dan
 - Urodzenia Matusiak, Rdutów, wszystkie lata (indeks 1707-1884): tylko te same 12 wpisów (1804 + 11
   dzieci Ignacego). Brak urodzenia Ignacego ok. 1795 i brak dzieci Mateusza Matusiaka. W
   małżeństwach i zgonach pod Matusiak też brak Mateusza.
+- Zgony Matusiak, wszystkie lata: brak zgonu Jadwigi po 1860. Indeks zgonów ma luki: 1858, 1867-1869,
+  1876-1877, 1883. Jadwiga mogła też zostać zapisana jako Dopierała lub Jaśkówna.
 
 Hipotezy [?]
 - „Matusiak” to może nazwisko odojcowskie („syn Matusa/Mateusza”), nadane dopiero Ignacemu. Wtedy jego
