@@ -8069,7 +8069,6 @@
 1 CHIL @I0415@
 1 CHIL @I0416@
 1 CHIL @I0417@
-1 CHIL @I0418@
 1 CHIL @I0419@
 1 CHIL @I0420@
 1 CHIL @I0421@
@@ -8328,17 +8327,11 @@
 0 @S0099@ SOUR
 1 TITL Indeks Geneteka: chrzest Roch Zieliński, 1823, parafia Dzierżbice
 1 NOTE @N0128@
-0 @N0128@ NOTE Wg indeksu Geneteka (bez skanu aktu): chrzest 13.08.1823, Dzierżbice, k. 109v, Archiwum Diecezjalne w Łowiczu
-1 CONT (łacina). Roch Zieliński, syn Łukasza i Konstancji. W AP Łódź jest wpis o urodzeniu Ignacego z 12.08.1823 (akt
-1 CONT 57) tych samych rodziców; możliwe bliźnięta albo błąd indeksu [?]. Utożsamienie z rodziną Łukasza Zielińskiego
-1 CONT i Konstancji opiera się na zgodności imion rodziców i parafii [?].
-0 @S0100@ SOUR
-1 TITL Indeks Geneteka: urodzenie Ignacy Zieliński, 1823, akt 57, parafia Dzierżbice
-1 NOTE @N0129@
-0 @N0129@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 12.08.1823, Dzierżbice, akt 57, AP Łódź. Ignacy Zieliński, syn
-1 CONT Łukasza i Konstancji. Tego samego dnia chrzest Rocha (patrz Roch Zieliński); możliwe bliźnięta albo błąd
-1 CONT indeksu [?]. Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i
-1 CONT parafii [?].
+0 @N0128@ NOTE Wg indeksu Geneteka (bez skanu aktu): chrzest 13.08.1823, Dzierżbice, k. 109v, Archiwum Diecezjalne w
+1 CONT Łowiczu (łacina). Roch Zieliński, syn Łukasza i Konstancji. W AP Łódź jest wpis o urodzeniu 12.08.1823 (akt 57):
+1 CONT Ignacy Zieliński, syn Łukasza i Konstancji - najpewniej to samo dziecko zapisane w drugim egzemplarzu księgi pod
+1 CONT innym imieniem (błąd indeksu lub drugie imię) [?]; Ignacy nie jest wpisany jako osobna osoba. Utożsamienie z
+1 CONT rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i parafii [?].
 0 @S0101@ SOUR
 1 TITL Indeks Geneteka: urodzenie Gabriel Zieliński, 1825, akt 13, parafia Dzierżbice
 1 NOTE @N0130@
@@ -8369,13 +8362,10 @@
 0 @N0134@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 15.09.1829, Dzierżbice, akt 32, AP Łódź. Jadwiga Zielińska,
 1 CONT córka Łukasza i Konstancji z domu "Pawłoska" (tak w indeksie). Utożsamienie z rodziną Łukasza Zielińskiego i
 1 CONT Konstancji opiera się na zgodności imion rodziców i parafii [?].
-0 @S0106@ SOUR
-1 TITL Indeks Geneteka: urodzenie Karolina Zielińska, 1833, akt 30, parafia Dzierżbice
-1 NOTE @N0135@
-0 @N0135@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 27.10.1833, Dzierżbice, akt 30, AP Łódź. Karolina Zielińska,
-1 CONT córka Łukasza i Konstancji z domu "Adamówna" (tak w indeksie; w innych aktach Pawłówna/Pawlak, nazwisko matki
-1 CONT do wyjaśnienia). Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion
-1 CONT rodziców i parafii [?].
+0 @N0135@ NOTE Wg indeksu Geneteka (bez skanu aktu): urodzenie 27.10.1833, Dzierżbice, akt 30, AP Łódź: Karolina
+1 CONT Zielińska, córka Łukasza i Konstancji z domu "Adamówna" (tak w indeksie; w innych aktach Pawłówna/Pawlak).
+1 CONT Urodzenie nie wpisane jako zdarzenie: nazwisko matki i wiek z aktu ślubu 1855 (18 lat, czyli ok. 1837) nie
+1 CONT zgadzają się z tym wpisem [?].
 0 @S0107@ SOUR
 1 TITL Indeks Geneteka: urodzenie Jan Zieliński, 1836, akt 8, parafia Dzierżbice
 1 NOTE @N0136@
@@ -8437,11 +8427,11 @@
 1 CONT Łowiczu. Ludwik Tomczak, wdowiec, syn Rocha i Jadwigi. Marianna Zielińska, córka Łukasza i Konstancji.
 1 CONT Utożsamienie z rodziną Łukasza Zielińskiego i Konstancji opiera się na zgodności imion rodziców i parafii [?].
 0 @I0410@ INDI
-1 NAME Józef /Zieliński/
+1 NAME Józef //
 2 TYPE birth
 2 GIVN Józef
-2 SURN Zieliński
 1 SEX M
+1 NOTE @N0153@
 1 FAMS @F0136@
 0 @I0411@ INDI
 1 NAME Marianna /Bedyniak/
@@ -8527,19 +8517,6 @@
 2 PEDI birth
 1 FAMS @F0140@
 1 FAMS @F0146@
-0 @I0418@ INDI
-1 NAME Ignacy /Zieliński/
-2 TYPE birth
-2 GIVN Ignacy
-2 SURN Zieliński
-1 SEX M
-1 BIRT
-2 DATE 12 AUG 1823
-2 PLAC Dzierżbice
-2 SOUR @S0100@
-2 NOTE @N0129@
-1 FAMC @F0129@
-2 PEDI birth
 0 @I0419@ INDI
 1 NAME Gabriel /Zieliński/
 2 TYPE birth
@@ -8604,11 +8581,7 @@
 2 GIVN Karolina
 2 SURN Zielińska
 1 SEX F
-1 BIRT
-2 DATE 27 OCT 1833
-2 PLAC Dzierżbice
-2 SOUR @S0106@
-2 NOTE @N0135@
+1 NOTE @N0135@
 1 FAMC @F0129@
 2 PEDI birth
 1 FAMS @F0144@
@@ -9012,6 +8985,9 @@
 0 @N0152@ NOTE Wg indeksu Geneteka (bez skanu aktu): małżeństwo 21.01.1816, Dzierżbice, k. 30v, Archiwum Diecezjalne w
 1 CONT Łowiczu (łacina). Młody: Łukasz Ogrodowczyk, kawaler, 25 lat. Młoda: Konstancja Pawłówna, panna, 22 lata
 1 CONT (córka Pawła). Nazwisko panieńskie Konstancji: Pawłówna.
+0 @N0153@ NOTE Imię Józef wg indeksów Geneteka (bez skanów aktów): małżeństwo syna Łukasza 21.01.1816 (akt 5) i zgon
+1 CONT Łukasza 13.02.1882 (akt 8), Dzierżbice. Nazwisko Józefa nieznane: syn Łukasz występuje jako Ogrodowczyk i jako
+1 CONT Zieliński [?].
 0 @F0151@ FAM
 1 HUSB @I0446@
 1 WIFE @I0447@
