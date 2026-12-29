@@ -5582,6 +5582,8 @@
 1 CHIL @I0384@
 1 CHIL @I0337@
 1 CHIL @I0338@
+1 CHIL @I0485@
+1 CHIL @I0486@
 1 NOTE @N0009@
 1 CHAN
 2 DATE 27 DEC 2026
@@ -6048,6 +6050,10 @@
 1 CHIL @I0152@
 1 CHIL @I0336@
 1 CHIL @I0479@
+1 CHIL @I0481@
+1 CHIL @I0482@
+1 CHIL @I0483@
+1 CHIL @I0484@
 1 CHAN
 2 DATE 27 DEC 2026
 3 TIME 00:35:00
@@ -6484,6 +6490,11 @@
 2 DATE 1868
 2 PLAC Błonie
 2 SOUR @S0022@
+1 DEAT
+2 DATE 13 JUL 1872
+2 PLAC Rdutów
+2 SOUR @S0163@
+2 NOTE @N0193@
 1 FAMC @F0099@
 2 PEDI birth
 1 CHAN
@@ -9642,4 +9653,156 @@
 2 PLAC Rdutów
 2 SOUR @S0155@
 2 NOTE @N0185@
+0 @S0156@ SOUR
+1 TITL Indeks Geneteka: urodzenie Apolonia Trzybińska, 1863, akt 6, parafia Rdutów
+1 NOTE @N0186@
+0 @N0186@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 01.02.1863, Bowyczyny, akt 6, AP Łódź.
+1 CONT Apolonia Trzybińska, córka Marcina (fornal, 27 lat) i Konstancji Matusiak (26 lat).
+0 @S0157@ SOUR
+1 TITL Indeks Geneteka: zgon Apolonia Trzebińska, 1865, akt 43, parafia Dzierżbice
+1 NOTE @N0187@
+0 @N0187@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 09.08.1865, Koserz, akt 43, AP Łódź (drugi
+1 CONT wpis: Archiwum Diecezjalne w Łowiczu). Apolonia Trzebińska, 2 lata, córka Marcina i Konstancji. Utożsamienie
+1 CONT zgonu z dzieckiem Marcina Trzybińskiego i Konstancji Matusiak opiera się na imionach rodziców i wieku [?].
+0 @I0481@ INDI
+1 NAME Apolonia /Trzybińska/
+2 TYPE birth
+2 GIVN Apolonia
+2 SURN Trzybińska
+1 SEX F
+1 BIRT
+2 DATE 1 FEB 1863
+2 PLAC Bowyczyny
+2 SOUR @S0156@
+2 NOTE @N0186@
+1 DEAT
+2 DATE 9 AUG 1865
+2 PLAC Koserz
+2 SOUR @S0157@
+2 NOTE @N0187@
+1 FAMC @F0099@
+2 PEDI birth
+0 @S0158@ SOUR
+1 TITL Indeks Geneteka: urodzenie Katarzyna Trzebińska, 1865, akt 90, parafia Dzierżbice
+1 NOTE @N0188@
+0 @N0188@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 26.10.1865, Korczyn, akt 90, AP Łódź.
+1 CONT Katarzyna Trzebińska, córka Marcina i Konstancji Matusiak.
+0 @S0159@ SOUR
+1 TITL Indeks Geneteka: zgon Katarzyna Trzybińska, 1868, akt 59, parafia Krośniewice
+1 NOTE @N0189@
+0 @N0189@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 24.05.1868, Błonie, akt 59, AP Łódź. Katarzyna
+1 CONT Trzybińska, córka Marcina i Konstancji Matusiak (wiek w indeksie niepodany).
+0 @I0482@ INDI
+1 NAME Katarzyna /Trzybińska/
+2 TYPE birth
+2 GIVN Katarzyna
+2 SURN Trzybińska
+1 SEX F
+1 BIRT
+2 DATE 26 OCT 1865
+2 PLAC Korczyn
+2 SOUR @S0158@
+2 NOTE @N0188@
+1 DEAT
+2 DATE 24 MAY 1868
+2 PLAC Błonie
+2 SOUR @S0159@
+2 NOTE @N0189@
+1 FAMC @F0099@
+2 PEDI birth
+0 @S0160@ SOUR
+1 TITL Indeks Geneteka: urodzenie Piotr Trzebiński, 1873, akt 50, parafia Rdutów
+1 NOTE @N0190@
+0 @N0190@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 08.09.1873, Bowyczyny, akt 50, AP Łódź,
+1 CONT chrzest 12.10. Piotr Trzebiński, syn Marcina (służący, 35 lat) i Konstancji Matusiak (30 lat); chrzestni
+1 CONT Antoni Kubiak i Antonina Knaś.
+0 @S0161@ SOUR
+1 TITL Indeks Geneteka: zgon Piotr Trzebiński, 1874, akt 31, parafia Rdutów
+1 NOTE @N0191@
+0 @N0191@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 05.10.1874, Rdutów, akt 31, AP Łódź. Piotr
+1 CONT Trzebiński, 1 rok, syn Marcina i Konstancji. Utożsamienie zgonu z dzieckiem Marcina Trzybińskiego i Konstancji
+1 CONT Matusiak opiera się na imionach rodziców i wieku [?].
+0 @I0483@ INDI
+1 NAME Piotr /Trzybiński/
+2 TYPE birth
+2 GIVN Piotr
+2 SURN Trzybiński
+1 SEX M
+1 BIRT
+2 DATE 8 SEP 1873
+2 PLAC Bowyczyny
+2 SOUR @S0160@
+2 NOTE @N0190@
+1 DEAT
+2 DATE 5 OCT 1874
+2 PLAC Rdutów
+2 SOUR @S0161@
+2 NOTE @N0191@
+1 FAMC @F0099@
+2 PEDI birth
+0 @S0162@ SOUR
+1 TITL Indeks Geneteka: urodzenie Jan Trzebiński, 1878, akt 31, parafia Dzierżbice
+1 NOTE @N0192@
+0 @N0192@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 26.05.1878, Korczyn, akt 31, Archiwum
+1 CONT Diecezjalne w Łowiczu (drugi wpis ze skorowidza, AP Poznań Oddział w Koninie). Jan Trzebiński, syn Marcina i
+1 CONT Konstancji "Matysiak".
+0 @I0484@ INDI
+1 NAME Jan /Trzybiński/
+2 TYPE birth
+2 GIVN Jan
+2 SURN Trzybiński
+1 SEX M
+1 BIRT
+2 DATE 26 MAY 1878
+2 PLAC Korczyn
+2 SOUR @S0162@
+2 NOTE @N0192@
+1 FAMC @F0099@
+2 PEDI birth
+0 @S0163@ SOUR
+1 TITL Indeks Geneteka: zgon Bronisława Trzebińska, 1872, akt 17, parafia Rdutów
+1 NOTE @N0193@
+0 @N0193@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 13.07.1872, Rdutów, akt 17, AP Łódź. Bronisława
+1 CONT Trzebińska, 5 lat, córka Marcina i Konstancji. Utożsamienie zgonu z dzieckiem Marcina Trzybińskiego i
+1 CONT Konstancji Matusiak opiera się na imionach rodziców i wieku [?].
+0 @S0164@ SOUR
+1 TITL Indeks Geneteka: urodzenie Stanisław Trzybiński, 1885, akt 58, parafia Dzierżbice
+1 NOTE @N0194@
+0 @N0194@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 17.08.1885, Kaleń, akt 58, Archiwum
+1 CONT Diecezjalne w Łowiczu. Stanisław Trzybiński, syn Stanisława i Antoniny Kowalczyk. Utożsamienie z rodziną
+1 CONT Stanisława Trzybińskiego i Antoniny Kowalczyk (ślub Dzierżbice 1884) opiera się na imionach i nazwisku
+1 CONT rodziców oraz parafii [?].
+0 @I0485@ INDI
+1 NAME Stanisław /Trzybiński/
+2 TYPE birth
+2 GIVN Stanisław
+2 SURN Trzybiński
+1 SEX M
+1 BIRT
+2 DATE 17 AUG 1885
+2 PLAC Kaleń
+2 SOUR @S0164@
+2 NOTE @N0194@
+1 FAMC @F0046@
+2 PEDI birth
+0 @S0165@ SOUR
+1 TITL Indeks Geneteka: urodzenie Józef Trzybiński, 1889, akt 14, parafia Dzierżbice
+1 NOTE @N0195@
+0 @N0195@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 26.01.1889, Dzierżbice, akt 14, Archiwum
+1 CONT Diecezjalne w Łowiczu. Józef Trzybiński, syn Stanisława i Antoniny Kowalczyk. Utożsamienie z rodziną
+1 CONT Stanisława Trzybińskiego i Antoniny Kowalczyk (ślub Dzierżbice 1884) opiera się na imionach i nazwisku
+1 CONT rodziców oraz parafii [?].
+0 @I0486@ INDI
+1 NAME Józef /Trzybiński/
+2 TYPE birth
+2 GIVN Józef
+2 SURN Trzybiński
+1 SEX M
+1 BIRT
+2 DATE 26 JAN 1889
+2 PLAC Dzierżbice
+2 SOUR @S0165@
+2 NOTE @N0195@
+1 FAMC @F0046@
+2 PEDI birth
 0 TRLR
