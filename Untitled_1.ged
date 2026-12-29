@@ -2440,10 +2440,19 @@
 2 GIVN Ignacy
 2 SURN Matusiak
 1 SEX M
+1 BIRT
+2 DATE ABT 1795
+2 SOUR @S0126@
+2 SOUR @S0125@
 1 DEAT
-2 DATE BEF 19 FEB 1860
+2 DATE 23 MAY 1855
+2 PLAC Rdutów
+2 SOUR @S0125@
+2 NOTE @N0155@
 2 SOUR @S0019@
 1 NOTE @N0021@
+1 FAMC @F0154@
+2 PEDI birth
 1 FAMS @F0095@
 1 CHAN
 2 DATE 27 DEC 2026
@@ -3076,9 +3085,14 @@
 2 SOUR @S0019@
 1 SEX F
 1 NOTE @N0018@
+1 BIRT
+2 DATE ABT 1798
+2 SOUR @S0126@
 1 DEAT
 2 DATE AFT 19 FEB 1860
 2 SOUR @S0019@
+1 FAMC @F0155@
+2 PEDI birth
 1 FAMS @F0095@
 1 CHAN
 2 DATE 27 DEC 2026
@@ -3936,8 +3950,10 @@
 2 SURN Matusiak
 1 SEX F
 1 BIRT
-2 DATE EST 1835
+2 DATE 1835
 2 PLAC Bowyczyny
+2 SOUR @S0136@
+2 NOTE @N0166@
 2 SOUR @S0019@
 2 SOUR @S0027@
 2 NOTE @N0007@
@@ -5957,7 +5973,22 @@
 0 @F0095@ FAM
 1 HUSB @I0142@
 1 WIFE @I0180@
+1 MARR
+2 DATE 1819
+2 PLAC Rdutów
+2 SOUR @S0124@
+2 NOTE @N0154@
+1 CHIL @I0454@
+1 CHIL @I0456@
+1 CHIL @I0457@
+1 CHIL @I0458@
+1 CHIL @I0459@
+1 CHIL @I0461@
+1 CHIL @I0462@
 1 CHIL @I0245@
+1 CHIL @I0464@
+1 CHIL @I0466@
+1 CHIL @I0467@
 1 CHAN
 2 DATE 20 DEC 2025
 3 TIME 13:42:41
@@ -6608,6 +6639,11 @@
 0 @N0018@ NOTE Nazwisko panieńskie Jadwigi: Dopieralenka (akt 1860, zapis "Dopieralenki"); wcześniej: Domżał.
 1 CONT Akt małżeństwa córki Konstancji (1860) zapisuje "Jadwigi Dopieralenki"; forma mianownika niepewna [?].
 1 CONT Wariant Domżał (także Dorożała) pochodził z wcześniejszego wpisu bez wskazanego źródła [?].
+1 CONT Indeks Geneteka (Rdutów, bez skanów [?]): akt małżeństwa 1819 nr 95 zapisuje "Jadwiga Dopierała",
+1 CONC  córka Justyny Dopierały. W aktach dzieci matka występuje na przemian jako Dopierała i Jaśkówna/Jackówna
+1 CONC  ("córka Jaśka", forma odojcowska); akt zgonu męża 1855 wymienia żonę Jadwigę Jackównę i dzieci z obu
+1 CONC  grup zapisów (Marianna, Mateusz, Józef, Konstancja, Teresa), więc chodzi o tę samą osobę.
+1 CONT Urodzenie ok. 1798 wyliczone z wieku: 22 lata w 1820 (akt urodzenia córki Marianny, S0126).
 0 @S0027@ SOUR
 1 TITL Akt urodzenia nr 31, parafia Rdutów, 18.04.1861 r. (Bowyczyny; Stanisław Trzybiński)
 1 OBJE @M0004@
@@ -6632,6 +6668,10 @@
 1 CONT Wcześniej w rekordzie (bez źródła): zawód "Gospodarz" [?] (także dwie usunięte notatki o "gospodarzu"
 1 CONC  w akcie 1860). W akcie małżeństwa córki (1860) Ignacy jest
 1 CONC  wymieniony jako nieżyjący ("niegdyś"), a słowa po "Małżonków" nie udało się odczytać [?].
+1 CONT Indeks Geneteka (Rdutów, bez skanów [?]): parobek (1820), gospodarz (1822-1843), komornik (1830, 1837),
+1 CONC  wyrobnik (akt zgonu 1855).
+1 CONT Zgon: 23.05.1855, Rdutów, akt 72 (indeks). Wcześniej w rekordzie: zgon przed 19.02.1860 (akt 1860, S0019).
+1 CONT Urodzenie ok. 1795 wyliczone z wieku: 25 lat w 1820 (akt ur. córki Marianny) i 60 lat w 1855 (akt zgonu).
 0 @N0022@ NOTE Zgon Mateusza Trzybińskiego: akt zgonu nr 16, parafia Bardo, 1843 r.
 1 CONT Zmarł 26 stycznia 1843 w Grzymysławicach ("Grzemisławie"), wiek podany w akcie: 40 lat (przy urodzeniu
 1 CONC  ok. 1805 wychodzi ok. 38). Stan: inquilinus uxoratus (komornik, żonaty). Przyczyna: paraliż (paralisis).
@@ -9005,4 +9045,366 @@
 1 HUSB @I0452@
 1 WIFE @I0453@
 1 CHIL @I0445@
+0 @S0124@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Ignacy Matusiak i Jadwiga Dopierała, 1819, akt 95, parafia Rdutów
+1 NOTE @N0154@
+0 @N0154@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): małżeństwo 1819, Rdutów, akt 95, AP Łódź. Ignacy
+1 CONT Matusiak, syn Mateusza i Jadwigi. Jadwiga Dopierała, córka Justyny Dopierały (ojciec w indeksie niepodany).
+1 CONT Data dzienna w indeksie niepodana.
+0 @S0125@ SOUR
+1 TITL Indeks Geneteka: zgon Ignacy Matusiak, 1855, akt 72, parafia Rdutów
+1 NOTE @N0155@
+0 @N0155@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 23.05.1855, Rdutów, akt 72, AP Łódź. Ignacy
+1 CONT Matusiak, wyrobnik, lat 60, syn Mateusza, żona Jadwiga Jackówna, dzieci: Marianna, Mateusz, Józef, Konstancja
+1 CONT i Teresa.
+0 @S0126@ SOUR
+1 TITL Indeks Geneteka: urodzenie Marianna Matusiak, 1820, akt 76, parafia Rdutów
+1 NOTE @N0156@
+0 @N0156@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 17.09.1820, Bowyczyny, akt 76, AP Łódź.
+1 CONT Marianna Matusiak, rodzice Ignacy Matusiak i Jadwiga Jaśkówna. Ignacy parobek l. 25, Jadwiga Jaśkówna l. 22.
+0 @S0127@ SOUR
+1 TITL Indeks Geneteka: urodzenie Domicela Matusiak, 1822, akt 24, parafia Rdutów
+1 NOTE @N0157@
+0 @N0157@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 14.04.1822, Bowyczyny, akt 24, AP Łódź.
+1 CONT Domicela Matusiak, rodzice Ignacy Matusiak i Jadwiga Dopierała. Ignacy gospodarz; chrzestni Kacper
+1 CONT Kołodziejczak gospodarz i Roch Czubaj kościelny.
+0 @S0128@ SOUR
+1 TITL Indeks Geneteka: urodzenie Mateusz Matusiak, 1823, akt 90, parafia Rdutów
+1 NOTE @N0158@
+0 @N0158@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 21.09.1823, Bowyczyny, akt 90, AP Łódź.
+1 CONT Mateusz Matusiak, rodzice Ignacy Matusiak i Jadwiga Dopierała. Ignacy gospodarz; chrzestni Chryzostom Ignaczak
+1 CONT parobek i Roch Czubaj kościelny.
+0 @S0129@ SOUR
+1 TITL Indeks Geneteka: urodzenie Augustyn Matusiak, 1825, akt 69, parafia Rdutów
+1 NOTE @N0159@
+0 @N0159@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 21.08.1825, Bowyczyny, akt 69, AP Łódź.
+1 CONT Augustyn Matusiak, rodzice Ignacy Matusiak i Jadwiga Jaśkówna. Ignacy gospodarz; chrzestni Mateusz Szczepaniak
+1 CONT parobek i Roch Czubaj kościelny.
+0 @S0130@ SOUR
+1 TITL Indeks Geneteka: urodzenie Józef Matusiak, 1828, akt 14, parafia Rdutów
+1 NOTE @N0160@
+0 @N0160@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 25.02.1828, Bowyczyny, akt 14, AP Łódź.
+1 CONT Józef Matusiak, rodzice Ignacy Matusiak i Jadwiga Jackówna. Ignacy gospodarz; chrzestni Franciszek
+1 CONT Chwiałkowski i Teresa Maćkowa.
+0 @S0131@ SOUR
+1 TITL Indeks Geneteka: urodzenie Maciej Matusiak, 1830, akt 20, parafia Rdutów
+1 NOTE @N0161@
+0 @N0161@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 21.02.1830, Bowyczyny, akt 20, AP Łódź.
+1 CONT Maciej Matusiak, rodzice Ignacy Matusiak i Jadwiga Dopierała. Ignacy komornik; chrzestni Wojciech Karolak i
+1 CONT Łucja Wojtkowa.
+0 @S0132@ SOUR
+1 TITL Indeks Geneteka: urodzenie Tekla Matusiak, 1832, akt 42, parafia Rdutów
+1 NOTE @N0162@
+0 @N0162@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 08.09.1832, Bowyczyny, akt 42, AP Łódź.
+1 CONT Tekla Matusiak, rodzice Ignacy Matusiak i Jadwiga Dopierała. Ignacy gospodarz; chrzestni Maciej Kacprzak i
+1 CONT Małgorzata Józwowa.
+0 @S0133@ SOUR
+1 TITL Indeks Geneteka: urodzenie Antonina Matusiak, 1837, akt 51, parafia Rdutów
+1 NOTE @N0163@
+0 @N0163@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 1837, Bowyczyny, akt 51, AP Łódź. Antonina
+1 CONT Matusiak, rodzice Ignacy Matusiak i Jadwiga Dopierała. Ignacy komornik; chrzestni Samuel Frydrych i Tekla
+1 CONT Szadkowska. Indeks podaje datę 01.01.1837, prawdopodobnie zastępczą (akt nr 51) [?].
+0 @S0134@ SOUR
+1 TITL Indeks Geneteka: urodzenie Scholastyka Matusiak, 1840, akt 10, parafia Rdutów
+1 NOTE @N0164@
+0 @N0164@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 1840, Bowyczyny, akt 10, AP Łódź.
+1 CONT Scholastyka Matusiak, rodzice Ignacy Matusiak i Jadwiga Dopierała. Ignacy gospodarz; chrzestni Józef Macczak i
+1 CONT Katarzyna Maciejowa. Indeks podaje datę 01.01.1840, prawdopodobnie zastępczą [?].
+0 @S0135@ SOUR
+1 TITL Indeks Geneteka: urodzenie Teresa Matusiak, 1843, akt 51, parafia Rdutów
+1 NOTE @N0165@
+0 @N0165@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 08.10.1843, Bowyczyny, akt 51, AP Łódź.
+1 CONT Teresa Matusiak, rodzice Ignacy Matusiak i Jadwiga Jaśkówna. Ignacy gospodarz; chrzestni Józef Majewski i
+1 CONT Helena Józwowa.
+0 @S0136@ SOUR
+1 TITL Indeks Geneteka: urodzenie Konstancja Matusiak, 1835, akt 4, parafia Rdutów
+1 NOTE @N0166@
+0 @N0166@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): urodzenie 1835, Bowyczyny, akt 4, AP Łódź.
+1 CONT Konstancja Matusiak, rodzice Ignacy Matusiak i Jadwiga Dopierała; Ignacy gospodarz; chrzestni Roch Zięciak i
+1 CONT Katarzyna Maciejowa. Indeks podaje datę 01.01.1835, być może zastępczą [?].
+0 @S0137@ SOUR
+1 TITL Indeks Geneteka: zgon Domicela Matusiak, 1822, akt 128, parafia Rdutów
+1 NOTE @N0167@
+0 @N0167@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 11.12.1822, Rdutów, akt 128, AP Łódź. Domicela
+1 CONT Matusiak, 8 miesięcy, na krosty i puchlinę, dziecko Ignacego i Jadwigi Jaśkówny.
+0 @S0138@ SOUR
+1 TITL Indeks Geneteka: zgon Augustyn Matusiak, 1827, akt 21, parafia Rdutów
+1 NOTE @N0168@
+0 @N0168@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 21.07.1827, Rdutów, akt 21, AP Łódź. Augustyn
+1 CONT Matusiak, 2 lata, dziecko Ignacego i Jadwigi Jaśkówny.
+0 @S0139@ SOUR
+1 TITL Indeks Geneteka: zgon Maciej Matusiak, 1831, akt 75, parafia Rdutów
+1 NOTE @N0169@
+0 @N0169@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 21.09.1831, Rdutów, akt 75, AP Łódź. Maciej
+1 CONT Matusiak, 1,5 roku, dziecko Ignacego i Jadwigi Jaśkówny.
+0 @S0140@ SOUR
+1 TITL Indeks Geneteka: zgon Scholastyka Matusiak, 1843, akt 79, parafia Rdutów
+1 NOTE @N0170@
+0 @N0170@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): zgon 02.09.1843, Rdutów, akt 79, AP Łódź.
+1 CONT Scholastyka Matusiak, 3 lata, dziecko Ignacego i Jadwigi Jaśkówny.
+0 @S0141@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Albin Stasiak (vel Maczczak) i Marianna Matusiak, 1843, akt 2, parafia Rdutów
+1 NOTE @N0171@
+0 @N0171@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): małżeństwo 05.02.1843, Rdutów, akt 2, AP Łódź. Albin
+1 CONT Stasiak vel Maczczak, parobek, l. 19, Bowyczyny, syn Macieja i Teresy Janówny. Marianna Matusiak, przy
+1 CONT rodzicach, l. 22, Bowyczyny, córka Ignacego i Jadwigi Jaśkówny.
+0 @S0142@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Józef Matusiak i Marianna Kubiak, 1848, akt 1, parafia Rdutów
+1 NOTE @N0172@
+0 @N0172@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): małżeństwo 23.01.1848, Rdutów, akt 1, AP Łódź. Józef
+1 CONT Matusiak, przy rodzicach, l. 19, Bowyczyny, syn Ignacego i Jadwigi Dopierały. Marianna Kubiak, służąca, l. 19,
+1 CONT Bowyczyny, córka Pawła i Katarzyny Piotrówny.
+0 @S0143@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Antoni Michalski i Tekla Matusiak, 1853, akt 19, parafia Rdutów
+1 NOTE @N0173@
+0 @N0173@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): małżeństwo 20.11.1853, Rdutów, akt 19, AP Łódź.
+1 CONT Antoni Michalski, przy rodzicach, l. 22, Domaników, syn Andrzeja i Katarzyny Łukaszówny. Tekla Matusiak, przy
+1 CONT rodzicach, l. 21, Bowyczyny, córka Ignacego i Jadwigi Dopierały.
+0 @S0144@ SOUR
+1 TITL Indeks Geneteka: małżeństwo Kazimierz Ziółkowski i Antonina Matusiak, 1858, akt 20, parafia Rdutów
+1 NOTE @N0174@
+0 @N0174@ NOTE Wg indeksu Geneteka (dane z indeksu, bez skanu aktu [?]): małżeństwo 21.11.1858, Rdutów, akt 20, AP Łódź.
+1 CONT Kazimierz Ziółkowski, fornal, l. 28, syn Wincentego i [nieczytelne w indeksie]. Antonina Matusiak, służąca, l.
+1 CONT 21, Bowyczyny, córka Ignacego i Jadwigi Dopierały.
+0 @I0455@ INDI
+1 NAME Albin /Stasiak/
+2 TYPE birth
+2 GIVN Albin
+2 SURN Stasiak
+1 SEX M
+1 FAMS @F0156@
+0 @F0156@ FAM
+1 HUSB @I0455@
+1 WIFE @I0454@
+1 MARR
+2 DATE 5 FEB 1843
+2 PLAC Rdutów
+2 SOUR @S0141@
+2 NOTE @N0171@
+0 @I0454@ INDI
+1 NAME Marianna /Matusiak/
+2 TYPE birth
+2 GIVN Marianna
+2 SURN Matusiak
+1 SEX F
+1 BIRT
+2 DATE 17 SEP 1820
+2 PLAC Bowyczyny
+2 SOUR @S0126@
+2 NOTE @N0156@
+1 FAMC @F0095@
+2 PEDI birth
+1 FAMS @F0156@
+0 @I0456@ INDI
+1 NAME Domicela /Matusiak/
+2 TYPE birth
+2 GIVN Domicela
+2 SURN Matusiak
+1 SEX F
+1 BIRT
+2 DATE 14 APR 1822
+2 PLAC Bowyczyny
+2 SOUR @S0127@
+2 NOTE @N0157@
+1 DEAT
+2 DATE 11 DEC 1822
+2 PLAC Rdutów
+2 SOUR @S0137@
+2 NOTE @N0167@
+1 FAMC @F0095@
+2 PEDI birth
+0 @I0457@ INDI
+1 NAME Mateusz /Matusiak/
+2 TYPE birth
+2 GIVN Mateusz
+2 SURN Matusiak
+1 SEX M
+1 BIRT
+2 DATE 21 SEP 1823
+2 PLAC Bowyczyny
+2 SOUR @S0128@
+2 NOTE @N0158@
+1 FAMC @F0095@
+2 PEDI birth
+0 @I0458@ INDI
+1 NAME Augustyn /Matusiak/
+2 TYPE birth
+2 GIVN Augustyn
+2 SURN Matusiak
+1 SEX M
+1 BIRT
+2 DATE 21 AUG 1825
+2 PLAC Bowyczyny
+2 SOUR @S0129@
+2 NOTE @N0159@
+1 DEAT
+2 DATE 21 JUL 1827
+2 PLAC Rdutów
+2 SOUR @S0138@
+2 NOTE @N0168@
+1 FAMC @F0095@
+2 PEDI birth
+0 @I0460@ INDI
+1 NAME Marianna /Kubiak/
+2 TYPE birth
+2 GIVN Marianna
+2 SURN Kubiak
+1 SEX F
+1 FAMS @F0157@
+0 @F0157@ FAM
+1 HUSB @I0459@
+1 WIFE @I0460@
+1 MARR
+2 DATE 23 JAN 1848
+2 PLAC Rdutów
+2 SOUR @S0142@
+2 NOTE @N0172@
+0 @I0459@ INDI
+1 NAME Józef /Matusiak/
+2 TYPE birth
+2 GIVN Józef
+2 SURN Matusiak
+1 SEX M
+1 BIRT
+2 DATE 25 FEB 1828
+2 PLAC Bowyczyny
+2 SOUR @S0130@
+2 NOTE @N0160@
+1 FAMC @F0095@
+2 PEDI birth
+1 FAMS @F0157@
+0 @I0461@ INDI
+1 NAME Maciej /Matusiak/
+2 TYPE birth
+2 GIVN Maciej
+2 SURN Matusiak
+1 SEX M
+1 BIRT
+2 DATE 21 FEB 1830
+2 PLAC Bowyczyny
+2 SOUR @S0131@
+2 NOTE @N0161@
+1 DEAT
+2 DATE 21 SEP 1831
+2 PLAC Rdutów
+2 SOUR @S0139@
+2 NOTE @N0169@
+1 FAMC @F0095@
+2 PEDI birth
+0 @I0463@ INDI
+1 NAME Antoni /Michalski/
+2 TYPE birth
+2 GIVN Antoni
+2 SURN Michalski
+1 SEX M
+1 FAMS @F0158@
+0 @F0158@ FAM
+1 HUSB @I0463@
+1 WIFE @I0462@
+1 MARR
+2 DATE 20 NOV 1853
+2 PLAC Rdutów
+2 SOUR @S0143@
+2 NOTE @N0173@
+0 @I0462@ INDI
+1 NAME Tekla /Matusiak/
+2 TYPE birth
+2 GIVN Tekla
+2 SURN Matusiak
+1 SEX F
+1 BIRT
+2 DATE 8 SEP 1832
+2 PLAC Bowyczyny
+2 SOUR @S0132@
+2 NOTE @N0162@
+1 FAMC @F0095@
+2 PEDI birth
+1 FAMS @F0158@
+0 @I0465@ INDI
+1 NAME Kazimierz /Ziółkowski/
+2 TYPE birth
+2 GIVN Kazimierz
+2 SURN Ziółkowski
+1 SEX M
+1 FAMS @F0159@
+0 @F0159@ FAM
+1 HUSB @I0465@
+1 WIFE @I0464@
+1 MARR
+2 DATE 21 NOV 1858
+2 PLAC Rdutów
+2 SOUR @S0144@
+2 NOTE @N0174@
+0 @I0464@ INDI
+1 NAME Antonina /Matusiak/
+2 TYPE birth
+2 GIVN Antonina
+2 SURN Matusiak
+1 SEX F
+1 BIRT
+2 DATE 1837
+2 PLAC Bowyczyny
+2 SOUR @S0133@
+2 NOTE @N0163@
+1 FAMC @F0095@
+2 PEDI birth
+1 FAMS @F0159@
+0 @I0466@ INDI
+1 NAME Scholastyka /Matusiak/
+2 TYPE birth
+2 GIVN Scholastyka
+2 SURN Matusiak
+1 SEX F
+1 BIRT
+2 DATE 1840
+2 PLAC Bowyczyny
+2 SOUR @S0134@
+2 NOTE @N0164@
+1 DEAT
+2 DATE 2 SEP 1843
+2 PLAC Rdutów
+2 SOUR @S0140@
+2 NOTE @N0170@
+1 FAMC @F0095@
+2 PEDI birth
+0 @I0467@ INDI
+1 NAME Teresa /Matusiak/
+2 TYPE birth
+2 GIVN Teresa
+2 SURN Matusiak
+1 SEX F
+1 BIRT
+2 DATE 8 OCT 1843
+2 PLAC Bowyczyny
+2 SOUR @S0135@
+2 NOTE @N0165@
+1 FAMC @F0095@
+2 PEDI birth
+0 @I0468@ INDI
+1 NAME Mateusz /Matusiak/
+2 TYPE birth
+2 GIVN Mateusz
+2 SURN Matusiak
+1 SEX M
+1 FAMS @F0154@
+0 @I0469@ INDI
+1 NAME Jadwiga //
+2 TYPE birth
+2 GIVN Jadwiga
+1 SEX F
+1 FAMS @F0154@
+0 @I0470@ INDI
+1 NAME Justyna /Dopierała/
+2 TYPE birth
+2 GIVN Justyna
+2 SURN Dopierała
+1 SEX F
+1 FAMS @F0155@
+0 @F0154@ FAM
+1 HUSB @I0468@
+1 WIFE @I0469@
+1 CHIL @I0142@
+0 @F0155@ FAM
+1 WIFE @I0470@
+1 CHIL @I0180@
 0 TRLR
